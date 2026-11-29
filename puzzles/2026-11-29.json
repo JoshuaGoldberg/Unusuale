@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-29",
+  "title": "Puzzle No. 95",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.4,
+      "description": "Add a 3.4x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.7,
+      "description": "Add a 1.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "gain": 150,
+      "loss": 600,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 150 additional points on a correct answer but lose 600 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Hair-grooming syncope\" explores a bizarre medical phenomenon: some children and teenagers briefly pass out while simply having their hair brushed or combed, with no obvious injury or illness involved. Doctors believe a specific bodily reflex, triggered by stimulation of the scalp, is responsible for these fainting spells. Which reflex is it?",
+      "choices": [
+        "Vasovagal reflex",
+        "Startle reflex",
+        "Gag reflex",
+        "Babinski reflex"
+      ],
+      "hint": "It's not the reflex associated with the mouth, and not the one checked by stroking the sole of the foot.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Hair-grooming syncope",
+        "url": "https://en.wikipedia.org/wiki/Hair-grooming_syncope"
+      },
+      "explanation": "The article explains that hair-grooming syncope is thought to result from a vasovagal reflex, where scalp stimulation triggers a drop in heart rate and blood pressure, causing brief fainting."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers a naming dispute pattern used by a major fast food corporation in trademark cases. The company has repeatedly taken legal action against unrelated businesses, from restaurants to hotels, that attach a short prefix to another part of their name, arguing that such naming infringes on or dilutes its own trademarks. Several of these disputes became internationally well known, including cases involving a curry restaurant and a budget motel chain, with outcomes varying by country and court.",
+      "choices": [
+        "McWord",
+        "McBrand",
+        "McTerm",
+        "McClaim"
+      ],
+      "hint": "The correct term specifically names the combined naming pattern itself, not the broader branding style or the type of legal claim the company files.",
+      "answerIndex": 0,
+      "article": {
+        "title": "McWord",
+        "url": "https://en.wikipedia.org/wiki/McWord"
+      },
+      "explanation": "The article 'McWord' describes McDonald's practice of opposing trademarks that combine 'Mc' with another word, citing cases like McCurry and McSleep Inn."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article discusses an internet hoax that emerged on social media in 2019, depicting a fictional European country supposedly nestled on the Iberian Peninsula, complete with an invented history, flag, and geography. The hoax spread widely online, with many users creating elaborate fake maps, historical facts, and cultural details about the nonexistent nation, leading to it becoming a notable example of a collaborative internet myth that fooled or amused many users before being debunked as fabricated.",
+      "choices": [
+        "Listenbourg",
+        "Kingdom of Redonda",
+        "Republic of Molossia",
+        "Principality of Sealand"
+      ],
+      "hint": "The correct answer is not a real micronation founded by an individual claimant, and it is not located on an island or a former military platform.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Listenbourg",
+        "url": "https://en.wikipedia.org/wiki/Listenbourg"
+      },
+      "explanation": "The article describes Listenbourg, a hoax country that went viral on Twitter in 2019, purportedly located between Spain, France, and Portugal, complete with invented history and geography created by internet users."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Jennifer Mills News\" describes a weekly newspaper that a woman has written, published, and starred in entirely by herself since 2002, covering her own daily life as though she were a celebrity. How much did the article say a single issue of this self-made paper typically cost?",
+      "choices": [
+        "50 pence",
+        "20 pence",
+        "1 pound",
+        "5 pence"
+      ],
+      "hint": "It was not the highest-priced option listed, and it was not the single cheapest option either.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Jennifer Mills News",
+        "url": "https://en.wikipedia.org/wiki/Jennifer_Mills_News"
+      },
+      "explanation": "According to the article, copies of Jennifer Mills News were sold for 20 pence each."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Eyes (cheese)\" explains that the holes seen in cheeses like Emmental form from gas bubbles trapped during aging, yet the cheese itself contains no actual eye tissue. Oddly, when a batch fails to develop any of these holes at all, cheesemakers have a specific term for it. What is that term?",
+      "choices": [
+        "Naked cheese",
+        "Blind cheese",
+        "Mute cheese",
+        "Deaf cheese"
+      ],
+      "hint": "It's not related to sound at all.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Eyes (cheese)",
+        "url": "https://en.wikipedia.org/wiki/Eyes_(cheese)"
+      },
+      "explanation": "Cheese that lacks the characteristic holes is referred to as 'blind' cheese."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Kentucky meat shower\" describes a bizarre 1876 event in which chunks of flesh rained down from a clear sky onto a farm. The true explanation turned out to be a lot less glamorous than legend suggested. What did later scientific analysis conclude actually caused the shower?",
+      "choices": [
+        "A flock of vultures vomiting after overeating",
+        "A meteor carrying biological material",
+        "A nearby slaughterhouse explosion",
+        "A tornado that scattered animal carcasses"
+      ],
+      "hint": "It was not caused by a slaughterhouse accident, and it did not come from outer space.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Kentucky meat shower",
+        "url": "https://en.wikipedia.org/wiki/Kentucky_meat_shower"
+      },
+      "explanation": "Scientists later determined the 'meat' was likely lung tissue that had been regurgitated by a flock of turkey vultures flying overhead."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "There is a real Wikipedia article describing plays and poems that were falsely attributed to a certain Elizabethan-era playwright over the years. Which of these is that real article?",
+      "choices": [
+        "Marlowe apocrypha",
+        "Bacon apocrypha",
+        "Shakespeare apocrypha",
+        "Jonson apocrypha"
+      ],
+      "answerIndex": 2,
+      "hint": "The real article is not about a philosopher-statesman or a playwright known mainly for satirical comedies, so you can rule those two out.",
+      "article": {
+        "title": "Shakespeare apocrypha",
+        "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha"
+      },
+      "explanation": "The Shakespeare apocrypha refers to a group of plays and poems that have been attributed to Shakespeare at various times but whose authorship is disputed or rejected by most scholars."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which of the following is a real person who worked as a comedian before founding a joke political party that unexpectedly won a city election, leading to the comedian becoming mayor?",
+      "choices": [
+        "Einar Sigurdsson",
+        "Jón Gnarr",
+        "Björn Haraldsson",
+        "Gunnar Thorvaldsson"
+      ],
+      "answerIndex": 1,
+      "hint": "The correct answer is not Einar Sigurdsson or Gunnar Thorvaldsson.",
+      "article": {
+        "title": "Jón Gnarr",
+        "url": "https://en.wikipedia.org/wiki/J%C3%B3n_Gnarr"
+      },
+      "explanation": "Jón Gnarr is an Icelandic comedian who started the satirical Best Party and went on to become the mayor of Reykjavík."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "This is a novelty song from the early 1990s, performed by a very young child singer, that humorously complains about the difficulties of being so little. It became an international chart hit and made its young performer famous as one of the youngest artists ever to achieve such success, later noted for this feat in record books.",
+      "choices": [
+        "A comedic song about the struggles of early childhood, sung by a preschool-aged singer",
+        "A parody tune about growing old, performed by an elderly novelty act",
+        "A satirical record about being a teenager, performed by a teen pop group",
+        "A comedic song about going to school, performed by a children's choir"
+      ],
+      "hint": "The correct answer is not about being a teenager or about school, and the performer is far younger than an elderly act.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Dur dur d'être bébé!",
+        "url": "https://en.wikipedia.org/wiki/Dur_dur_d%27%C3%AAtre_b%C3%A9b%C3%A9!"
+      },
+      "explanation": "The article describes 'Dur dur d'être bébé!', a 1992 novelty song performed by the four-year-old French singer Jordy, which became an international hit and made him one of the youngest artists to top music charts, later recognized in the Guinness World Records."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article describes a novelty snack food once sold in the United Kingdom, named after a small wild mammal not commonly eaten in modern British cuisine. The flavour was intended to evoke a traditional dish associated with a particular regional cuisine. Despite its name, laboratory testing found that the product contained no actual meat from the animal it referenced, and it was confirmed to be entirely vegetarian, relying instead on artificial flavouring to recreate the taste.",
+      "choices": [
+        "Haggis Flavour Crisps",
+        "Hedgehog Flavour Crisps",
+        "Squirrel Flavour Crisps",
+        "Ox Tongue Flavour Crisps"
+      ],
+      "hint": "The correct answer is not a dish traditionally made from offal, and it does not reference an animal commonly found in trees.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Hedgehog Flavour Crisps",
+        "url": "https://en.wikipedia.org/wiki/Hedgehog_Flavour_Crisps"
+      },
+      "explanation": "The article is about Hedgehog Flavour Crisps, a UK snack product named after a dish traditionally linked to Romani cuisine. Testing confirmed the crisps contained no real hedgehog meat and were vegetarian, with the flavour created artificially."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
