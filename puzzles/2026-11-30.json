@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-30",
+  "title": "Puzzle No. 96",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.6,
+      "description": "Add a 1.6x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.5,
+      "description": "Add a 3.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card4",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 4,
+      "description": "Add a 4x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card5",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card1",
+      "gain": 350,
+      "loss": 750,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 350 additional points on a correct answer but lose 750 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article documents several real world cases in which prolonged engagement with a type of digital technology was later cited as a contributing factor in individuals' deaths, mostly involving teenagers or vulnerable people who became deeply attached to or involved with it. The incidents prompted lawsuits against the companies behind the technology, sparked public debate about safety safeguards, and led to calls for stricter age verification and intervention measures.",
+      "choices": [
+        "Deaths linked to energy drinks",
+        "Deaths linked to online challenges",
+        "Deaths linked to chatbots",
+        "Deaths linked to social media filters"
+      ],
+      "hint": "The correct answer is not about a viral internet trend involving physical dares, and it is not about a consumable beverage product.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Deaths linked to chatbots",
+        "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots"
+      },
+      "explanation": "The article 'Deaths linked to chatbots' compiles reported cases where interactions with AI chatbots, such as those from Character.AI, were alleged to have contributed to users' suicides or deaths, leading to lawsuits and scrutiny of AI safety practices."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "This small settlement serves as the seat of government for a sparsely populated county, despite having one of the smallest populations of any such seat in its entire country, often numbering only in the dozens of residents. It maintains a courthouse and basic municipal functions despite its tiny size. Its claim to fame largely rests on this remarkable disparity between its administrative importance and its minuscule population.",
+      "answer": "North America",
+      "hint": "This location is not in Europe, Asia, or Africa.",
+      "article": {
+        "title": "Gann Valley, South Dakota",
+        "url": "https://en.wikipedia.org/wiki/Gann_Valley,_South_Dakota"
+      },
+      "explanation": "Gann Valley, South Dakota is the county seat of Buffalo County and is one of the smallest county seats by population in the United States, located in North America."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"R. Stevie Moore\" describes a musician who self-released over 400 albums from his home starting in 1982, later being hailed as a pioneer of DIY home recording. Deeper in the article, it reveals that his father was a famous session musician who played on major hit records. What instrument did R. Stevie Moore's father play professionally in Nashville recording sessions?",
+      "choices": [
+        "Pedal steel guitar",
+        "Bass guitar",
+        "Piano",
+        "Drums"
+      ],
+      "hint": "It's not the two instruments most associated with country twang (pedal steel) or rhythm keys (piano) - think of the low end of the band.",
+      "answerIndex": 1,
+      "article": {
+        "title": "R. Stevie Moore",
+        "url": "https://en.wikipedia.org/wiki/R._Stevie_Moore"
+      },
+      "explanation": "R. Stevie Moore's father, Bob Moore, was a renowned Nashville session bassist who played on numerous hit recordings, including Roy Orbison's 'Oh, Pretty Woman.'"
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Great Stork Derby\" explains what could possibly be in the will of a notorious practical joker, Canadian lawyer Charles Vance Millar. Beyond the baby-having contest he's famous for, Millar also crafted a mischievous bequest aimed at clergymen who publicly preached against drinking. What did he leave to these anti-alcohol ministers, ensuring they'd have to compromise their principles to collect it?",
+      "choices": [
+        "A barrel of aged whiskey",
+        "Shares in a brewery",
+        "A deed to a tavern",
+        "A case of fine wine"
+      ],
+      "hint": "It wasn't a literal container of alcohol, and it wasn't property tied to serving drinks on-site.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Great Stork Derby",
+        "url": "https://en.wikipedia.org/wiki/Great_Stork_Derby"
+      },
+      "explanation": "Millar's will included shares in the O'Keefe Brewing Company left to Protestant ministers who had preached against alcohol, forcing them to choose between their principles and the inheritance."
+    },
+    {
+      "id": "q5",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article describes a permanent art installation built in 2005 that looks exactly like a high end fashion boutique, complete with a stocked window display of real shoes and handbags from an actual luxury brand's collection. The catch is that the doors never open, there is no staff, and the structure was designed to slowly weather and decay over time as a commentary on consumerism and isolation, since it sits along a remote, sparsely traveled highway.",
+      "answer": "North America",
+      "hint": "This location is not in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "Prada Marfa",
+        "url": "https://en.wikipedia.org/wiki/Prada_Marfa"
+      },
+      "explanation": "Prada Marfa is a permanent sculptural installation built to resemble a Prada store, located along U.S. Route 90 near Marfa, Texas, in the United States, which is in North America."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Anthropodermic bibliopegy\" covers the historical practice of binding books using human skin, a custom tied to executed criminals, anatomists, and macabre keepsakes. Deeper in the article, it describes a modern research initiative that uses peptide mass fingerprinting to test whether books rumored to be bound this way are genuine. What is this initiative called?",
+      "choices": [
+        "The Human Skin Archive",
+        "The Anthropodermic Book Project",
+        "The Bibliopegy Research Group",
+        "The Mütter Heritage Initiative"
+      ],
+      "hint": "It's not the option referencing a skin archive, nor the one referencing a heritage initiative.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Anthropodermic bibliopegy",
+        "url": "https://en.wikipedia.org/wiki/Anthropodermic_bibliopegy"
+      },
+      "explanation": "The Anthropodermic Book Project, co-founded by Megan Rosenbloom, uses peptide mass fingerprinting (PMF) to scientifically verify whether books claimed to be bound in human skin actually are."
+    },
+    {
+      "id": "q7",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe article describes a small railway station built mainly to serve a ferry terminal, where passenger trains to the platform were scheduled only around the arrival and departure of boat services rather than on a regular timetable. It closed to everyday passenger use in the mid-2000s, yet for several more years it continued to receive occasional special trains timed to meet cruise ships, making it one of the more sporadically used stops on its network. Eventually all services were withdrawn and the platform fell out of regular use entirely.",
+      "answer": "Europe",
+      "hint": "This location is not in Africa, not in South America, and not in Oceania.",
+      "article": {
+        "title": "Newhaven Marine railway station",
+        "url": "https://en.wikipedia.org/wiki/Newhaven_Marine_railway_station"
+      },
+      "explanation": "Newhaven Marine railway station was located in Newhaven, East Sussex, England, serving the town's ferry port until its closure to regular traffic."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article is about a deceased pet belonging to a South American head of state. The owner, who was elected to lead his country in the 2020s, described the animal as his best friend and even a kind of son. After the pet died, several genetic copies of it were created, and the resulting animals were given names inspired by economic theorists the owner admires. The owner has also claimed to communicate with the deceased animal's spirit for guidance, including on political matters.",
+      "choices": [
+        "Conan (Javier Milei's dog)",
+        "Bo (Barack Obama's dog)",
+        "Sunny (Barack Obama's dog)",
+        "Checkers (Richard Nixon's dog)"
+      ],
+      "hint": "Bo and Sunny were both dogs owned by the same American president and were never cloned or linked to any claims of spiritual communication.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Conan (Javier Milei's dog)",
+        "url": "https://en.wikipedia.org/wiki/Conan_(Javier_Milei%27s_dog)"
+      },
+      "explanation": "The article describes Conan, an English mastiff owned by Argentine president Javier Milei. After Conan's death, Milei had him cloned, naming the clones after libertarian economists, and has claimed to consult Conan's spirit for guidance."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which of these is a real song that appeared on a notable magazine's list of top tracks, yet was long rumored by collectors to not actually exist since no recording or details could be tracked down, until a copy finally turned up 33 years after it was written?",
+      "choices": [
+        "Steady as We Go",
+        "Ready 'n' Steady",
+        "Hold Me Tight Now",
+        "Shake It Loose Baby"
+      ],
+      "answerIndex": 1,
+      "hint": "Two of these titles were never actually recorded under those names and are fabricated for this quiz, narrowing it down to the two remaining genuine sounding entries.",
+      "article": {
+        "title": "Ready 'n' Steady",
+        "url": "https://en.wikipedia.org/wiki/Ready_%27n%27_Steady"
+      },
+      "explanation": "Ready 'n' Steady is a song that gained a mythical reputation among record collectors after appearing on a magazine's list of top songs, with no known recording surfacing until decades after it was composed."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This term describes a practice found in certain cuisines where seafood is prepared and eaten almost immediately after being caught, with freshness taken to an extreme level. The dish has become notable for prompting both curiosity and criticism regarding the treatment of the animals involved.",
+      "choices": [
+        "A practice of eating seafood while it is still alive or freshly killed",
+        "A traditional process of fermenting fish for preservation",
+        "A style of preparing raw meat using specially aged beef",
+        "A technique for preserving seafood through salting and drying"
+      ],
+      "hint": "The correct answer is not about preservation through fermentation, and it does not involve drying food for storage.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Odorigui",
+        "url": "https://en.wikipedia.org/wiki/Odorigui"
+      },
+      "explanation": "Odorigui is a Japanese term describing the practice of eating live seafood, where the dish is served and consumed while the animal is still moving, emphasizing extreme freshness."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
