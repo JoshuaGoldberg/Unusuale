@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-01",
+  "title": "Puzzle No. 97",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.5,
+      "description": "Add a 1.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.7,
+      "description": "Add a 1.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.7,
+      "description": "Skip the current question while still earning 0.7x the points"
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card5",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Puncak Jaya\" describes the highest mountain peak on its continent, notable for holding one of the only equatorial glaciers on Earth despite its tropical latitude. It is included among the famous \"Seven Summits\", a list of the tallest peaks on each continent, and its glaciated summit was first reached by climbers in 1962.",
+      "answer": "Oceania",
+      "hint": "This landmass is not in Europe, North America, or Antarctica.",
+      "article": {
+        "title": "Puncak Jaya",
+        "url": "https://en.wikipedia.org/wiki/Puncak_Jaya"
+      },
+      "explanation": "Puncak Jaya is located in Oceania, on the island of New Guinea, and is recognized as the highest peak of that continent."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Veyshnoria\" describes a fictional breakaway state invented for the purposes of a large joint military exercise. It was portrayed as a separatist territory whose population sought support from an outside military alliance, and the scenario sparked public debate because many observers believed the invented state was a thinly veiled stand-in for a real neighboring nation. The exercise and its backstory drew significant media attention and official denials about who exactly was being represented.",
+      "answer": "Europe",
+      "hint": "This is not located in Africa, the Americas, or Oceania.",
+      "article": {
+        "title": "Veyshnoria",
+        "url": "https://en.wikipedia.org/wiki/Veyshnoria"
+      },
+      "explanation": "Veyshnoria was a fictional country invented for the Zapad 2017 military exercise conducted by Russia and Belarus, widely interpreted as representing a real Eastern European state."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Robert Hanssen\" covers an FBI agent who was secretly recruited to help catch foreign spies, only for investigators to later discover he had been selling secrets to the very adversary he was supposed to help expose. Surprisingly, this same man was also a devout member of which conservative Catholic organization?",
+      "choices": [
+        "Society of St. Pius X",
+        "Opus Dei",
+        "Legionaries of Christ",
+        "Knights of Columbus"
+      ],
+      "hint": "It's not the Legionaries of Christ or the Society of St. Pius X.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Robert Hanssen",
+        "url": "https://en.wikipedia.org/wiki/Robert_Hanssen"
+      },
+      "explanation": "Robert Hanssen was a devout member of Opus Dei, a conservative Catholic organization, even as he spied for the Soviet Union and later Russia for over two decades."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Guided rat\" describes how scientists implanted electrodes in a rat's brain, letting them steer it through obstacle courses, making it twist, turn, climb and even leap on command. The same implant also stimulated one particular brain region to create an artificial sensation that nudged the rat to turn left or right. Which brain region was this?",
+      "choices": [
+        "Hippocampus",
+        "Amygdala",
+        "Barrel cortex",
+        "Cerebellum"
+      ],
+      "hint": "It's not the region tied to long-term memory storage, nor the one linked to fear responses.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Guided rat",
+        "url": "https://en.wikipedia.org/wiki/Guided_rat"
+      },
+      "explanation": "The researchers stimulated the barrel cortex, the brain's whisker-sensory processing area, to simulate the sensation of a whisker being touched, which they used to steer the rat left or right."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Sealed crustless sandwich\" describes a patented peanut butter and jelly sandwich with crimped, sealed edges designed to keep the filling from leaking out. Which company was awarded the patent for this sandwich design in 1999?",
+      "choices": [
+        "Kraft Foods",
+        "General Mills",
+        "J.M. Smucker Company",
+        "Kellogg's"
+      ],
+      "hint": "It's not Kraft Foods or Kellogg's.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Sealed crustless sandwich",
+        "url": "https://en.wikipedia.org/wiki/Sealed_crustless_sandwich"
+      },
+      "explanation": "The J.M. Smucker Company was granted U.S. Patent 6,004,596 in 1999 for the sealed crustless sandwich, later marketed as Uncrustables."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Mountain Home Air Force Base\" covers a U.S. Air Force installation in Idaho that hosts joint training exercises. Buried in the article is the detail that one foreign nation's air force permanently stations a training squadron of F-16 fighters there. Which country's air force maintains this detachment?",
+      "choices": [
+        "Australia",
+        "Singapore",
+        "Israel",
+        "South Korea"
+      ],
+      "hint": "It is not Australia or Israel.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Mountain Home Air Force Base",
+        "url": "https://en.wikipedia.org/wiki/Mountain_Home_Air_Force_Base"
+      },
+      "explanation": "The Republic of Singapore Air Force operates a permanent F-16 training detachment (Peace Carvin II) at Mountain Home Air Force Base."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis term refers to a flat, geometric illustration style that became extremely common on websites, apps, and marketing materials for technology companies and startups in the late 2010s. It typically features simplified human figures with rounded heads, flat colors, elongated or oddly proportioned limbs, and a generally cheerful, inclusive aesthetic meant to convey friendliness and diversity. The style spread rapidly because it was easy to produce with vector illustration tools and stock asset libraries, leading to widespread visual sameness across unrelated brands. By the early 2020s, the look had become so overused that it was frequently mocked online and seen as a symbol of bland, generic branding, prompting some designers to deliberately move away from it.",
+      "choices": [
+        "Startup Modernism",
+        "Flat Design 2.0",
+        "Corporate Memphis",
+        "Big Tech Primitivism"
+      ],
+      "hint": "The actual article's name is not literally about startups, and it doesn't reference 'primitivism' as an art movement either; it draws its name from different terminology entirely.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Corporate Memphis",
+        "url": "https://en.wikipedia.org/wiki/Corporate_Memphis"
+      },
+      "explanation": "The article describes 'Corporate Memphis,' a nickname for a flat illustration style widely used by tech companies, named after its visual similarity to the 1980s Memphis design movement."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual court case? One involved a man who tried to redeem millions of company reward points, worth a few hundred thousand dollars, for a military fighter jet worth over $20 million, and sued the company when they would not hand it over.",
+      "choices": [
+        "Morrison v. Quaker Oats, Inc.",
+        "Leonard v. Pepsico, Inc.",
+        "Caldwell v. Nabisco, Inc.",
+        "Harrison v. Kellogg's, Inc."
+      ],
+      "answerIndex": 1,
+      "hint": "The case was not against a cereal company, so you can rule out Caldwell v. Nabisco, Inc. and Harrison v. Kellogg's, Inc.",
+      "article": {
+        "title": "Leonard v. Pepsico, Inc.",
+        "url": "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc."
+      },
+      "explanation": "A man attempted to claim a Harrier jump jet from Pepsico by redeeming 7 million promotional points worth $700,000, but courts ruled the offer was an obvious joke and not a legitimate contract."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Ninja Golf\" describes a quirky 1990 Atari 7800 game where players literally brawl their way through obstacle courses toward the green, essentially 'putting a hole in your enemies' along the way. Between holes, what could players do with the points they earned by defeating enemies during the course?",
+      "choices": [
+        "Spend them at a pro shop to buy weapon and armor upgrades",
+        "Trade them in for extra lives from a vendor",
+        "Use them to add extra time to the next hole",
+        "Exchange them for a caddy who clears obstacles automatically"
+      ],
+      "hint": "It's not related to gaining more time or summoning helpers to clear the course for you.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Ninja Golf",
+        "url": "https://en.wikipedia.org/wiki/Ninja_Golf"
+      },
+      "explanation": "In Ninja Golf, points earned from defeating enemies could be spent at a pro shop between holes to purchase weapon and armor upgrades for the ninja golfer."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a short holiday television special that aired in the 1970s, built around a common office supply item that was given a cast of characters and a festive storyline. The special was created as a promotional piece for a company that manufactured the item, and it combined simple animation with a seasonal message aimed at family audiences. It remains a curious footnote in the history of corporate-sponsored holiday programming.",
+      "choices": [
+        "A Rubber Band Christmas",
+        "A Paperclip Christmas",
+        "A Thumbtack Christmas",
+        "A Stapler Christmas"
+      ],
+      "hint": "The correct office supply is neither a sharp metal fastener nor a device used to join sheets of paper together.",
+      "answerIndex": 0,
+      "article": {
+        "title": "A Rubber Band Christmas",
+        "url": "https://en.wikipedia.org/wiki/A_Rubber_Band_Christmas"
+      },
+      "explanation": "The article describes 'A Rubber Band Christmas,' a promotional holiday television special centered on rubber bands, created to advertise a rubber band manufacturer."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
