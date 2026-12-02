@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-02",
+  "title": "Puzzle No. 98",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.6,
+      "description": "Add a 1.6x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.3,
+      "description": "Skip the current question while still earning 0.3x the points"
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card5",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual festival held annually in a small Spanish town, where a wild, food-themed celebration takes over the streets each year?",
+      "choices": [
+        "El Festival de la Naranja",
+        "La Carrera del Vino",
+        "La Tomatina",
+        "El Jamón Dorado"
+      ],
+      "answerIndex": 2,
+      "hint": "The real festival isn't centered on judging citrus fruit or racing through vineyards.",
+      "article": {
+        "title": "La Tomatina",
+        "url": "https://en.wikipedia.org/wiki/La_Tomatina"
+      },
+      "explanation": "La Tomatina is an annual festival in Buñol, Spain, featuring a massive tomato fight that traditionally begins once someone retrieves a ham from the top of a greased pole."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Mr. Bungle (album), the self-titled 1991 debut from an already unpredictable band, blends ska, circus music, jazz fusion and funk metal while splicing in samples from pornography, public service announcements, and even a man defecating. Which avant-garde musician took on production duties for this chaotic record?",
+      "choices": [
+        "Trent Reznor",
+        "John Zorn",
+        "Rick Rubin",
+        "Mike Patton"
+      ],
+      "hint": "It wasn't a producer known for industrial rock or for a broad catalog of hip-hop and rock records.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Mr. Bungle (album)",
+        "url": "https://en.wikipedia.org/wiki/Mr._Bungle_(album)"
+      },
+      "explanation": "The album was produced by avant-garde composer and saxophonist John Zorn, who was a major influence on the band."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a musical genre that emerged in the United Kingdom, blending the rhythms and delivery style of hip hop with the aesthetics and mannerisms of a genteel, old fashioned British subculture. Performers often dress in tweed and formal Victorian or Edwardian style attire, rap about tea, pipes, and proper etiquette, and incorporate instruments like the banjolele and ukulele alongside beats. It emerged in the mid to late 2000s and remains a niche but recognized style with a small but devoted following and a handful of notable performers.",
+      "choices": [
+        "Steampunk cabaret",
+        "Chap hop",
+        "Folktronica",
+        "Wonky pop"
+      ],
+      "hint": "The correct answer is not a genre built around steam-powered Victorian-style stage cabaret performance, nor is it a fusion of folk acoustic instrumentation with electronic ambient textures.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Chap hop",
+        "url": "https://en.wikipedia.org/wiki/Chap_hop"
+      },
+      "explanation": "Chap hop is a British musical genre that combines hip hop music and delivery with the aesthetic of traditional 'chap' culture, featuring Victorian/Edwardian dress, posh accents, and instruments like the banjolele, with artists such as Mr. B the Gentleman Rhymer and Professor Elemental."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which of the following is the real name of an Irish politician who added extra words over the years to highlight causes he supported?",
+      "choices": [
+        "Séamus Home Rule Forever Nolan",
+        "Thomas Easter Rising Centenary Byrne",
+        "Seán Dublin Bay Rockall Loftus",
+        "Patrick Free State Anniversary Delaney"
+      ],
+      "answerIndex": 2,
+      "hint": "The real politician's additions were not tied to a historical uprising or to a term for self-governance, so you can rule out the names referencing 'Home Rule' and 'Easter Rising'.",
+      "article": {
+        "title": "Seán Dublin Bay Rockall Loftus",
+        "url": "https://en.wikipedia.org/wiki/Se%C3%A1n_Dublin_Bay_Rockall_Loftus"
+      },
+      "explanation": "Seán Dublin Bay Rockall Loftus was an Irish politician who legally changed his name multiple times to draw attention to political and environmental issues, including Ireland's claim to Rockall."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Emesis Blue\" covers a psychological horror fan film animated using Source Filmmaker and loosely inspired by the lore of the Half-Life video game series. Despite looking like a short fan project, it actually runs for a surprisingly long time. About how long is its total runtime?",
+      "choices": [
+        "77 minutes",
+        "15 minutes",
+        "35 minutes",
+        "150 minutes"
+      ],
+      "hint": "It's longer than a typical short film but doesn't quite stretch into feature-length territory of over two hours.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Emesis Blue",
+        "url": "https://en.wikipedia.org/wiki/Emesis_Blue"
+      },
+      "explanation": "Emesis Blue has a runtime of approximately 77 minutes, making it unusually long for a fan-made animated film."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Now, why would Wikipedia have an article about a legal tactic named after a fictional character? That does not make sense! Which of the following is the real article about a rhetorical strategy that uses confusing, irrelevant arguments to distract from the actual issue at hand?",
+      "choices": [
+        "Yoda rebuttal",
+        "Chewbacca defense",
+        "Gandalf gambit",
+        "Sherlock maneuver"
+      ],
+      "answerIndex": 1,
+      "hint": "The real term is not named after a wizard or a detective.",
+      "article": {
+        "title": "Chewbacca defense",
+        "url": "https://en.wikipedia.org/wiki/Chewbacca_defense"
+      },
+      "explanation": "The Chewbacca defense is a term for a legal strategy that uses nonsensical or irrelevant arguments to confuse jurors, popularized by an episode of South Park."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Cerne Abbas Giant\" describes a very interesting hill figure in the English countryside: a huge naked man carved into a chalk hillside in Dorset, wielding a club and famous for his exaggerated proportions. For centuries people assumed he was ancient, but in 2021 scientists used optically stimulated luminescence dating on soil samples from his outline to pin down when he was actually created. What era did this analysis suggest the figure dates to?",
+      "choices": [
+        "Roman era",
+        "Late Saxon period",
+        "Bronze Age",
+        "Victorian era"
+      ],
+      "hint": "It's not the Bronze Age, and it's not the Victorian era.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Cerne Abbas Giant",
+        "url": "https://en.wikipedia.org/wiki/Cerne_Abbas_Giant"
+      },
+      "explanation": "Scientific dating in 2021 revealed that the chalk used to construct the Giant likely dates from the late Saxon period (around 700-1100 AD), much later than the prehistoric origins many had assumed."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis medical condition involves the sudden onset of neurological symptoms, such as paralysis, blindness, tremors, or seizures, that cannot be explained by any underlying physical disease process. It is often triggered or worsened by psychological stress or emotional trauma, and historically was closely associated with the concept of hysteria. Diagnosis usually requires ruling out other neurological and medical conditions, and treatment commonly involves psychotherapy along with physical rehabilitation.",
+      "choices": [
+        "Factitious disorder",
+        "Somatic symptom disorder",
+        "Conversion disorder",
+        "Dissociative identity disorder"
+      ],
+      "hint": "The correct answer is not about a person intentionally faking illness for attention (that rules out one choice), and it does not involve the presence of multiple distinct personality states (that rules out another).",
+      "answerIndex": 2,
+      "article": {
+        "title": "Conversion disorder",
+        "url": "https://en.wikipedia.org/wiki/Conversion_disorder"
+      },
+      "explanation": "The article describes conversion disorder, a condition in which patients experience genuine neurological symptoms like paralysis or seizures that have no identifiable physical cause and are believed to stem from psychological stress, historically linked to the concept of hysteria."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "This Wikipedia article covers the spread of a virus to one of the most remote and sparsely inhabited regions on Earth, where the population consists almost entirely of rotating scientific and support staff at research stations rather than permanent residents. It was notable for being among the last places on the planet to report any cases, with the first confirmed outbreak occurring in December 2020 at a research base, where dozens of personnel tested positive despite strict isolation protocols meant to keep the area virus free.",
+      "answer": "Antarctica",
+      "hint": "This location is not in Africa, Asia, or South America.",
+      "article": {
+        "title": "COVID-19 pandemic in Antarctica",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Antarctica"
+      },
+      "explanation": "The article describes the COVID-19 outbreak at a research station in Antarctica, making it the final continent to report cases."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article compiles a long list of informal, often humorous or affectionate nicknames that a two-term American president gave to aides, members of Congress, journalists, and foreign leaders throughout his time in office. The nicknames reflected his folksy, nickname-heavy communication style and became a notable part of his public persona.",
+      "choices": [
+        "List of nicknames used by Donald Trump",
+        "List of nicknames used by Winston Churchill",
+        "List of nicknames used by George W. Bush",
+        "List of nicknames used by Dwight D. Eisenhower"
+      ],
+      "hint": "The president in question served two full terms in office, which rules out the British wartime leader who was never a U.S. president, and the more recent American leader who has so far completed only one term.",
+      "answerIndex": 2,
+      "article": {
+        "title": "List of nicknames used by George W. Bush",
+        "url": "https://en.wikipedia.org/wiki/List_of_nicknames_used_by_George_W._Bush"
+      },
+      "explanation": "The article catalogs the many nicknames George W. Bush gave to political allies, opponents, reporters, and world leaders, a habit widely noted during his presidency."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
