@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-03",
+  "title": "Puzzle No. 99",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2,
+      "description": "Add a 2x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.9,
+      "description": "Skip the current question while still earning 0.9x the points"
+    },
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.7,
+      "description": "Skip the current question while still earning 0.7x the points"
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card5",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nIn 2014 a band released a recording consisting entirely of tracks with no audible content, encouraging fans to play it on a repeat loop through a popular streaming service overnight. The goal was to accumulate royalty payments from the streams, which the band then used to fund a free concert tour for its supporters. The release was eventually removed from the platform after it was determined to violate the service's terms regarding content intended to manipulate royalty payouts.",
+      "choices": [
+        "Hushwave",
+        "Sleepify",
+        "NoiseNull",
+        "SilentStream"
+      ],
+      "hint": "The real title does not contain the word 'noise' or the word 'wave,' which rules out two of these choices.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Sleepify",
+        "url": "https://en.wikipedia.org/wiki/Sleepify"
+      },
+      "explanation": "Sleepify was a 2014 Spotify album by the band Vulfpeck, made up entirely of silent tracks. Fans were encouraged to stream it while sleeping to generate royalties, which Vulfpeck used to fund a free tour. Spotify eventually removed it for violating their terms of service."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "In the mid-1980s, investigators discovered that some producers in a European country had been illegally adding a toxic chemical compound, normally used in antifreeze, to their products in order to make cheap items taste richer and sweeter, mimicking a more expensive, high-quality variety. The revelation caused a major scandal, severely damaged the country's export industry and international reputation, and led to the introduction of much stricter quality control laws and labeling regulations in that industry.\n\nWhich unusual article does this describe?",
+      "choices": [
+        "A scandal over synthetic additives in French perfume production",
+        "A scandal over adulterated olive oil in Mediterranean Europe",
+        "A scandal over toxic additives in Austrian wine production",
+        "A scandal over counterfeit medicine tablets in Eastern Europe"
+      ],
+      "hint": "The correct answer does not involve cosmetics or medicine; it relates to a food or drink product that was adulterated to taste better and sweeter, not to look or work better.",
+      "answerIndex": 2,
+      "article": {
+        "title": "1985 Austrian diethylene glycol wine scandal",
+        "url": "https://en.wikipedia.org/wiki/1985_Austrian_diethylene_glycol_wine_scandal"
+      },
+      "explanation": "The article describes the 1985 Austrian wine scandal, in which some winemakers added diethylene glycol to cheap wines to make them taste sweeter and richer, mimicking expensive late-harvest wines. The scandal devastated Austria's wine export industry and led to strict new wine quality laws."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of these archaeological discoveries describes several remarkably preserved young individuals found high in a South American mountain range?",
+      "choices": [
+        "Twins of Atacama",
+        "Iceman of the Puna",
+        "Children of Llullaillaco",
+        "Maidens of Nazca"
+      ],
+      "answerIndex": 2,
+      "hint": "The real article is not about a single person, and it does not involve twins.",
+      "article": {
+        "title": "Children of Llullaillaco",
+        "url": "https://en.wikipedia.org/wiki/Children_of_Llullaillaco"
+      },
+      "explanation": "The Children of Llullaillaco are three remarkably preserved mummified Inca children discovered atop Mount Llullaillaco on the Argentina-Chile border in 1999."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Kapo (mythology)\" covers a Hawaiian goddess famed for an extraordinary bodily trick: she could detach a certain body part and send it flying off on its own, once using this power to lure away a lustful pig demigod chasing her sister Pele. What body part could Kapo detach and send flying?",
+      "choices": [
+        "Her tongue",
+        "Her eyes",
+        "Her genitals",
+        "Her breasts"
+      ],
+      "hint": "It was not a part of her face, and it was not used for feeding or nursing.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Kapo (mythology)",
+        "url": "https://en.wikipedia.org/wiki/Kapo_(mythology)"
+      },
+      "explanation": "Kapo was known for having a detachable, flying vagina, which she used to distract the pig demigod Kamapua'a so her sister Pele could escape."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "This Wikipedia article discusses a widely noted variant pronunciation of a common English word, often regarded by many as a mispronunciation despite its frequent use by various notable speakers. It explores the phonetic process behind this alteration, theories about its origin, and lists public figures known for using it.",
+      "choices": [
+        "Warsh",
+        "Liberry",
+        "Nucular",
+        "Expresso"
+      ],
+      "hint": "The word in question has nothing to do with hot beverages, and it is not about how people pronounce a household chore like washing clothes.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Nucular",
+        "url": "https://en.wikipedia.org/wiki/Nucular"
+      },
+      "explanation": "The article describes 'nucular,' a common variant pronunciation of 'nuclear' used by several public figures, including U.S. presidents, and often considered a mispronunciation despite its widespread use."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Ganesha drinking milk miracle\" describes a 1995 event where statues of Hindu deities appeared to drink milk offered by worshippers, sparking a worldwide sensation within hours. Scientists who investigated the event pointed to an everyday physical process to explain why the milk seemed to vanish from spoons and saucers near the statues. What physical phenomenon did they cite?",
+      "choices": [
+        "Static electricity",
+        "Thermal expansion",
+        "Capillary action",
+        "Chemical reaction with stone"
+      ],
+      "hint": "It's not related to heat or electricity.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ganesha drinking milk miracle",
+        "url": "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle"
+      },
+      "explanation": "Scientists explained that capillary action and surface tension caused the milk to spread thinly over the statues and drip away, creating the illusion that the idols were drinking it."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "This article covers a pet animal that briefly became the nominal leader of a satirical political party in the United Kingdom following the death of the party's eccentric founder in the late 1990s. The animal's \"leadership\" was largely a publicity stunt and symbolic gesture, generating media attention and amusement, before a human successor was formally chosen to take over the party's leadership.",
+      "choices": [
+        "A dog that was named honorary mayor of a small American town",
+        "A parrot that inherited a seat on a corporate board",
+        "A cat that became the symbolic leader of a joke political party",
+        "A goat that was enlisted as a mascot for a military regiment"
+      ],
+      "hint": "Two of the incorrect choices involve a corporate board seat and a military mascot role, not a political party.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Catmando",
+        "url": "https://en.wikipedia.org/wiki/Catmando"
+      },
+      "explanation": "Catmando was a cat owned by Screaming Lord Sutch, founder of the Official Monster Raving Loony Party. After Sutch's death in 1999, Catmando was briefly declared the party's leader in a publicity stunt before a human leader was officially appointed."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nIn the 1970s, a wave of local government reforms in parts of Europe led to many small towns being merged into larger administrative units. One such merger created a new combined municipality out of three previously separate towns. However, the merger proved deeply unpopular with residents, and after a public referendum demonstrated overwhelming opposition, the merger was reversed just a couple of years later, with the original towns restored as independent municipalities. This made it one of the rare cases where a 20th century municipal consolidation was undone by popular demand.",
+      "choices": [
+        "Lahn, Hesse",
+        "Ruhrstadt",
+        "Wattenscheid",
+        "Hannoversch Münden"
+      ],
+      "hint": "The correct answer is located along a river in central Germany, unlike two of the other choices, which are associated with the Ruhr industrial region.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Lahn, Hesse",
+        "url": "https://en.wikipedia.org/wiki/Lahn,_Hesse"
+      },
+      "explanation": "The article describes Lahn, Hesse, a short-lived municipality formed in 1977 by merging the towns of Wetzlar, Giessen, and others along the Lahn River. After strong public opposition and a referendum, the merger was dissolved in 1979, restoring the original towns."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Wikigacha\" describes a project that turns the entire online encyclopedia into a gacha game, complete with randomized pulls and rarity tiers for articles, in a way that is every bit as absurd as it sounds. In this system, which kind of article ends up classified as the rarest, most prized pull?",
+      "choices": [
+        "Articles with the most page views",
+        "Articles tagged as 'Featured Articles'",
+        "Obscure articles with very low page views",
+        "Articles about living people"
+      ],
+      "hint": "It's not the articles that get the most attention, and it's not based on an official Wikipedia quality label.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Wikigacha",
+        "url": "https://en.wikipedia.org/wiki/Wikigacha"
+      },
+      "explanation": "The system flips typical popularity logic: obscure, rarely-viewed articles are treated as the rarest and most valuable 'pulls', while heavily-viewed articles are common."
+    },
+    {
+      "id": "q10",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Neutrality Monument\" describes a large tripod shaped structure built to commemorate a nation's officially declared status of permanent neutrality. It was originally topped by a rotating gold plated statue of the country's leader that turned throughout the day to always face the sun, a feature that was dismantled after a change in government. The monument was also physically relocated from a prominent central square to a spot on the outskirts of the capital.",
+      "answer": "Asia",
+      "hint": "This location is not in Africa, not in the Americas, and not in Oceania.",
+      "article": {
+        "title": "Neutrality Monument",
+        "url": "https://en.wikipedia.org/wiki/Neutrality_Monument"
+      },
+      "explanation": "The Neutrality Monument is located in Ashgabat, Turkmenistan, which is in Asia."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
