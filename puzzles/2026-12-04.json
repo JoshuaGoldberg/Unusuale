@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-04",
+  "title": "Puzzle No. 100",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2.6,
+      "description": "Add a 2.6x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nA legal loophole was discovered within a section of a large national park, caused by the overlap of two different judicial districts. Because of strict constitutional requirements about where a jury must be drawn from, a legal scholar argued that someone committing a crime in this specific strip of land could theoretically escape prosecution entirely, since no qualified jury could legally be assembled. Despite the theory being widely discussed, it has never actually been tested in court.",
+      "answer": "North America",
+      "hint": "This is not in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "Zone of Death (Yellowstone)",
+        "url": "https://en.wikipedia.org/wiki/Zone_of_Death_(Yellowstone)"
+      },
+      "explanation": "The Zone of Death is a legal anomaly located within Yellowstone National Park, which spans parts of Wyoming, Montana, and Idaho in the United States, North America."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article explores a popular misconception about a fundamental mathematical constant used in circle geometry, the idea that it equals a simple whole number rather than being an endless, non-repeating decimal. The piece traces this myth to a biblical passage describing a round object's measurements and to a famous 19th-century American legislative episode that is often misremembered as having tried to officially fix this constant's value.",
+      "choices": [
+        "Indiana Pi Bill",
+        "Squaring the circle",
+        "Pi is 3",
+        "0.999..."
+      ],
+      "hint": "It's not about an unsolvable geometric construction problem, and it's not about proving that a repeating decimal equals one.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Pi is 3",
+        "url": "https://en.wikipedia.org/wiki/Pi_is_3"
+      },
+      "explanation": "The article 'Pi is 3' examines the widespread misconception that pi equals exactly 3, a notion often traced to a biblical description of a circular basin in 1 Kings 7:23 and sometimes mistakenly linked to the Indiana Pi Bill of 1897."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real, unusual event from early Reformation-era Europe, where a dispute arose over whether a certain food could be eaten during the Lenten fasting period?",
+      "choices": [
+        "Incident of the Smoked Herring",
+        "Dispute of the Butter Letters",
+        "Affair of the Sausages",
+        "Controversy of the Lenten Loaves"
+      ],
+      "answerIndex": 2,
+      "hint": "The real event centered on a type of meat, which rules out the choices involving dairy and baked goods.",
+      "article": {
+        "title": "Affair of the Sausages",
+        "url": "https://en.wikipedia.org/wiki/Affair_of_the_Sausages"
+      },
+      "explanation": "The Affair of the Sausages was an early event in the Swiss Protestant Reformation, sparked by a public debate over eating sausages during Lent."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "In the past, a group of experienced outdoor travelers set out on an expedition and never returned. When a search party eventually located their campsite, they found the shelter had been cut open from the inside, and the group's belongings were left behind as they fled into freezing conditions, some barely dressed for the weather. Several bodies showed severe and unexplained injuries, and an official investigation concluded that an unknown force had caused their deaths. The case remains unsolved to this day, having inspired many theories ranging from natural disasters and secret military tests to more far-fetched explanations involving the paranormal.",
+      "choices": [
+        "The Franklin Expedition disaster",
+        "The Roanoke Colony disappearance",
+        "The Dyatlov Pass incident",
+        "The Mary Celeste disappearance"
+      ],
+      "hint": "This event did not take place aboard a ship, and it did not involve a colonial settlement.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Dyatlov Pass incident",
+        "url": "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident"
+      },
+      "explanation": "The article describes the Dyatlov Pass incident, in which nine hikers died mysteriously in the Ural Mountains in 1959, an event that remains unexplained and has generated numerous theories over the decades."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis was a low-cost American airline that launched in the early 1990s and quickly grew by offering extremely cheap fares and a no-frills business model. It gained a reputation for aggressive expansion and cost-cutting, but its safety practices came under intense scrutiny after a catastrophic 1996 crash was traced to improperly handled hazardous cargo in the cargo hold. The resulting investigation and public backlash prompted major changes to aviation safety regulations in the United States. The carrier later merged with another airline, and the combined company adopted the other airline's name rather than its own.",
+      "choices": [
+        "Western Pacific Airlines",
+        "ValuJet Airlines",
+        "Kiwi International Air Lines",
+        "Midway Airlines"
+      ],
+      "hint": "The correct airline was based in Atlanta and merged with a carrier whose name survived the merger; two of the other airlines never merged with anyone and ceased operations outright, so they can be ruled out.",
+      "answerIndex": 1,
+      "article": {
+        "title": "ValuJet Airlines",
+        "url": "https://en.wikipedia.org/wiki/ValuJet_Airlines"
+      },
+      "explanation": "The article describes ValuJet Airlines, a budget carrier known for its 1996 Flight 592 crash in the Everglades, caused by improperly stored oxygen generators. The fallout led to stricter FAA oversight, and ValuJet later merged with AirTran Airways, taking on the AirTran name."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article catalogs instances throughout history where elected representatives have engaged in physical altercations, scuffles, and even deadly confrontations during official government proceedings, spanning many countries and centuries, from fistfights to the use of weapons during official sessions.",
+      "choices": [
+        "Assembly rioting",
+        "Legislative violence",
+        "Political bloodshed",
+        "Parliamentary brawling"
+      ],
+      "hint": "The correct term does not specifically mean large-scale street uprisings, nor does it refer only to killings and bodily harm, so you can rule out the choice describing mass unrest and the one implying fatal injury alone.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Legislative violence",
+        "url": "https://en.wikipedia.org/wiki/Legislative_violence"
+      },
+      "explanation": "The article 'Legislative violence' documents cases of physical violence occurring within legislative bodies worldwide, including brawls, assaults, and even killings among lawmakers during official sessions, spanning numerous countries and historical periods."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis British television personality first gained nationwide attention after entering a reality competition show as the sole ordinary member of the public competing against a cast of famous contestants, and went on to win the series. She later became a regular fixture in British tabloid media and reality television, and has also been open publicly about parenting a child with a developmental disability.",
+      "choices": [
+        "Chantelle Houghton",
+        "Kerry Katona",
+        "Jade Goody",
+        "Nikki Grahame"
+      ],
+      "hint": "The correct answer is not someone who was already a pop star before appearing on television, and is not someone who became infamous for a racism row during a celebrity reality show appearance.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Chantelle Houghton",
+        "url": "https://en.wikipedia.org/wiki/Chantelle_Houghton"
+      },
+      "explanation": "Chantelle Houghton rose to fame in 2006 when she entered Celebrity Big Brother as the only non-celebrity contestant, disguised as a member of a pop group, and ended up winning the series."
+    },
+    {
+      "id": "q8",
+      "type": "continent",
+      "prompt": "The Wikipedia article covers a distinctive series of small roadside structures built from poured and precast concrete in a city during the 1970s and 1980s. These shelters were designed with striking geometric, modernist shapes rather than standard utilitarian forms, and several examples have since been recognized for their architectural or heritage value and preserved despite changes to public transport infrastructure around them.",
+      "answer": "Oceania",
+      "hint": "This is not in Africa, not in South America, and not in Antarctica.",
+      "article": {
+        "title": "Concrete bus shelters in Canberra",
+        "url": "https://en.wikipedia.org/wiki/Concrete_bus_shelters_in_Canberra"
+      },
+      "explanation": "The shelters are located in Canberra, the capital city of Australia, which is part of Oceania."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article explores a long running debate in music journalism between two opposing viewpoints: one that privileges guitar driven, supposedly authentic sounding music as inherently more serious or worthy, and another that pushes back against that bias by celebrating catchy, dance oriented, commercially successful songs on their own merits. It traces the debate's roots to the British music press in the 1980s and its resurgence in American criticism during the 2000s, discussing writers who reassessed highly commercial artists and questioned whether certain genres are unfairly dismissed as less legitimate.",
+      "choices": [
+        "Guilty pleasure",
+        "Albums versus singles debate",
+        "Rockism and poptimism",
+        "Music snobbery"
+      ],
+      "hint": "The answer is not about the embarrassment of liking certain songs, nor about the format rivalry between full length records and individual tracks.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Rockism and poptimism",
+        "url": "https://en.wikipedia.org/wiki/Rockism_and_poptimism"
+      },
+      "explanation": "The article covers rockism, the belief that guitar based rock music is more authentic and valuable than other genres, and poptimism, the critical backlash that champions pop and dance music on equal footing, tracing the terms from 1980s British music writing to their prominent revival in American music criticism in the 2000s."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This article discusses an American man who became known for undergoing extensive body modification procedures over several decades in an effort to resemble a particular animal. His transformations included facial tattooing, implants to alter the shape of his face, pointed ear reshaping, and filed teeth. He gained media attention and internet notoriety for his appearance before his death in 2012.",
+      "choices": [
+        "A man who modified his body to resemble a wolf",
+        "A man who modified his body to resemble a big cat",
+        "A man who modified his body to resemble a lizard",
+        "A man who modified his body to resemble a bird"
+      ],
+      "hint": "The subject's facial modifications, such as pointed ears and filed teeth, suggest a mammal rather than a reptile or bird, ruling out those two options.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Stalking Cat",
+        "url": "https://en.wikipedia.org/wiki/Stalking_Cat"
+      },
+      "explanation": "The article is about Stalking Cat (Dennis Avner), an American man famous for extensive body modifications intended to make him resemble a tiger, including facial tattoos, implants, and surgically altered features."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
