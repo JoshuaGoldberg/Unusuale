@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-05",
+  "title": "Puzzle No. 101",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Baarle-Hertog\" describes a border area made up of dozens of intermingled parcels of land, some of which sit inside pockets that are themselves inside other pockets, creating one of the world's rare triple-layered enclaves. If you stood on this particular sliver of land, you would technically be surrounded by territory of one country, which is itself surrounded by the other country, which is surrounded by the first country again. Which country actually owns this very rare third-order enclave?",
+      "choices": [
+        "Luxembourg",
+        "Netherlands",
+        "France",
+        "Belgium"
+      ],
+      "hint": "It's not Luxembourg or France, since neither of those countries borders this area at all.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Baarle-Hertog",
+        "url": "https://en.wikipedia.org/wiki/Baarle-Hertog"
+      },
+      "explanation": "Baarle contains a famous third-order enclave: a small Dutch parcel of land located inside a Belgian enclave, which itself lies inside Dutch territory, which in turn lies inside Belgium."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which of the following describes a real hoax involving a controversial film that never actually existed, yet still managed to spark public outrage based purely on rumor?",
+      "choices": [
+        "Alien Autopsy Film hoax",
+        "Satanic Cartoon hoax",
+        "Gay Jesus film hoax",
+        "Haunted Doll Documentary hoax"
+      ],
+      "answerIndex": 2,
+      "hint": "The real hoax did not involve any extraterrestrial or paranormal themes.",
+      "article": {
+        "title": "Gay Jesus film hoax",
+        "url": "https://en.wikipedia.org/wiki/Gay_Jesus_film_hoax"
+      },
+      "explanation": "The hoax falsely claimed that a film depicting Jesus as gay was being produced, sparking widespread public backlash even though no such film actually existed."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Fairy chess piece\" covers unconventional chess pieces with unusual powers that can be thrown into a game to spice things up. One such piece leaps like a knight, but then keeps leaping again and again in that same direction, unlike an ordinary knight which only moves once per turn. What is this piece called?",
+      "choices": [
+        "Camel",
+        "Amazon",
+        "Nightrider",
+        "Grasshopper"
+      ],
+      "hint": "It's not the hybrid piece that combines queen and knight moves, and it's not the piece that must hop over another piece to land just beyond it.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Fairy chess piece",
+        "url": "https://en.wikipedia.org/wiki/Fairy_chess_piece"
+      },
+      "explanation": "The Nightrider is a fairy chess piece that can make repeated knight-move leaps in a straight line across the board, rather than just a single knight move."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis term refers to a type of small-scale, self-declared \"nation\" that emerged in a certain country, mostly during the 1980s, often set up by rural towns or villages as a tourism and local-revitalization gimmick. These entities typically issued their own novelty passports, currency, flags, and stamps, and held mock ceremonies or events, but held no actual legal sovereignty or international recognition. They were primarily meant to attract visitors and boost local pride rather than function as genuine political states.",
+      "choices": [
+        "Sealand-style offshore platforms",
+        "Mini-dokuritsukoku",
+        "Principality tourist resorts",
+        "Model United Nations villages"
+      ],
+      "hint": "The answer is not the choice describing an offshore platform claim, nor the one describing simulated diplomatic youth events.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Mini-dokuritsukoku",
+        "url": "https://en.wikipedia.org/wiki/Mini-dokuritsukoku"
+      },
+      "explanation": "Mini-dokuritsukoku (\"mini independent countries\") were playful, self-declared micronations created by Japanese towns and villages, especially in the 1980s, as tourism and community-building projects, complete with their own symbolic passports, currencies, and flags, despite having no real political independence."
+    },
+    {
+      "id": "q5",
+      "type": "continent",
+      "prompt": "This article describes a municipality that shares an extraordinarily tangled border with a neighboring town, creating dozens of exclaves and enclaves so intertwined that some buildings have their front door in one territory and their back door in another. This bizarre patchwork dates back to medieval treaties and land divisions between feudal lords, and today the border lines are marked with small crosses set into the pavement, running literally through shops, cafes, and homes.",
+      "answer": "Europe",
+      "hint": "This location is not in Africa, Asia, or North America.",
+      "article": {
+        "title": "Baarle-Nassau",
+        "url": "https://en.wikipedia.org/wiki/Baarle-Nassau"
+      },
+      "explanation": "Baarle-Nassau is a municipality in the Netherlands, famous for its complicated border with the Belgian town of Baarle-Hertog, which creates numerous enclaves and exclaves within its territory."
+    },
+    {
+      "id": "q6",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis small Roman Catholic chapel is decorated almost entirely with human bones, estimated to be the remains of between 40,000 and 70,000 people. Garlands of skulls, pyramids of bones, and even a chandelier incorporating every bone in the human body were arranged by a woodcarver in the late 19th century. The site began as a simple cemetery that became famous after soil from a sacred location was spread there, leading to a surge in burials and the eventual need to store and artistically arrange the excess remains.",
+      "answer": "Europe",
+      "hint": "This continent is not in the Americas, not in Oceania, and not in Antarctica.",
+      "article": {
+        "title": "Sedlec Ossuary",
+        "url": "https://en.wikipedia.org/wiki/Sedlec_Ossuary"
+      },
+      "explanation": "The Sedlec Ossuary is a chapel located in Kutná Hora, Czech Republic, which is in Europe."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Schichlegruber Doing the Lambeth Walk\" describes a 1942 British propaganda short that recut captured Nazi newsreel footage so that Adolf Hitler appeared to dance to a jaunty popular tune. According to the article, which top Nazi official reportedly stormed out of a screening of the film in a rage?",
+      "choices": [
+        "Heinrich Himmler",
+        "Rudolf Hess",
+        "Joseph Goebbels",
+        "Hermann Göring"
+      ],
+      "hint": "He wasn't the head of the SS or the Luftwaffe.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Schichlegruber Doing the Lambeth Walk",
+        "url": "https://en.wikipedia.org/wiki/Schichlegruber_Doing_the_Lambeth_Walk"
+      },
+      "explanation": "The article notes that Joseph Goebbels, Hitler's propaganda minister, was reportedly so furious when he saw the film that he stormed out of the screening room."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers an American man who, in the early 1980s, confessed to committing several hundred murders across the United States, a number investigators and journalists later concluded was almost certainly exaggerated or outright fabricated. His claims led a multi-state task force to credit him with closing many open homicide cases, a practice that was later heavily criticized as unreliable. He was convicted of multiple murders and sentenced to death, though his sentence was eventually commuted due to doubts about the accuracy of one particular confession.",
+      "choices": [
+        "Ted Bundy",
+        "Henry Lee Lucas",
+        "Albert Fish",
+        "Ottis Toole"
+      ],
+      "hint": "This person's crimes were centered in the southern and central United States, not the Pacific Northwest, and his case is not associated with cannibalism, which rules out two of the choices.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Henry Lee Lucas",
+        "url": "https://en.wikipedia.org/wiki/Henry_Lee_Lucas"
+      },
+      "explanation": "Henry Lee Lucas was an American serial killer who confessed to hundreds of murders, many of which were later proven impossible or false, leading to widespread criticism of the task force that credited him with solving many cold cases. He was sentenced to death but it was commuted after doubts arose about one specific confession."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "This Wikipedia article describes a public art installation that links two city plazas through a continuous, round-the-clock video livestream, letting strangers in each location see, wave to, and interact with one another in real time. Unveiled in 2024 by an artist and a nonprofit organization, the project was meant to foster a sense of human connection across distance. Within weeks of opening, however, it drew attention for both touching moments between strangers and disruptive incidents that forced temporary shutdowns.",
+      "answer": "North America",
+      "hint": "This half of the installation is not found in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "New York–Dublin Portal",
+        "url": "https://en.wikipedia.org/wiki/New_York%E2%80%93Dublin_Portal"
+      },
+      "explanation": "The portal connects a plaza in New York City, United States (North America), with one in Dublin, Ireland (Europe), through a live video feed."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual observance day that advocates for a specific clothing related freedom for one group of people?",
+      "choices": [
+        "World Naked Gardening Day",
+        "National Bare Shoulders Day",
+        "Go Topless Day",
+        "International Underwear Day"
+      ],
+      "answerIndex": 2,
+      "hint": "The event is not centered on gardening activities, nor does it focus on undergarments.",
+      "article": {
+        "title": "Go Topless Day",
+        "url": "https://en.wikipedia.org/wiki/Go_Topless_Day"
+      },
+      "explanation": "Go Topless Day is an annual event advocating for topfreedom, the right of women to go topless in public just as men can."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
