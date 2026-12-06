@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-06",
+  "title": "Puzzle No. 102",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.5,
+      "description": "Add a 3.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.3,
+      "description": "Add a 3.3x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "gain": 750,
+      "loss": 450,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 750 additional points on a correct answer but lose 450 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which of the following is a real musician with an unusual story: a 1960s singer-songwriter who never saw a cent from his songs or records, was long rumored to have died young, but then reappeared decades later online to finally tell his own side of the story?",
+      "choices": [
+        "Terry Caldwell",
+        "Bobby Jameson",
+        "Danny Holloway",
+        "Jimmy Fenwick"
+      ],
+      "answerIndex": 1,
+      "hint": "The real answer is not Terry Caldwell, a doo-wop backing vocalist, or Jimmy Fenwick, a session guitarist from the same era.",
+      "article": {
+        "title": "Bobby Jameson",
+        "url": "https://en.wikipedia.org/wiki/Bobby_Jameson"
+      },
+      "explanation": "Bobby Jameson was a hippie-era singer-songwriter cheated out of royalties for his music, long presumed dead, who resurfaced in 2007 via a blog to reveal the truth about his troubled life."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"List of silent musical compositions\" catalogs pieces of music that are intentionally performed without making any sound. One entry on this list is widely regarded as one of the most famous and influential classical compositions of the 20th century, consisting of a performer sitting at an instrument without playing for a set duration. Which composer wrote this landmark work?",
+      "choices": [
+        "Igor Stravinsky",
+        "Philip Glass",
+        "John Cage",
+        "Arnold Schoenberg"
+      ],
+      "hint": "Eliminate the composer known for 'The Rite of Spring' and the one known for minimalist film scores like 'Koyaanisqatsi'.",
+      "answerIndex": 2,
+      "article": {
+        "title": "List of silent musical compositions",
+        "url": "https://en.wikipedia.org/wiki/List_of_silent_musical_compositions"
+      },
+      "explanation": "The famous silent composition is John Cage's '4'33\"' (1952), in which the performer does not play their instrument for four minutes and thirty-three seconds."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "High in a remote mountain valley sits a small glacial lake that became famous for an eerie discovery: the scattered skeletal remains of several hundred people, some still accompanied by jewelry, leather, and other personal items preserved by the cold. For decades the origin of these remains puzzled researchers, with theories ranging from a lost army to travelers caught in a sudden storm. Modern genetic analysis later revealed the bones belonged to people of varied ancestries who died in at least two separate episodes centuries apart, deepening rather than solving the mystery of how they came to rest at this isolated site.",
+      "choices": [
+        "Lake Natron",
+        "Dozmary Pool",
+        "Roopkund",
+        "Lake Baikal"
+      ],
+      "hint": "The lake is not in Africa and it is not the largest freshwater lake in the world.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Roopkund",
+        "url": "https://en.wikipedia.org/wiki/Roopkund"
+      },
+      "explanation": "The article describes Roopkund, a high-altitude lake in the Indian Himalayas known for the hundreds of ancient human skeletons found around its shores, whose mixed genetic origins and multiple time periods of death have made their presence a long-standing mystery."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Egmont National Park notes that its boundary forms a near-perfect circle around the central peak, a shape chosen deliberately rather than following natural features. What is the approximate radius of this circular boundary, measured from the summit at its center?",
+      "choices": [
+        "9.6 kilometers",
+        "25 kilometers",
+        "2 kilometers",
+        "50 kilometers"
+      ],
+      "hint": "The distance is far too short to be 25 or 50 kilometers, since the park itself is a relatively compact reserve, but it's also not as tiny as 2 kilometers, which would barely extend past the mountain's base.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Egmont National Park",
+        "url": "https://en.wikipedia.org/wiki/Egmont_National_Park"
+      },
+      "explanation": "The park's boundary was drawn as a circle with a radius of about 9.6 kilometers (6 miles) from the summit of Mount Taranaki/Egmont, originally to protect forested water catchment areas, resulting in the park's distinctive circular shape visible on maps."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a pop song released in the mid 1980s in the United Kingdom, created by setting lyrics to the instrumental theme music of a popular television soap opera. It was performed by an actress who starred in the show at the time, and the single became a surprise chart hit, reaching the top five on the national singles chart.",
+      "choices": [
+        "Anyone Can Fall in Love",
+        "Only Fools and Horses Theme",
+        "Grange Hill Forever",
+        "Brookside Blues"
+      ],
+      "hint": "The correct answer is not the choice referencing a sitcom, nor the one referencing a children's drama series.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Anyone Can Fall in Love",
+        "url": "https://en.wikipedia.org/wiki/Anyone_Can_Fall_in_Love"
+      },
+      "explanation": "The song 'Anyone Can Fall in Love' set lyrics to the EastEnders theme tune and was performed by Anita Dobson, who played Angie Watts on the show. It reached number 4 on the UK Singles Chart in 1986."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "This practice refers to a form of punishment or interrogation technique in which a person was suspended in a way that restricted breathing, but was not left to die, sometimes being revived afterward. Historically it was used both as a method of torture to extract confessions and, in some cases, as a botched execution from which the condemned survived. Accounts of this practice appear in various historical and legal records across different centuries.",
+      "choices": [
+        "Half-hanging",
+        "Keelhauling",
+        "Thumbscrew interrogation",
+        "Water cure torture"
+      ],
+      "hint": "The correct answer specifically involves restricted airflow through suspension, unlike the other three methods which involve dragging through water, crushing of fingers, or forced ingestion of liquid.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Half-hanging",
+        "url": "https://en.wikipedia.org/wiki/Half-hanging"
+      },
+      "explanation": "The article describes 'half-hanging,' a historical practice where a person was partially hanged, either as a form of torture to extract confessions or as a failed execution attempt from which the victim sometimes survived."
+    },
+    {
+      "id": "q7",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Vennbahn\" covers a railway line that was built in the 19th century to haul coal and iron ore. After political borders were redrawn following a major war, the land the tracks ran on stayed under the control of one country while slivers of territory along the route, and even some villages, ended up legally belonging to a different country, creating a string of odd little exclaves. Today the disused line has been turned into one of the longest cycling paths in the world, still threading through these leftover border quirks.",
+      "answer": "Europe",
+      "hint": "This place is not in Africa, not in Asia, and not in Oceania.",
+      "article": {
+        "title": "Vennbahn",
+        "url": "https://en.wikipedia.org/wiki/Vennbahn"
+      },
+      "explanation": "The Vennbahn is a railway line running mostly through Belgium but owned by Germany, resulting in several German exclaves surrounded by Belgian territory; it is located in Europe, spanning Belgium, Germany, and briefly the Netherlands."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which of the following is a real commercial flight that ended in disaster after a reckless, split-second decision made in the cockpit?",
+      "choices": [
+        "Aeroflot Flight 217",
+        "Aeroflot Flight 6502",
+        "Aeroflot Flight 393",
+        "Aeroflot Flight 811"
+      ],
+      "answerIndex": 1,
+      "hint": "The flight in question was not caused by a mechanical failure and did not take place during a scheduled international route.",
+      "article": {
+        "title": "Aeroflot Flight 6502",
+        "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_6502"
+      },
+      "explanation": "Aeroflot Flight 6502 crashed in 1984 after the captain, wagering with the first officer that he could land without looking outside, attempted a blind landing that killed around 174 people."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Diella (AI system), the world's first AI-generated cabinet minister, was appointed in Albania with a specific government responsibility rather than just a ceremonial title. What policy area was Diella put in charge of overseeing?",
+      "choices": [
+        "National defense strategy",
+        "Foreign diplomatic relations",
+        "Public procurement tenders",
+        "Healthcare regulation"
+      ],
+      "hint": "It's not related to the military or to dealing with other countries.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Diella (AI system)",
+        "url": "https://en.wikipedia.org/wiki/Diella_(AI_system)"
+      },
+      "explanation": "Diella was appointed by Albanian Prime Minister Edi Rama to oversee public procurement, with the goal of making government tenders free of corruption."
+    },
+    {
+      "id": "q10",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article describes a small funerary monument that is officially treated as the sovereign territory of one nation, even though it sits within the borders of a completely different country. Over the past century it has been relocated several times, due to a dam project and later due to nearby regional instability, and it continues to be guarded by soldiers from the nation that claims it as an exclave. This arrangement makes it one of the more unusual territorial curiosities in the world, since a handful of troops effectively treat the tiny plot of land as home soil far from their actual country.",
+      "answer": "Asia",
+      "hint": "The site is not in Africa, not in the Americas, and not in Oceania or Antarctica.",
+      "article": {
+        "title": "Tomb of Suleyman Shah",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_Suleyman_Shah"
+      },
+      "explanation": "The Tomb of Suleyman Shah is a small exclave of Turkey located within Syria, both of which are in Asia. It has been moved several times due to dam construction and the Syrian Civil War, and remains guarded by Turkish soldiers as sovereign Turkish territory."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
