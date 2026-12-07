@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-07",
+  "title": "Puzzle No. 103",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card2",
+      "gain": 700,
+      "loss": 300,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 700 additional points on a correct answer but lose 300 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "gain": 750,
+      "loss": 350,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 750 additional points on a correct answer but lose 350 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "At the 1900 Olympics, a young, unidentified substitute briefly stepped in to help a national team pull off a surprising victory, then vanished from history without anyone ever learning who he truly was. Which of these is the real unsolved mystery athlete from the early Olympic Games?",
+      "choices": [
+        "Unidentified Italian fencer",
+        "Mystery Belgian cyclist",
+        "Unknown French boy",
+        "Unnamed Swiss gymnast"
+      ],
+      "answerIndex": 2,
+      "hint": "The real mystery involves a water sport, not fencing or gymnastics, so you can rule those two out.",
+      "article": {
+        "title": "Unknown French boy",
+        "url": "https://en.wikipedia.org/wiki/Unknown_French_boy"
+      },
+      "explanation": "The Unknown French boy was a young, unidentified substitute coxswain who helped the Dutch rowing team win at the 1900 Olympics, remaining one of the sport's enduring mysteries."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Even biologists can have fun sometimes. The Wikipedia article 'List of unusual biological names' includes a trilobite genus and species named as a tongue-in-cheek homage to a famous science-fiction smuggler. This ancient fossil creature was unearthed in which country?",
+      "choices": [
+        "Scotland",
+        "Wales",
+        "Ireland",
+        "England"
+      ],
+      "hint": "It wasn't found in Scotland or Ireland, but somewhere else in the United Kingdom.",
+      "answerIndex": 1,
+      "article": {
+        "title": "List of unusual biological names",
+        "url": "https://en.wikipedia.org/wiki/List_of_unusual_biological_names"
+      },
+      "explanation": "The trilobite genus 'Han' with species 'solo' was named in homage to Star Wars' Han Solo and was discovered in Wales."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Graham Island (Mediterranean Sea)\" describes a volcanic landmass that briefly surfaced in the sea off Sicily in 1831, then vanished beneath the waves within months, only to have historians note it could rise again someday. During the few months it existed above water, its ownership became a diplomatic dispute. How many different countries staked a claim to the island during that brief appearance?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "hint": "It was neither the smallest number (2) nor the largest (5) among the choices.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Graham Island (Mediterranean Sea)",
+        "url": "https://en.wikipedia.org/wiki/Graham_Island_(Mediterranean_Sea)"
+      },
+      "explanation": "Four nations, the United Kingdom, the Kingdom of Two Sicilies, France, and Spain, each claimed the island and gave it a different name during its brief appearance in 1831."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Banach–Tarski paradox\" lays out a mathematical tutorial for turning one solid sphere into two identical copies of the original using only rotations and reassembly of pieces. The article also mentions an even more extreme version of this idea involving two wildly different sized objects. Which comparison does it use to illustrate the scale of this effect?",
+      "choices": [
+        "A grain of sand can be rearranged into a ball the size of Earth",
+        "A pea can be rearranged into a ball the size of the Sun",
+        "A marble can be rearranged into a ball the size of the Moon",
+        "A coin can be rearranged into a ball the size of Jupiter"
+      ],
+      "hint": "It's not the Moon-sized or Jupiter-sized comparison; those are not mentioned in the article at all.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Banach–Tarski paradox",
+        "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox"
+      },
+      "explanation": "The article notes that the Banach–Tarski paradox implies a pea can theoretically be decomposed and reassembled into a solid ball the size of the Sun, a version of the result often called the 'pea and the Sun' paradox."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a big-budget dramatization of a real historical catastrophe, produced by a wartime propaganda ministry to portray a rival power's greed and incompetence as the root cause of the tragedy. The production itself was plagued by mishaps, including a deadly incident involving military personnel during filming, and its director was arrested on unrelated charges and later died under mysterious circumstances before the film's release. Ironically, once completed, the same government that commissioned the film withdrew it from domestic theaters, fearing that scenes of panic and devastation would hurt morale during ongoing wartime bombing raids. It ended up being shown mainly in occupied territories instead.",
+      "choices": [
+        "Kolberg",
+        "Ohm Krüger",
+        "Jud Süß",
+        "Titanic"
+      ],
+      "hint": "The film is not about a Prussian siege or a British colonial villain in Africa, so you can rule out two of the choices.",
+      "answerIndex": 3,
+      "article": {
+        "title": "Titanic (1943 film)",
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1943_film)"
+      },
+      "explanation": "The article describes the 1943 German film Titanic, a Nazi propaganda picture that blamed British capitalism for the disaster. Its production was marred by real accidents and the death of a naval vessel's crew during filming, and director Herbert Selpin was arrested and found dead before completion. The finished film was ultimately banned in Germany for being too distressing during Allied bombing campaigns, and was shown mainly in occupied countries."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a short early motion picture that explores a whimsical scientific question of its era, imagining what explorers might find if they could travel to a distant celestial body. Produced in the silent film period, it uses simple special effects and theatrical staging typical of the time to depict fantastical beings and landscapes, reflecting popular curiosity about whether life might exist beyond Earth.",
+      "choices": [
+        "A Trip to the Moon",
+        "Are There Men on the Moon?",
+        "The Impossible Voyage",
+        "A Message from Mars"
+      ],
+      "hint": "The correct answer is not the famous 1902 film about a rocket crashing into the moon's eye, and it is not the film about an interplanetary journey using a fantastical train.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Are There Men on the Moon?",
+        "url": "https://en.wikipedia.org/wiki/Are_There_Men_on_the_Moon%3F"
+      },
+      "explanation": "The article describes 'Are There Men on the Moon?', an early silent short film that imaginatively depicts the possibility of lunar inhabitants, similar in spirit to other early trick films of its era but distinct from the well known Méliès classics."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual video game, one of the only ones ever released on a vinyl record as a promotional tie-in for a pop act?",
+      "choices": [
+        "The Culture Club Chronicles",
+        "The Thompson Twins Adventure",
+        "The Duran Duran Mission",
+        "The Spandau Ballet Quest"
+      ],
+      "answerIndex": 1,
+      "hint": "It's not the one named after the band famous for 'Karma Chameleon' or the one named after the band known for their lavish 'Rio' era music videos.",
+      "article": {
+        "title": "The Thompson Twins Adventure",
+        "url": "https://en.wikipedia.org/wiki/The_Thompson_Twins_Adventure"
+      },
+      "explanation": "The Thompson Twins Adventure was a text-based video game distributed on a vinyl flexi-disc as a promotional item for the band Thompson Twins in the early 1980s."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis Wikipedia article is about a simple personal website created by a private individual in Japan. The page itself contained little content, but it became notable because it was central to a legal dispute, specifically a court case in Japan concerning whether linking to or hosting certain material on a personal site constituted a legal violation. The case helped establish a precedent regarding liability for content posted on personal websites, and the page's name has since been referenced in discussions of internet law in Japan.",
+      "choices": [
+        "A personal website that became the subject of a landmark Japanese court case on internet liability",
+        "A fan-made tribute page for a retired baseball player that went viral",
+        "An early Japanese online diary praised for its minimalist web design",
+        "A corporate splash page later restored as a museum exhibit on web history"
+      ],
+      "hint": "The correct answer is not related to sports fandom, and it was never preserved in a museum.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Hiroshi Abe's home page",
+        "url": "https://en.wikipedia.org/wiki/Hiroshi_Abe%27s_home_page"
+      },
+      "explanation": "The article describes a personal website that became notable for its role in a Japanese legal case concerning internet content liability, making it an unlikely subject for its own Wikipedia page."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis small district began as a planned colony founded by a group of immigrants in the 1920s who wanted to recreate their homeland's way of life in a new setting. Today it is a popular tourist destination known for its distinctive wooden architecture, saunas, and festivals celebrating the founders' heritage, earning it a nickname referencing the faraway country it was modeled after. The settlement has preserved many traditions and customs that feel strikingly out of place compared to the surrounding region.",
+      "answer": "South America",
+      "hint": "This is not located in Africa, Asia, or Oceania.",
+      "article": {
+        "title": "Penedo, Itatiaia",
+        "url": "https://en.wikipedia.org/wiki/Penedo,_Itatiaia"
+      },
+      "explanation": "Penedo is a district in Itatiaia, Rio de Janeiro, Brazil, founded by Finnish immigrants in the 1920s and now known as a tourist attraction nicknamed 'Little Finland' for its preserved Finnish culture and architecture."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "In the fall of a mid-2000s year, a radio broadcast in a northeastern U.S. state featured content suggesting an urgent, large-scale danger affecting the local population. Some listeners mistook the segment for an actual emergency, causing brief confusion and alarm until officials confirmed there was no real danger.",
+      "choices": [
+        "2004 New Jersey emergency broadcast hoax",
+        "2006 Massachusetts false alarm broadcast",
+        "2005 Connecticut false evacuation alert",
+        "2003 Rhode Island evacuation prank"
+      ],
+      "hint": "This event did not take place in New Jersey or Rhode Island.",
+      "answerIndex": 2,
+      "article": {
+        "title": "2005 Connecticut false evacuation alert",
+        "url": "https://en.wikipedia.org/wiki/2005_Connecticut_false_evacuation_alert"
+      },
+      "explanation": "In 2005, a Connecticut radio broadcast included a prank segment describing a catastrophic event, which some listeners mistook for a real emergency. This led to brief panic and attempted evacuations in parts of the state before authorities confirmed there was no actual danger."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
