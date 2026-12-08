@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-08",
+  "title": "Puzzle No. 104",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.7,
+      "description": "Add a 3.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.9,
+      "description": "Skip the current question while still earning 0.9x the points"
+    },
+    {
+      "id": "card1",
+      "gain": 1000,
+      "loss": 1050,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 1000 additional points on a correct answer but lose 1050 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article describes a tiny artificial island so densely packed with homes that it is considered one of the most crowded islands on Earth, with hundreds of residents crammed onto a patch of land barely larger than a couple of football fields. It began as a refuge for fishermen seeking shelter from storms and bugs, and today lacks its own fresh water or sewage system, forcing residents to ferry in supplies by boat. Despite the cramped conditions, the community has developed its own school, church, and even a small zoo.",
+      "answer": "South America",
+      "hint": "This location is not in Africa, Europe, or Antarctica.",
+      "article": {
+        "title": "Santa Cruz del Islote",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz_del_Islote"
+      },
+      "explanation": "Santa Cruz del Islote is a densely populated artificial island off the coast of Colombia in South America."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "One of these low budget disaster flicks became a surprise hit, spawning several sequels and a devoted fanbase by combining a ferocious sea creature with a violent storm. Which one is real?",
+      "choices": [
+        "Gatorcane",
+        "Sharknado",
+        "Volcanodon",
+        "Blizzardile"
+      ],
+      "answerIndex": 1,
+      "hint": "The real film does not involve volcanoes or ice, it mixes two very different natural forces: water predators and swirling wind.",
+      "article": {
+        "title": "Sharknado",
+        "url": "https://en.wikipedia.org/wiki/Sharknado"
+      },
+      "explanation": "Sharknado is a campy disaster film about a tornado that lifts sharks out of the ocean and drops them onto Los Angeles, which became a cult classic with numerous sequels."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real disease that affects cereal crops like wheat and barley?",
+      "choices": [
+        "Silver Scab",
+        "Black Husk Blight",
+        "Loose Smut",
+        "Ring Rot Fever"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not 'Silver Scab' or 'Ring Rot Fever', those aren't recognized plant diseases.",
+      "article": {
+        "title": "Loose smut",
+        "url": "https://en.wikipedia.org/wiki/Loose_smut"
+      },
+      "explanation": "Loose smut is a fungal disease caused by species of Ustilago that destroys the grain kernels of cereals, replacing them with masses of dark spores."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which of the following describes a real quirky parliamentary rule: in one country's lower legislative chamber, elected members have technically been barred from voluntarily stepping down from their seat since 1624, forcing them to use an odd legal workaround to leave office?",
+      "choices": [
+        "Resignation from the National Assembly of France",
+        "Resignation from the Senate of Canada",
+        "Resignation from the House of Commons of the United Kingdom",
+        "Resignation from the House of Representatives of Australia"
+      ],
+      "answerIndex": 2,
+      "hint": "This legislature is based in Europe, not in North America or Oceania.",
+      "article": {
+        "title": "Resignation from the House of Commons of the United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Resignation_from_the_House_of_Commons_of_the_United_Kingdom"
+      },
+      "explanation": "Since direct resignation has been illegal since 1624, members of the UK House of Commons must instead apply for a nominal office of profit under the Crown, such as Steward of the Chiltern Hundreds, to vacate their seat."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on \"My Immortal (fan fiction)\" covers a notoriously bad piece of Harry Potter fan fiction filled with awkward vampire and time-travel plots. Years after it was written, a woman suspected of being its author nearly landed a lucrative deal with a major publisher for a very different kind of book, before the deal fell apart once the connection was raised. What type of book was it?",
+      "choices": [
+        "A cookbook",
+        "A memoir",
+        "A self-help guide",
+        "A poetry collection"
+      ],
+      "hint": "It was not a cookbook or a poetry collection; it was a work of nonfiction prose.",
+      "answerIndex": 1,
+      "article": {
+        "title": "My Immortal (fan fiction)",
+        "url": "https://en.wikipedia.org/wiki/My_Immortal_(fan_fiction)"
+      },
+      "explanation": "A woman believed by some to be the real author of My Immortal was reportedly close to securing a major publishing deal for a memoir, which collapsed after her possible link to the infamous fan fiction came to light."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "L'Art de péter is a 1751 French pamphlet dressed up as a rigorous scientific treatise, solemnly classifying and analyzing a very ordinary bodily function with mock academic seriousness. Its lengthy subtitle spells out exactly who the author claims the book is meant to help. According to that subtitle, who was this 'treatise' written for?",
+      "choices": [
+        "Physicians researching intestinal ailments",
+        "Soldiers suffering from poor digestion in the field",
+        "Dignified, constipated people in society forced to hold themselves in",
+        "Children being taught proper table manners"
+      ],
+      "hint": "It's not aimed at medical professionals studying the body, nor at children being taught manners.",
+      "answerIndex": 2,
+      "article": {
+        "title": "L'Art de péter",
+        "url": "https://en.wikipedia.org/wiki/L%27Art_de_p%C3%A9ter"
+      },
+      "explanation": "The full title of the 1751 pamphlet states it is intended 'for the use of constipated, serious and dignified persons in society who are obliged to contain themselves,' part of its satirical mimicry of genuine scientific treatises of the era."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "One Wikipedia article is about a notable 1980 NFL broadcast experiment by CBS involving a different style of commentary. Which of these is the real article title?",
+      "choices": [
+        "Mute telecast",
+        "Announcerless game",
+        "Silent broadcast game",
+        "Blackout broadcast game"
+      ],
+      "answerIndex": 1,
+      "hint": "The correct title is not about a broadcast being blacked out or labeled as muted, since those describe different kinds of coverage issues.",
+      "article": {
+        "title": "Announcerless game",
+        "url": "https://en.wikipedia.org/wiki/Announcerless_game"
+      },
+      "explanation": "The term refers to a 1980 NFL game broadcast by CBS with no announcers, making it the first NFL game aired in complete silence."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "One holiday album was made entirely using common office supplies as instruments, turning everyday desk items into festive music. Which of these is the real title of that quirky Christmas record?",
+      "choices": [
+        "A Paper Clip Carol",
+        "A Rubber Band Christmas",
+        "A Sticky Note Sonata",
+        "A Stapler Symphony"
+      ],
+      "answerIndex": 1,
+      "hint": "The title doesn't reference paper clips or sticky notes.",
+      "article": {
+        "title": "A Rubber Band Christmas",
+        "url": "https://en.wikipedia.org/wiki/A_Rubber_Band_Christmas"
+      },
+      "explanation": "A Rubber Band Christmas is an unusual album of Christmas music created entirely using office supplies, most notably rubber bands, as musical instruments."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Rabbit Hash, Kentucky\" describes a tiny riverside community known for its lighthearted mock elections, in which candidates pay entry fees to run for a largely ceremonial local office. Those fees have traditionally gone toward supporting a specific civic project in town. What has the money raised from these elections been used to help fund?",
+      "choices": [
+        "Rebuilding the town's historic general store after it burned down",
+        "Constructing a new volunteer fire station",
+        "Renovating the town's one-room schoolhouse",
+        "Repairing the covered bridge leading into town"
+      ],
+      "hint": "It was not related to firefighting equipment or education.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Rabbit Hash, Kentucky",
+        "url": "https://en.wikipedia.org/wiki/Rabbit_Hash,_Kentucky"
+      },
+      "explanation": "Proceeds from the town's whimsical mayoral elections helped fund the restoration of the historic Rabbit Hash General Store after it was destroyed by fire in 2016."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This early 20th century invention was a wire mesh enclosure attached to the outside of a multi-story apartment building. It was designed to let infants in crowded cities get fresh air and sunlight even when families had no access to a yard or garden. The device was patented in the United States in the 1920s and became associated with apartment dwellers in crowded cities during the 1930s, though it raised obvious safety concerns by today's standards.",
+      "choices": [
+        "Baby cage",
+        "Balcony crib",
+        "Window box garden",
+        "Fire escape ladder"
+      ],
+      "hint": "The correct answer is not a gardening container and is not specifically tied to escaping fires.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Baby cage",
+        "url": "https://en.wikipedia.org/wiki/Baby_cage"
+      },
+      "explanation": "The article describes the 'baby cage,' a wire enclosure that hung outside apartment windows, letting infants get fresh air in cities without gardens. Patented in the 1920s, it was notably used by apartment residents in crowded cities during the 1930s."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
