@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-09",
+  "title": "Puzzle No. 105",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.9,
+      "description": "Skip the current question while still earning 0.9x the points"
+    },
+    {
+      "id": "card4",
+      "gain": 300,
+      "loss": 400,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 300 additional points on a correct answer but lose 400 on an incorrect one."
+    },
+    {
+      "id": "card5",
+      "gain": 400,
+      "loss": 400,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 400 additional points on a correct answer but lose 400 on an incorrect one."
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article describes an open-air museum that gathers dozens of decommissioned statues and monuments from a former political era, including towering figures of communist leaders that once stood in public squares. Unusually, the museum blends this somber collection with recreational attractions like a small zoo, playground equipment, and a cafe styled after the old regime, creating a bizarre mix of history and amusement park. It was created in the early 2000s by a local entrepreneur who purchased the discarded statues after they were removed from public display.",
+      "answer": "Europe",
+      "hint": "This place is not found in Africa, Oceania, or South America.",
+      "article": {
+        "title": "Grūtas Park",
+        "url": "https://en.wikipedia.org/wiki/Gr%C5%ABtas_Park"
+      },
+      "explanation": "Grūtas Park is located in Lithuania, a country in Europe, and features a large collection of Soviet-era statues alongside amusement park style attractions."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis short essay, written in 1989 by an American author best known for science fiction, explains basic atomic theory and physics using almost entirely words derived from Old English and other Germanic roots, deliberately avoiding vocabulary borrowed from Latin or Greek. The piece was created as a linguistic exercise to show what English might look like if it had developed without such foreign influence, and it has since become a popular example of this style of purist writing.",
+      "choices": [
+        "The Meaning of Liff",
+        "Uncleftish Beholding",
+        "Basic English Primer",
+        "Anglish Wordbook"
+      ],
+      "hint": "The correct title is not a reference to a humorous dictionary of place names, nor to a simplified vocabulary system created for international learners.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Uncleftish Beholding",
+        "url": "https://en.wikipedia.org/wiki/Uncleftish_Beholding"
+      },
+      "explanation": "Uncleftish Beholding is a 1989 essay by Poul Anderson that explains atomic theory using only words of Germanic origin, avoiding Latin and Greek loanwords, as a demonstration of Anglish."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real government regulation requiring certain reincarnating leaders in one country to complete official paperwork before their next rebirth can be recognized?",
+      "choices": [
+        "National Spiritual Affairs Commission Directive No. 3",
+        "State Religious Affairs Bureau Order No. 5",
+        "Ministry of Cultural Heritage Regulation No. 9",
+        "Central Ethnic Affairs Council Decree No. 7"
+      ],
+      "answerIndex": 1,
+      "hint": "The real regulation was issued by a national bureau specifically overseeing religious affairs, not one focused on cultural heritage or ethnic affairs.",
+      "article": {
+        "title": "State Religious Affairs Bureau Order No. 5",
+        "url": "https://en.wikipedia.org/wiki/State_Religious_Affairs_Bureau_Order_No._5"
+      },
+      "explanation": "This 2007 Chinese government regulation requires all reincarnating living Buddhas within the People's Republic of China to obtain official government approval before they are allowed to reincarnate."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Thimmamma Marrimanu, a massive banyan tree in Andhra Pradesh, India, spreads its branches over an area so vast it holds a Guinness World Record and is revered as sacred by followers of several Indian religions. According to local legend, the tree is said to have sprouted from a humble object planted at the spot where a woman named Thimmamma performed a ritual act of self-sacrifice. What object does the legend say grew into this enormous tree?",
+      "choices": [
+        "A wooden stake used to mark the funeral site",
+        "A walking stick she carried",
+        "A twig she used to clean her teeth",
+        "A branch planted by villagers in her memory"
+      ],
+      "hint": "The legend does not involve anything carried for walking or planted afterward by others as a memorial.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Thimmamma Marrimanu",
+        "url": "https://en.wikipedia.org/wiki/Thimmamma_Marrimanu"
+      },
+      "explanation": "Local legend holds that the tree grew from the twig Thimmamma used to clean her teeth, which she planted in the ground before performing sati on her husband's funeral pyre."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Kapo (mythology) describes a Hawaiian deity famous for an extraordinary trick: her genitals could detach from her body and fly off on their own as a magical weapon. According to the legend, which fellow goddess did Kapo rescue by using this ability to lure away a lustful pursuer?",
+      "choices": [
+        "Haumea",
+        "Pele",
+        "Laka",
+        "Hiʻiaka"
+      ],
+      "hint": "It was neither Laka, the goddess of hula, nor Haumea, the goddess associated with fertility and childbirth.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Kapo (mythology)",
+        "url": "https://en.wikipedia.org/wiki/Kapo_(mythology)"
+      },
+      "explanation": "In the myth, Kapo detached her vagina (kohe) and sent it flying to distract the lustful pig-god Kamapuaʻa, allowing her sister Pele to escape his pursuit."
+    },
+    {
+      "id": "q6",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe article describes a roughly 40-acre patch of exposed sand that looks like a natural desert but is actually the result of glacial deposits left behind thousands of years ago. Poor 19th-century farming practices stripped away the topsoil covering the sand, exposing it and causing it to spread. Today the site operates as a quirky tourist attraction, complete with guided tours, a small museum, and a gift shop.",
+      "answer": "North America",
+      "hint": "This place is not found in Africa, Asia, or Europe.",
+      "article": {
+        "title": "Desert of Maine",
+        "url": "https://en.wikipedia.org/wiki/Desert_of_Maine"
+      },
+      "explanation": "The Desert of Maine is located in Freeport, Maine, in the United States, which is part of North America."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers an animal that was given as a diplomatic gift from a Middle Eastern ruler to a European monarch in the early medieval period. The creature traveled a great distance over land and sea to reach its new home, where it became a prized possession and a symbol of the friendly relations between the two rulers. Its arrival and life were recorded by contemporary chroniclers, making it one of the more famous animals of its era. It eventually died years after arriving in Europe, with its death noted in historical annals.",
+      "choices": [
+        "An elephant gifted to a Frankish king",
+        "A lion presented to a Byzantine emperor",
+        "A giraffe sent to an Italian duke",
+        "A horse given to an English monarch"
+      ],
+      "hint": "The animal was not a big cat, and it did not come from Africa's savanna regions.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Abul-Abbas",
+        "url": "https://en.wikipedia.org/wiki/Abul-Abbas"
+      },
+      "explanation": "Abul-Abbas was an elephant given to Charlemagne by the Abbasid Caliph Harun al-Rashid, traveling from Baghdad to the Frankish kingdom and living there until its death in 810."
+    },
+    {
+      "id": "q8",
+      "type": "continent",
+      "prompt": "The article describes a tiny, uninhabited island so small that it is split between two neighboring countries. Its border follows a peculiar zigzag shape, redrawn in the 1980s after officials realized the original line cut directly through a lighthouse built by one of the nations, an arrangement both sides agreed was unfair. Despite its minuscule size, the island has become a popular curiosity for people interested in unusual international boundaries.",
+      "answer": "Europe",
+      "hint": "This location is not in Africa, not in Asia, and not in Oceania.",
+      "article": {
+        "title": "Märket",
+        "url": "https://en.wikipedia.org/wiki/M%C3%A4rket"
+      },
+      "explanation": "Märket is a small island in the Baltic Sea shared between Finland and Sweden, located in Europe."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Jatinga\" describes a small village famous for a strange phenomenon in which birds appear to fall from the sky and die during certain nights, particularly in dark, foggy evenings during a rainy period of the year. For decades locals believed the birds were committing suicide, drawn in by lights and then disoriented, though researchers have since offered more scientific explanations involving weather conditions and artificial lighting. The village has become a subject of study for ornithologists and a curiosity for visitors intrigued by the mysterious yearly event.",
+      "answer": "Asia",
+      "hint": "This location is not in Africa, not in Europe, and not in North America.",
+      "article": {
+        "title": "Jatinga",
+        "url": "https://en.wikipedia.org/wiki/Jatinga"
+      },
+      "explanation": "Jatinga is a village in the state of Assam in India, located in Asia, known for the phenomenon of birds falling from the sky during certain nights."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The generic bridges pictured on euro banknotes were never meant to represent a real place, until one town decided to build them for real. Which of the following is the real project that did this?",
+      "choices": [
+        "Eurobridges Haarlem",
+        "Eurobridges Utrecht",
+        "Eurobridges Spijkenisse",
+        "Eurobridges Tilburg"
+      ],
+      "answerIndex": 2,
+      "hint": "This town lies in the province of South Holland, so it is not the option linked to Utrecht province or the one linked to Noord-Brabant.",
+      "article": {
+        "title": "Eurobridges Spijkenisse",
+        "url": "https://en.wikipedia.org/wiki/Eurobridges_Spijkenisse"
+      },
+      "explanation": "A set of seven footbridges built in Spijkenisse, Netherlands, each modeled after the fictional bridge designs shown on the different denominations of euro banknotes."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
