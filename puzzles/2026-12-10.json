@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-10",
+  "title": "Puzzle No. 106",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.9,
+      "description": "Add a 3.9x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.8,
+      "description": "Add a 3.8x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.9,
+      "description": "Skip the current question while still earning 0.9x the points"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual tour pairing, one where a famous band brought along an unlikely spiritual companion for the ride, only to find that audiences showed up for the music and quickly lost interest in the extra guest?",
+      "choices": [
+        "The Rolling Stones' 1967 European tour with a Zen monk",
+        "The Beach Boys' 1968 US tour with Maharishi Mahesh Yogi",
+        "The Byrds' 1966 US tour with an Indian sitar guru",
+        "The Doors' 1969 US tour with a self-help lecturer"
+      ],
+      "answerIndex": 1,
+      "hint": "The real pairing involved a famous American vocal harmony group, not a British rock band known for its rebellious image or a moody rock quartet famous for a theatrical frontman.",
+      "article": {
+        "title": "The Beach Boys' 1968 US tour with Maharishi Mahesh Yogi",
+        "url": "https://en.wikipedia.org/wiki/The_Beach_Boys%27_1968_US_tour_with_Maharishi_Mahesh_Yogi"
+      },
+      "explanation": "In 1968 the Beach Boys tried to boost ticket sales and promote Transcendental Meditation by touring with Maharishi Mahesh Yogi, but poor attendance forced them to cancel the tour early."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual article about a person whose name is a near-twin of a notorious world figure, and who is said to be the brother of someone with an equally alarming namesake?",
+      "choices": [
+        "Adolf Hitlerov",
+        "Osama Vinladen",
+        "Pol Potsky",
+        "Fidel Castrono"
+      ],
+      "answerIndex": 1,
+      "hint": "The real article is not about a European dictator lookalike, and it has nothing to do with a Latin American revolutionary either.",
+      "article": {
+        "title": "Osama Vinladen",
+        "url": "https://en.wikipedia.org/wiki/Osama_Vinladen"
+      },
+      "explanation": "Osama Vinladen is a real person whose name coincidentally resembles that of the infamous terrorist, and he is the brother of a man similarly named after Saddam Hussein."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "This 19th century American man trained as a lawyer and dabbled in religious writing and public speaking before turning to politics. After supporting a presidential campaign, he became convinced that he was owed a prestigious diplomatic appointment in return. When no such position was offered, he grew increasingly resentful and ultimately shot the sitting president. During his highly publicized trial, he behaved erratically, often interrupting proceedings and claiming his actions were divinely inspired. He was convicted and sentenced to death for his crime.",
+      "choices": [
+        "Richard Lawrence",
+        "Charles J. Guiteau",
+        "John Wilkes Booth",
+        "Leon Czolgosz"
+      ],
+      "hint": "The man in question was not motivated by anarchist political beliefs, and his attempt on the president's life actually succeeded, unlike one of the other choices listed.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Charles J. Guiteau",
+        "url": "https://en.wikipedia.org/wiki/Charles_J._Guiteau"
+      },
+      "explanation": "The article describes Charles J. Guiteau, who assassinated President James A. Garfield in 1881 after being denied a diplomatic post he believed he deserved for his campaign support. He was convicted after a chaotic trial and hanged in 1882."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"The Residents\" describes a long-running avant-garde music collective known for performing in giant eyeball helmets and other disguises, hiding their identities for decades, with early fans even speculating they were secretly the Beatles. According to the article, how did the group actually get its name?",
+      "choices": [
+        "They named themselves after a nearby retirement home",
+        "A fan club poll chose the name as a joke",
+        "A rejected demo tape was mailed back by a record company addressed simply to 'Residents'",
+        "The name came from a misheard radio announcement"
+      ],
+      "hint": "It wasn't inspired by a building full of elderly tenants, and it wasn't the result of a fan vote.",
+      "answerIndex": 2,
+      "article": {
+        "title": "The Residents",
+        "url": "https://en.wikipedia.org/wiki/The_Residents"
+      },
+      "explanation": "The band's name reportedly came from a record label rejecting their demo and mailing it back addressed only to 'Residents,' since they hadn't included a band name."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Glossary of 2020s slang\" catalogs numerous terms that rose to prominence through social media and online culture, and notes that a major dictionary publisher selected one of these terms as its Word of the Year for 2024. Which term received that honor?",
+      "choices": [
+        "rizz",
+        "skibidi",
+        "brain rot",
+        "delulu"
+      ],
+      "hint": "It's not 'rizz' (that was the previous year's winner) and it's not 'skibidi' (that comes from a YouTube video series, not a dictionary award).",
+      "answerIndex": 2,
+      "article": {
+        "title": "Glossary of 2020s slang",
+        "url": "https://en.wikipedia.org/wiki/Glossary_of_2020s_slang"
+      },
+      "explanation": "\"Brain rot\" was named Oxford's Word of the Year for 2024, as noted in the glossary, which catalogs it alongside many other terms from 2020s internet culture."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article recounts a 2017 attempt to hold an upscale music event on a private island, which was promoted through a glossy social media campaign featuring supermodels and influencers who promised gourmet dining, luxury villas, and top musical acts. Backed by a young entrepreneur and a prominent rapper, the event fell apart almost immediately, leaving attendees with disaster relief tents, basic sandwiches, and chaotic logistics. The debacle resulted in a lengthy prison sentence for one organizer and inspired two rival documentaries.",
+      "choices": [
+        "TanaCon",
+        "Astroworld",
+        "Fyre Festival",
+        "Woodstock '99"
+      ],
+      "hint": "The correct event was not a deadly crowd-crush tragedy at a concert, and it was not a spontaneous fan convention that got out of hand.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Fyre Festival",
+        "url": "https://en.wikipedia.org/wiki/Fyre_Festival"
+      },
+      "explanation": "The article describes the Fyre Festival, a fraudulent 2017 luxury event in the Bahamas organized by Billy McFarland and Ja Rule, which collapsed into chaos despite a massive influencer marketing campaign, leading to McFarland's imprisonment and two competing documentaries."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Ziona, the Wikipedia article about an Indian man who holds the record for fathering the largest living family in the world with dozens of spouses and nearly a hundred children, describes the enormous house his family lived in together in Mizoram. How many rooms did this house have?",
+      "choices": [
+        "100",
+        "25",
+        "60",
+        "15"
+      ],
+      "hint": "The number is a round figure, and it's larger than a typical mansion's room count but smaller than 200.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Ziona",
+        "url": "https://en.wikipedia.org/wiki/Ziona"
+      },
+      "explanation": "Ziona's family lived together in a massive four-story house with 100 rooms in Baktawng village, Mizoram, India."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Shizo Kanakuri describes a Japanese Olympic marathon runner who, during the 1912 Stockholm Olympics, left the course without informing race officials and was long presumed to have simply vanished rather than dropped out. Decades later, Swedish journalists located him, and organizers allowed him to symbolically cross the finish line. What was his official recorded finishing time when he finally completed the race?",
+      "choices": [
+        "45 years, 11 months, 2 days, 3 hours, 10 minutes, 5 seconds",
+        "54 years, 8 months, 6 days, 5 hours, 32 minutes, 20.3 seconds",
+        "60 years, 1 month, 15 days, 2 hours, 45 minutes, 10 seconds",
+        "50 years, 3 months, 10 days, 9 hours, 15 minutes, 42 seconds"
+      ],
+      "hint": "The gap between his race start and finish was more than fifty years but less than fifty-five, ruling out the shortest and longest options.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Shizo Kanakuri",
+        "url": "https://en.wikipedia.org/wiki/Shizo_Kanakuri"
+      },
+      "explanation": "When Kanakuri finally completed the marathon in 1967, his official time was recorded as 54 years, 8 months, 6 days, 5 hours, 32 minutes, and 20.3 seconds, making it the slowest marathon time in history."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis describes a type of shortwave broadcast that has puzzled listeners for decades. Transmissions typically consist of spoken sequences, such as strings of digits, words, or letters, often preceded by distinctive tones, music, or interval signals. Such broadcasts have been monitored since at least the early-to-mid 20th century, with increased activity reported during periods of political and military tension. Although the governments believed to operate them have never officially acknowledged their purpose, researchers and hobbyists widely conclude that the sequences are used to send coded instructions to intelligence operatives in the field, relying on unbreakable encryption methods such as one-time pads. Many individual broadcasts have acquired nicknames based on their characteristic sounds or voices.",
+      "choices": [
+        "The Wow! signal",
+        "The Taos Hum",
+        "Numbers station",
+        "The Bloop"
+      ],
+      "hint": "The answer is not a sound detected underwater or in the atmosphere; it involves a man-made radio broadcast.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Numbers station",
+        "url": "https://en.wikipedia.org/wiki/Numbers_station"
+      },
+      "explanation": "Numbers stations are shortwave radio stations that broadcast sequences of numbers, words, or letters, widely believed to be used by intelligence agencies to send coded messages to spies using one-time pad encryption."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"1561 celestial phenomenon over Nuremberg\" describes a strange sky battle of globes, crosses, and tubes witnessed over the German city, later illustrated in a famous woodcut and often cited as an early supposed UFO sighting. Which influential 20th-century psychologist referenced this 1561 account in his own book analyzing reports of flying saucers?",
+      "choices": [
+        "Sigmund Freud",
+        "B.F. Skinner",
+        "Carl Jung",
+        "William James"
+      ],
+      "hint": "It's not the behaviorist known for conditioning experiments, nor the founder of psychoanalysis famous for dream interpretation.",
+      "answerIndex": 2,
+      "article": {
+        "title": "1561 celestial phenomenon over Nuremberg",
+        "url": "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg"
+      },
+      "explanation": "Carl Jung discussed the 1561 Nuremberg sky phenomenon in his 1958 book 'Flying Saucers: A Modern Myth of Things Seen in the Skies,' using it as a historical example of similar reported phenomena."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
