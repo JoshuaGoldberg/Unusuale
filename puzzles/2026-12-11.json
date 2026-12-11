@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-11",
+  "title": "Puzzle No. 107",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.5,
+      "description": "Add a 3.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card4",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.8,
+      "description": "Add a 1.8x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card3",
+      "gain": 900,
+      "loss": 800,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 900 additional points on a correct answer but lose 800 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Taumatawhakatangi­hangakoauauotamatea­turipukakapikimaunga­horonukupokaiwhen­uakitanatahu, a hill in New Zealand with a name made up of 85 characters, is often cited as having one of the longest place names in the world. According to the Wikipedia article, the English translation of its full name describes a legendary figure named Tamatea performing an action involving a particular musical instrument for his loved one. What instrument is it?",
+      "choices": [
+        "A guitar",
+        "A nose flute",
+        "A conch shell horn",
+        "A wooden drum"
+      ],
+      "hint": "It's not a stringed instrument, and it's not a percussion instrument.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+        "url": "https://en.wikipedia.org/wiki/Taumatawhakatangi%C2%ADhangakoauauotamatea%C2%ADturipukakapikimaunga%C2%ADhoronukupokaiwhen%C2%ADuakitanatahu"
+      },
+      "explanation": "The traditional English translation of the hill's full Maori name describes Tamatea, 'the man with big knees, who slid, climbed and swallowed mountains, known as a land-eater,' who played his nose flute to his loved one at this summit."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Cagot\" describes a group that faced discrimination in France and Spain well into the 20th century, even though historians still cannot agree on why they were singled out in the first place. As part of their forced segregation, members were legally required to sew a distinctive badge onto their clothing shaped like the foot of a specific bird. Which bird's foot was used for this mandatory badge?",
+      "choices": [
+        "Goose",
+        "Duck",
+        "Swan",
+        "Chicken"
+      ],
+      "hint": "The bird is not known for its long elegant neck, and it isn't primarily raised for its eggs on farms.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Cagot",
+        "url": "https://en.wikipedia.org/wiki/Cagot"
+      },
+      "explanation": "Cagots were often required to wear a badge in the shape of a goose's (or duck's) foot sewn onto their clothing, marking them as outcasts."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Shawinigan Handshake\" describes a tense moment when a Canadian Prime Minister grabbed a protestor by the throat and shoved him aside during a public event in 1996. The scuffle became infamous and even got its own nickname. Who was the protestor involved in this confrontation?",
+      "choices": [
+        "Bill Clennett",
+        "Gary Freeman",
+        "Robert Thompson",
+        "Daniel Leblanc"
+      ],
+      "hint": "It's not Robert Thompson or Daniel Leblanc.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Shawinigan Handshake",
+        "url": "https://en.wikipedia.org/wiki/Shawinigan_Handshake"
+      },
+      "explanation": "The protestor was Bill Clennett, who was grabbed by the throat by Prime Minister Jean Chrétien during a protest in Hull, Quebec, in February 1996."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which of the following is a real, unusual Wikipedia article describing a curious digit pattern discovered within the decimal digits of a famous mathematical constant, one that appears far earlier than pure chance might predict, leading math fans to call it a nice little coincidence?",
+      "choices": [
+        "Seven sevens in e",
+        "Four fours in the golden ratio",
+        "Six nines in pi",
+        "Five fives in the square root of two"
+      ],
+      "answerIndex": 2,
+      "hint": "The article is not about Euler's number or the golden ratio; it involves either the constant pi or the square root of two.",
+      "article": {
+        "title": "Six nines in pi",
+        "url": "https://en.wikipedia.org/wiki/Six_nines_in_pi"
+      },
+      "explanation": "It refers to the mathematical coincidence that the digit sequence '999999' appears just 762 digits into the decimal expansion of pi."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis instrumental work began life as the closing movement of a larger chamber piece by a major European composer. When first performed, audiences and even the musicians themselves found it so harmonically daring and technically demanding that it was poorly received, and the composer eventually wrote a more conventional replacement for the original closing movement. The original, more adventurous music was then published on its own under a separate catalog number. Decades later, other composers came to view it as strikingly ahead of its time, and it is now regarded as one of the most significant works of its kind.",
+      "choices": [
+        "Verklärte Nacht",
+        "Souvenir de Florence",
+        "Grosse Fuge",
+        "American Quartet finale"
+      ],
+      "hint": "The piece in question was not written by a Russian composer or a Czech composer, which rules out two of the options.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Grosse Fuge",
+        "url": "https://en.wikipedia.org/wiki/Grosse_Fuge"
+      },
+      "explanation": "The Grosse Fuge was originally composed by Beethoven as the finale of his String Quartet No. 13. Its complexity baffled early audiences and performers, leading Beethoven to write a new finale and publish the fugue separately as Op. 133. It is now celebrated as remarkably ahead of its time."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual film production, one that was originally planned to run for a full month straight, with its single print set to be destroyed right after its debut, only for the whole screening to be called off by its own creator once the announced date quietly passed?",
+      "choices": [
+        "Logistics",
+        "The Cure for Insomnia",
+        "Ambiancé",
+        "Four Stars"
+      ],
+      "answerIndex": 2,
+      "hint": "It is not the film known for being made up almost entirely of stock footage about a shipping process, nor the one famous for its marathon poetry reading format.",
+      "article": {
+        "title": "Ambiancé",
+        "url": "https://en.wikipedia.org/wiki/Ambianc%C3%A9"
+      },
+      "explanation": "Ambiancé was an experimental film intended to run for thirty days with its only copy destroyed after premiere, but the director unexpectedly canceled the screening before it ever took place."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis small island, covering just over one hectare, is home to several hundred residents, making it one of the most densely inhabited pieces of land on Earth. Despite its tiny footprint, it contains multiple homes, a school, and a handful of small shops, with alleyways so narrow that neighbors can sometimes shake hands from their windows. The island has no natural source of fresh water, relying instead on rainwater collection and deliveries from the mainland. According to local tradition, it was first settled by fishermen seeking refuge from mosquitoes on the mainland, and it has since grown into a tightly packed community over several generations.",
+      "choices": [
+        "Migingo Island",
+        "Malé",
+        "Santa Cruz del Islote",
+        "Ebeye"
+      ],
+      "hint": "The island described is not located in East Africa's Lake Victoria, nor in the Pacific Ocean's Marshall Islands.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Santa Cruz del Islote",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz_del_Islote"
+      },
+      "explanation": "The article describes Santa Cruz del Islote, a tiny man-made island in the San Bernardo Archipelago off Colombia, considered one of the most densely populated islands in the world, with hundreds of people living in a very compact space and facing challenges like freshwater scarcity."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Flatline (B.o.B song)\" covers the rapper behind hits like \"Nothin' on You\" and \"Airplanes,\" who stunned fans by veering into conspiracy theories about the shape of the Earth. After his public feud with astrophysicist Neil deGrasse Tyson went viral, a relative of Tyson's fired back with his own diss track mocking the rapper's claims. Who was this relative?",
+      "choices": [
+        "His son",
+        "His nephew",
+        "His brother",
+        "His cousin"
+      ],
+      "hint": "The relative was not Tyson's direct descendant (ruling out son) and not someone from Tyson's own generation (ruling out brother).",
+      "answerIndex": 1,
+      "article": {
+        "title": "Flatline (B.o.B song)",
+        "url": "https://en.wikipedia.org/wiki/Flatline_(B.o.B_song)"
+      },
+      "explanation": "Neil deGrasse Tyson's nephew released his own diss track rebutting B.o.B's flat Earth claims with scientific counterpoints."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "This term describes a large structure that has fallen into severe decline, marked by high vacancy rates, reduced visitor traffic, and often deferred maintenance or the loss of key tenants. The phenomenon became increasingly common in North America due to changing economic conditions and shifts in consumer behavior. Such declining structures are sometimes repurposed, demolished, or left vacant for years, becoming subjects of urban exploration and nostalgia.",
+      "choices": [
+        "Ghost town",
+        "Abandoned amusement park",
+        "Dead mall",
+        "Brownfield site"
+      ],
+      "hint": "It's not an entire town, nor an industrial site; it specifically refers to a type of retail building.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Dead mall",
+        "url": "https://en.wikipedia.org/wiki/Dead_mall"
+      },
+      "explanation": "The article describes a 'dead mall', a shopping mall that has high vacancy rates, low consumer traffic, and often physical decay, a phenomenon that grew with the rise of e-commerce and changing retail trends."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a spoken-word record released in 1963 by a young boxer who had not yet become a world heavyweight champion under a new name. The album mostly consists of braggadocio poetry recited by the athlete, showcasing his confidence and showmanship outside the ring. It also features a guest appearance by a famous soul singer on one track. The record was created ahead of the boxer's rise to international stardom and is considered an early example of a spoken-word novelty record crossing into mainstream music history.",
+      "choices": [
+        "The Louisville Lip Speaks",
+        "Float Like a Butterfly, Sting Like a Bee",
+        "I Am the Greatest",
+        "The Greatest of All Time"
+      ],
+      "hint": "The real title isn't a nickname tied to his hometown, and it doesn't reference his famous boxing style phrase about butterflies and bees.",
+      "answerIndex": 2,
+      "article": {
+        "title": "I Am the Greatest (Cassius Clay album)",
+        "url": "https://en.wikipedia.org/wiki/I_Am_the_Greatest_(Cassius_Clay_album)"
+      },
+      "explanation": "The article describes 'I Am the Greatest', a 1963 spoken-word comedy album by Cassius Clay (later Muhammad Ali), recorded before his rise to fame, featuring boastful poetry and a guest appearance by Sam Cooke."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
