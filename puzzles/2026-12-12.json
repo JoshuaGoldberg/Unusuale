@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "title": "Puzzle No. 108",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.5,
+      "description": "Add a 3.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.8,
+      "description": "Add a 1.8x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card4",
+      "gain": 450,
+      "loss": 150,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 450 additional points on a correct answer but lose 150 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article is about a man from the United States who, in his final years, became recognized as holding an extreme title related to human longevity. He had lived through much of the 20th century and was documented by record-keeping organizations before his death. His recognition came not from any career achievement but simply from having outlived nearly everyone else alive at the time.",
+      "choices": [
+        "A man recognized as the world's oldest living person",
+        "A man recognized as the tallest living person",
+        "A man recognized as having the longest beard in the world",
+        "A man recognized as the most decorated living veteran"
+      ],
+      "hint": "The title had nothing to do with military service, and it was not about facial hair either.",
+      "answerIndex": 0,
+      "article": {
+        "title": "John Rheinberger",
+        "url": "https://en.wikipedia.org/wiki/John_Rheinberger"
+      },
+      "explanation": "John Rheinberger was recognized, at least for a time, as one of the world's oldest living men, a distinction documented in longevity record lists before his death."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a submerged rock formation located off the coast of a small island. Discovered by a diver decades ago, it features sharp angles, flat surfaces, and stepped terraces that have led some to compare it to ancient pyramids or ziggurats. A debate has persisted for years between a geologist who argues the formation is a man-made structure built by an ancient civilization and the broader scientific community, which largely attributes its shape to natural geological processes such as erosion along fault lines in sandstone. The site has become a popular attraction for divers and a focal point for theories about lost civilizations.",
+      "choices": [
+        "Bimini Road",
+        "Nan Madol",
+        "Yonaguni Monument",
+        "Baltic Sea Anomaly"
+      ],
+      "hint": "The correct answer is not the artificial megalithic city built on coral reefs in Micronesia, and it is not the sonar-detected object on the seafloor between Sweden and Finland.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "explanation": "The Yonaguni Monument is a submerged rock formation off Yonaguni Island, Japan, discovered in 1986. Geologist Masaaki Kimura believes it is man-made, while most geologists consider it a natural formation shaped by erosion and fracturing of sandstone."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"War of the Bucket\" describes a 1325 conflict between Bologna and Modena, famously said to have begun over a stolen well bucket (though the bucket was actually taken later as a war trophy). Centuries afterward, this conflict inspired a celebrated piece of Italian literature. What type of work was it?",
+      "choices": [
+        "A mock-heroic poem",
+        "A grand opera",
+        "A historical novel",
+        "A stage tragedy"
+      ],
+      "hint": "It was not performed with music, nor was it meant to be acted out on a stage in front of an audience.",
+      "answerIndex": 0,
+      "article": {
+        "title": "War of the Bucket",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Bucket"
+      },
+      "explanation": "The war inspired Alessandro Tassoni's 1622 mock-heroic poem 'La Secchia Rapita' (The Stolen Bucket), which satirized the conflict."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis installation by a Chinese artist consists of hundreds of printed volumes and long scrolls, every page covered in thousands of invented characters that closely resemble traditional Chinese writing but are completely unreadable and carry no actual meaning. The artist hand carved thousands of wooden printing blocks over several years in the late 1980s to produce the work using traditional methods. Since its creation, the piece has been exhibited in major museums around the world and is frequently interpreted as a meditation on language, authority, and the limits of written communication.",
+      "choices": [
+        "Book from the Ground",
+        "Square Word Calligraphy",
+        "A Book from the Sky",
+        "Characters of the Void"
+      ],
+      "hint": "It is not the installation that replaces words with universal icons and symbols instead of any language, and it is not the calligraphy system that blends English letters into the shapes of Chinese characters.",
+      "answerIndex": 2,
+      "article": {
+        "title": "A Book from the Sky",
+        "url": "https://en.wikipedia.org/wiki/A_Book_from_the_Sky"
+      },
+      "explanation": "A Book from the Sky (Tianshu) by Xu Bing is a large scale installation of books and scrolls printed with thousands of invented, unreadable pseudo-Chinese characters, hand carved onto wooden blocks and printed using traditional techniques between 1987 and 1991."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which of these is a real scientific unit whose definition packs in four separate measurements of length, none of which cancel each other out, and two of which actually measure something other than size?",
+      "choices": [
+        "Fenwick",
+        "Barrer",
+        "Dobrin",
+        "Kerrick"
+      ],
+      "answerIndex": 1,
+      "hint": "The real unit is not named Fenwick or Kerrick.",
+      "article": {
+        "title": "Barrer",
+        "url": "https://en.wikipedia.org/wiki/Barrer"
+      },
+      "explanation": "The barrer is a non-SI unit used to measure the permeability of a membrane to gases, defined using centimetres in four different ways within the same formula."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Free State of Bottleneck\" describes a sliver of the Rhineland that became its own unofficial territory after World War I, simply because the occupation zones of the victorious powers failed to meet closely enough to cover it. Cut off and ungoverned by any outside authority, this tiny strip acted like a sovereign nation in one notable way: what did it issue to assert its own identity?",
+      "choices": [
+        "Its own national anthem",
+        "Its own passports",
+        "Its own postage stamps",
+        "Its own currency"
+      ],
+      "hint": "It was not a document used for travel, and it was not a song used to foster patriotic feeling.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Free State of Bottleneck",
+        "url": "https://en.wikipedia.org/wiki/Free_State_of_Bottleneck"
+      },
+      "explanation": "The Free State of Bottleneck issued its own postage stamps during its brief existence (1919-1923), which are now collector's items."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of these is a real park whose quirky name started as a prank sign that locals loved so much, the city eventually made it the official title for a piece of public art?",
+      "choices": [
+        "Snoozin' Square",
+        "Dude Chilling Park",
+        "Chillville Commons",
+        "Lazybones Park"
+      ],
+      "answerIndex": 1,
+      "hint": "The real name doesn't use a generic place-type word like 'square' or 'commons', and it isn't a cutesy blended word either.",
+      "article": {
+        "title": "Dude Chilling Park",
+        "url": "https://en.wikipedia.org/wiki/Dude_Chilling_Park"
+      },
+      "explanation": "A joke sign swapped in for the official name of a Vancouver park became so beloved that the city later made it the park's recognized title and a piece of public art."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Chimney sweeps' carcinoma\" describes a grim disease that struck young boys who climbed into narrow flues, where soot would collect in skin folds for years without being washed off. It became one of the first cancers ever linked to a specific occupation. Which 18th century surgeon first identified this connection, in 1775?",
+      "choices": [
+        "Percivall Pott",
+        "John Hunter",
+        "Edward Jenner",
+        "William Harvey"
+      ],
+      "hint": "It was not the pioneer of vaccination, nor the physician famous for describing blood circulation.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Chimney sweeps' carcinoma",
+        "url": "https://en.wikipedia.org/wiki/Chimney_sweeps%27_carcinoma"
+      },
+      "explanation": "Percivall Pott identified the link between soot exposure in chimney sweeps and scrotal cancer in 1775, making it one of the first recognized occupational cancers."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Rednaxela Terrace\" covers a short street known for its peculiar name, which is widely believed to be the result of a sign painter or clerk accidentally writing a common personal name backwards. Despite petitions over the years to correct the spelling, the backwards name has stuck and the street continues to carry it today. It remains a minor but well known curiosity among residents and visitors who notice the reversed lettering on the street sign.",
+      "answer": "Asia",
+      "hint": "This location is not in Africa, not in Europe, and not in the Americas.",
+      "article": {
+        "title": "Rednaxela Terrace",
+        "url": "https://en.wikipedia.org/wiki/Rednaxela_Terrace"
+      },
+      "explanation": "Rednaxela Terrace is a street in the Mid-Levels area of Hong Kong Island, part of Hong Kong in Asia, whose name is thought to be a backwards misspelling of 'Alexander'."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Turns out that the best Chinese diplomats are pandas. The Wikipedia article \"Panda diplomacy\" explains that China stopped simply gifting pandas to other countries and instead switched to a formal loan system for zoos abroad. According to the article, roughly how much does a zoo typically pay China per year to lease a panda under these agreements?",
+      "choices": [
+        "$100,000",
+        "$2,000,000",
+        "$500,000",
+        "$1,000,000"
+      ],
+      "hint": "It's not the smallest amount or the largest amount listed among the choices.",
+      "answerIndex": 3,
+      "article": {
+        "title": "Panda diplomacy",
+        "url": "https://en.wikipedia.org/wiki/Panda_diplomacy"
+      },
+      "explanation": "The article notes that zoos typically pay China around $1,000,000 per year to lease a giant panda, and any cubs born during the loan are considered property of China."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
