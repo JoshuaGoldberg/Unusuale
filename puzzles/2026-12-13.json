@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-13",
+  "title": "Puzzle No. 109",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2.5,
+      "description": "Add a 2.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "gain": 800,
+      "loss": 300,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 800 additional points on a correct answer but lose 300 on an incorrect one."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card5",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Hundertwasser Toilets\" describes a set of public restrooms designed by a famous artist and architect known for his colorful, organic, anti-straight-line style. Completed shortly before his death, the structure incorporates mosaic tiles, irregular windows, and a living tree growing through the building, and it has become an unlikely tourist attraction despite its modest function. It remains one of the few public works by this artist built outside his home country.",
+      "answer": "Oceania",
+      "hint": "This place is not in Africa, not in South America, and not in Antarctica.",
+      "article": {
+        "title": "Hundertwasser Toilets",
+        "url": "https://en.wikipedia.org/wiki/Hundertwasser_Toilets"
+      },
+      "explanation": "The Hundertwasser Toilets are located in Kawakawa, New Zealand, which is part of Oceania."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "A toy company once took a record label to court over a catchy pop song that poked fun at one of its famous plastic figures living in a bright pretend world. Which of the following is the real legal case that resulted?",
+      "choices": [
+        "Hasbro, Inc. v. Atlantic Records, Inc.",
+        "Lego A/S v. Universal Music Group, Inc.",
+        "Mattel, Inc. v. MCA Records, Inc.",
+        "Mattel, Inc. v. Sony Music Entertainment, Inc."
+      ],
+      "answerIndex": 2,
+      "hint": "The defendant record label is not Universal Music Group nor Atlantic Records.",
+      "article": {
+        "title": "Mattel, Inc. v. MCA Records, Inc.",
+        "url": "https://en.wikipedia.org/wiki/Mattel,_Inc._v._MCA_Records,_Inc."
+      },
+      "explanation": "Mattel sued MCA Records over the song 'Barbie Girl,' but courts ruled the song was a protected parody under free speech and fair use principles."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a Victorian-era pedestrian tunnel in London that passes beneath a busy road, allowing people to cross safely without mixing with traffic above. It connects a large public park to the street on the opposite side and has remained in use for well over a century, serving as a quiet piece of 19th century urban infrastructure within a modern city.",
+      "choices": [
+        "Bayswater Subway",
+        "Holborn Viaduct Tunnel",
+        "Greenwich Foot Tunnel",
+        "Primrose Hill Passage"
+      ],
+      "hint": "The correct answer is not a tunnel that crosses under a river, and it is not a passage named after a hill.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Bayswater Subway",
+        "url": "https://en.wikipedia.org/wiki/Bayswater_Subway"
+      },
+      "explanation": "The Bayswater Subway is a pedestrian tunnel in London built in the Victorian era, running beneath Bayswater Road to connect Kensington Gardens with the street, allowing safe pedestrian crossing away from traffic."
+    },
+    {
+      "id": "q4",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article explores the unusual difficulties faced when fighting fires in an extremely cold, remote region where liquid water is hard to come by and outside assistance can take a long time to reach affected sites. To reduce risk, buildings in the area are typically spaced far apart to serve as natural firebreaks, and the article details multiple historical fires that destroyed important structures before help could arrive.",
+      "answer": "Antarctica",
+      "hint": "This continent is not in Africa, Asia, or North America.",
+      "article": {
+        "title": "Firefighting in Antarctica",
+        "url": "https://en.wikipedia.org/wiki/Firefighting_in_Antarctica"
+      },
+      "explanation": "The article describes the unique challenges of firefighting at Antarctic research stations, including extreme cold, lack of accessible water, and the long delays for outside help, making Antarctica the correct answer."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis slang term refers to political sabotage and underhanded campaign tactics carried out by operatives against rival candidates or parties, such as spreading disinformation, forging documents, or disrupting opposing events. It rose to prominence through its ties to a 1970s presidential campaign controversy and was later linked to a 2010s partisan redistricting strategy.",
+      "choices": [
+        "Push polling",
+        "Astroturfing",
+        "Ratfucking",
+        "Dirty tricks"
+      ],
+      "hint": "The correct term is not about fake polls designed to influence opinion, nor about manufactured grassroots support movements.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ratfucking",
+        "url": "https://en.wikipedia.org/wiki/Ratfucking"
+      },
+      "explanation": "The article describes 'Ratfucking,' American political slang for dirty tricks and sabotage against opponents, notably tied to Donald Segretti's work for Nixon's 1972 campaign and later to Karl Rove's REDMAP redistricting strategy."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Missing Post Office\" describes an art project on a small Japanese island where mail that can never reach its intended recipient is sent from all over the world and kept on permanent display. Visitors address their letters to recipients far stranger than just lost or deceased loved ones. Which of these is one of the actual types of recipients letters have been addressed to at this post office?",
+      "choices": [
+        "A fictional superhero",
+        "The sender's own future self",
+        "An alien from outer space",
+        "A long-lost celebrity crush"
+      ],
+      "hint": "Rule out the fictional superhero and the alien from outer space, since those are too fantastical to fit the deeply personal nature of the letters described.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Missing Post Office",
+        "url": "https://en.wikipedia.org/wiki/Missing_Post_Office"
+      },
+      "explanation": "The Missing Post Office, an art installation by Saya Kubota on Awashima island in Japan, invites people to send letters addressed to anyone they can't reach, including their own future selves, since the letters are never actually delivered but archived at the office."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual conflict that broke out after a small, repeated act of defiance escalated into open fighting between a colonial power and local inhabitants?",
+      "choices": [
+        "Pig War",
+        "Emu War",
+        "Flagstaff War",
+        "Pastry War"
+      ],
+      "answerIndex": 2,
+      "hint": "This conflict did not involve any animals, unlike two of the other choices.",
+      "article": {
+        "title": "Flagstaff War",
+        "url": "https://en.wikipedia.org/wiki/Flagstaff_War"
+      },
+      "explanation": "The Flagstaff War was a conflict between British military forces and indigenous Polynesian people in New Zealand that began after a flagstaff symbolizing British authority was repeatedly cut down."
+    },
+    {
+      "id": "q8",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Principality of Sealand is a self-declared micronation established in 1967 on a former World War II era anti-aircraft platform situated in open waters a short distance offshore. It has its own flag, currency, passports, and a self-appointed royal family, despite not being recognized as a sovereign state by any country. Over the decades it has survived coup attempts, fires, and legal challenges while maintaining its claim to independence.",
+      "answer": "Europe",
+      "hint": "This platform is not found in the Americas, Africa, or Asia.",
+      "article": {
+        "title": "Principality of Sealand",
+        "url": "https://en.wikipedia.org/wiki/Principality_of_Sealand"
+      },
+      "explanation": "Sealand is located on a former military platform in the North Sea, off the coast of England, which is part of Europe."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Alternative 3, a 1977 British TV hoax that convinced some viewers scientists were being secretly abducted to help colonize Mars, was originally meant to air on April Fools' Day but got pushed back nearly three months, undercutting the joke's timing. What real-world labor dispute caused that broadcast delay?",
+      "choices": [
+        "A strike by television camera operators",
+        "A strike by television technicians",
+        "A strike by television sound engineers",
+        "A strike by television stagehands"
+      ],
+      "hint": "It wasn't the strike involving the camera crews, nor the one involving the sound equipment handlers.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Alternative 3",
+        "url": "https://en.wikipedia.org/wiki/Alternative_3"
+      },
+      "explanation": "A strike by ITV technicians delayed the broadcast of Alternative 3 from its planned April 1st airdate to June 20, 1977, which stripped away the April Fools' context and led many viewers to believe it was a genuine documentary."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Real-life superhero\" describes people who don costumes not to fight comic-book villains but to perform everyday acts of community service or vigilantism. One such costumed figure in the United Kingdom became known for freeing stranded motorists from a very specific roadside annoyance using an unusual piece of equipment. What tool did this superhero use to liberate cars?",
+      "choices": [
+        "Hydraulic jack",
+        "Blowtorch",
+        "Angle grinder",
+        "Crowbar"
+      ],
+      "hint": "It was not a hydraulic jack or a crowbar, both of which are too slow or impractical for the method this figure actually used.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Real-life superhero",
+        "url": "https://en.wikipedia.org/wiki/Real-life_superhero"
+      },
+      "explanation": "The article mentions 'Angle Grinder Man,' a UK-based real-life superhero who used an angle grinder to cut wheel clamps off cars, freeing drivers who had been clamped."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
