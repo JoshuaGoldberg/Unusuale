@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-14",
+  "title": "Puzzle No. 110",
+  "cards": [
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 1,
+      "description": "Skip the current question while still earning 1x the points"
+    },
+    {
+      "id": "card1",
+      "gain": 850,
+      "loss": 700,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 850 additional points on a correct answer but lose 700 on an incorrect one."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a 19th century concept proposing that a divine creator made the world already containing traces of a history that never actually took place, such as rock layers and fossilized remains, so that it would appear far older than it truly was. It was put forward in a book by a naturalist attempting to reconcile religious belief with emerging scientific evidence, and part of the broader discussion touched on whether the first humans would have possessed certain anatomical features implying a birth that never occurred.",
+      "choices": [
+        "Last Thursdayism",
+        "Boltzmann brain hypothesis",
+        "Omphalos hypothesis",
+        "Brain in a vat hypothesis"
+      ],
+      "hint": "The correct concept was proposed in the 19th century by a Christian naturalist trying to defend scripture, not by a modern physicist discussing thermodynamics or a philosopher questioning perception of reality.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Omphalos hypothesis",
+        "url": "https://en.wikipedia.org/wiki/Omphalos_hypothesis"
+      },
+      "explanation": "The article describes the Omphalos hypothesis, introduced by naturalist Philip Henry Gosse in his 1857 book 'Omphalos,' which argued that God created the Earth with an appearance of age, including fossils and geological formations, despite the world being much younger than it seemed."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis early World War I engagement took place in East Africa, where a large invading force that significantly outnumbered the defenders was unexpectedly routed. The defeat was worsened by confused communication, friendly fire among the attackers, and an unplanned natural disruption involving swarms of stinging insects that attacked troops on both sides. The retreating invaders left behind large quantities of weapons and supplies, which the opposing side continued to use for years afterward.",
+      "choices": [
+        "Battle of Kibata",
+        "Battle of Mahiwa",
+        "Battle of Tanga",
+        "Battle of Jasin"
+      ],
+      "hint": "This engagement occurred in November 1914, which rules out the two battles that took place in 1916 and 1917.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Battle of Tanga",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tanga"
+      },
+      "explanation": "The Battle of Tanga (November 1914) saw a much larger British Indian invasion force defeated by a small German colonial garrison in German East Africa. The chaotic British assault was further disrupted when disturbed swarms of African honey bees attacked both sides, earning the engagement the nickname 'Battle of the Bees.' The British retreat left behind weapons and supplies that sustained German forces for much of the rest of the war."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis belief system combines hostility toward two distinct groups, claiming they secretly cooperate to manipulate governments, economies, and world events from behind the scenes. It emerged in the late 19th and early 20th centuries and was embraced by various reactionary and fascist movements, including Nazi Germany, which used it to justify persecution. Proponents pointed to supposed overlapping membership and shared symbols between the two groups as evidence of a hidden, coordinated plot for global domination. The theory has persisted in various forms among far-right and nationalist circles into the modern era, often blending with other conspiratorial narratives about secret societies controlling world affairs.",
+      "choices": [
+        "Reptilian conspiracy theory",
+        "New World Order conspiracy theory",
+        "Judeo-Masonic conspiracy theory",
+        "Illuminati conspiracy theory"
+      ],
+      "hint": "The correct answer does not involve claims about shapeshifting alien beings, nor does it center on a single secretive 18th-century society founded in Bavaria.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Judeo-Masonic conspiracy theory",
+        "url": "https://en.wikipedia.org/wiki/Judeo-Masonic_conspiracy_theory"
+      },
+      "explanation": "The article describes the Judeo-Masonic conspiracy theory, an antisemitic and anti-Masonic belief alleging a secret alliance between Jews and Freemasons to control world events. It was heavily promoted by Nazi Germany and other far-right movements and continues to influence some conspiracy theories today."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Parliamentary snuff box\" describes a small wooden box kept near the entrance of the House of Commons, from which members have historically been able to take a pinch of snuff free of charge. According to the article, which official is traditionally responsible for keeping the box topped up with snuff?",
+      "choices": [
+        "The Doorkeeper of the House of Commons",
+        "The Serjeant at Arms",
+        "Black Rod",
+        "The Speaker's Chaplain"
+      ],
+      "hint": "It's not the officer who carries the ceremonial mace, and it's not the clergy member attached to the Speaker.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Parliamentary snuff box",
+        "url": "https://en.wikipedia.org/wiki/Parliamentary_snuff_box"
+      },
+      "explanation": "The article notes that the Doorkeeper of the House of Commons has traditionally been responsible for refilling the communal snuff box kept at the chamber's entrance."
+    },
+    {
+      "id": "q5",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Angaur\" describes a small island noted for its history of phosphate mining, which once drew foreign laborers and left behind industrial ruins. It is also home to a colony of monkeys that were introduced more than a century ago for scientific study and still roam freely today. During World War II the island was the site of a fierce battle, and rusting tanks and bunkers can still be found scattered through its forests.",
+      "answer": "Oceania",
+      "hint": "This place is not in Africa, Europe, or South America.",
+      "article": {
+        "title": "Angaur",
+        "url": "https://en.wikipedia.org/wiki/Angaur"
+      },
+      "explanation": "Angaur is one of the states of Palau, an island nation located in Oceania."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article describes a discredited scientific hypothesis proposing that the arrangement of continents can be explained by a gradual increase in the size of a planetary body over geological time, rather than by the movement of rigid plates across a surface of constant size. Proponents argued that continents were once joined together on a smaller globe and have since drifted apart simply because the underlying body grew larger, pushing landmasses apart without requiring subduction zones. The idea gained some traction in the early-to-mid 20th century but was ultimately abandoned by mainstream geology after new evidence confirmed an alternative model involving tectonic plates and seafloor spreading that did not require any net change in overall volume.",
+      "choices": [
+        "Hollow Earth theory",
+        "Expanding Earth hypothesis",
+        "Geocentric model",
+        "Flat Earth theory"
+      ],
+      "hint": "The correct answer is not about the Earth's interior being empty, nor about Earth being the center of the universe.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Expanding Earth",
+        "url": "https://en.wikipedia.org/wiki/Expanding_Earth"
+      },
+      "explanation": "The Expanding Earth hypothesis proposed that the positions of continents could be explained by an increase in Earth's size rather than plate tectonics. It was discredited as scientific evidence increasingly supported plate tectonics and seafloor spreading as the correct explanation for continental drift."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article is about an individual freshwater fish that became a minor celebrity in the United Kingdom during the 2000s. Living in a lake open to anglers, it grew to an unusually large size for its species, drawing crowds of fishing enthusiasts hoping to catch it and release it again. Its fame spread through local and national media coverage, and its eventual disappearance around 2009 sparked widespread speculation, with some believing it had died of old age and others suspecting it had been illegally taken from the water.",
+      "choices": [
+        "Reginald",
+        "Carrot",
+        "Benson",
+        "Winston"
+      ],
+      "hint": "The correct answer is a short, common human first name often used for pets, and it is not 'Carrot' or 'Winston'.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Benson (fish)",
+        "url": "https://en.wikipedia.org/wiki/Benson_(fish)"
+      },
+      "explanation": "The article describes Benson, a famous common carp living in Bluebell Lakes, England, renowned as one of the UK's largest freshwater fish before disappearing in 2009."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Elvis' Greatest Shit\" describes a bootleg collection of raw studio chatter and blown takes from Elvis Presley, not a polished hits package. Deep in the tracklist is a famous recording where Elvis completely breaks down in uncontrollable laughter while trying to sing a particular ballad live in the studio. Which song was he attempting when the giggling fit took over?",
+      "choices": [
+        "Burning Love",
+        "Suspicious Minds",
+        "Are You Lonesome Tonight?",
+        "Can't Help Falling in Love"
+      ],
+      "hint": "It's not the two more uptempo, rockier numbers in the list; it's one of the two slower, tender ballads.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Elvis' Greatest Shit",
+        "url": "https://en.wikipedia.org/wiki/Elvis%27_Greatest_Shit"
+      },
+      "explanation": "The infamous 'laughing version' outtake included on the bootleg features Elvis cracking up repeatedly while recording 'Are You Lonesome Tonight?', unable to keep a straight face through the spoken-word bridge."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Galešnjak\" describes a small, privately owned island that is almost perfectly shaped like a heart when viewed from above. Uninhabited and covered in scrubby vegetation, it gained widespread attention after aerial and satellite photographs circulated online, turning it into an internet-famous symbol of romance. Despite its fame, the island has no permanent structures and is rarely visited in person. Where is the topic of this unusual article located?",
+      "answer": "Europe",
+      "hint": "The island is not part of the Americas, Africa, or Oceania; it sits in a sea bordered by a continent known for its many historic coastal nations.",
+      "article": {
+        "title": "Galešnjak",
+        "url": "https://en.wikipedia.org/wiki/Gale%C5%A1njak"
+      },
+      "explanation": "Galešnjak is a heart-shaped island located in the Zadar archipelago of the Adriatic Sea, off the coast of Croatia in Europe."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis entry covers a fictional illness that became popular within online fan fiction and fan art communities, especially those centered on anime and manga. In stories featuring the condition, a person who experiences deep unrequited love begins to develop flowers growing inside their chest, eventually coughing up petals. If the feelings are never returned, the condition can prove fatal, though it may be cured through surgical removal of the plant matter or through the love finally being reciprocated. The concept, though not from any single official canon, has appeared in countless fan-made stories and illustrations as a dramatic metaphor for heartbreak, and has occasionally been referenced or parodied in officially published works as well.",
+      "choices": [
+        "Thornheart Affliction",
+        "Hanahaki disease",
+        "Petal Lung Syndrome",
+        "Bloomrot Fever"
+      ],
+      "hint": "The real term combines two Japanese words meaning 'flower' and 'vomiting,' which rules out the two options built from English nature-themed compound words like 'Thornheart' and 'Bloomrot.'",
+      "answerIndex": 1,
+      "article": {
+        "title": "Hanahaki disease",
+        "url": "https://en.wikipedia.org/wiki/Hanahaki_disease"
+      },
+      "explanation": "Hanahaki disease is a fictional illness popularized in fan fiction and fan art, where unrequited love causes flowers to grow inside a person's body, which they cough up, potentially leading to death unless their love is reciprocated or the plants are surgically removed."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
