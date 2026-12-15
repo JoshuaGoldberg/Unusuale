@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-15",
+  "title": "Puzzle No. 111",
+  "cards": [
+    {
+      "id": "card2",
+      "gain": 350,
+      "loss": 600,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 350 additional points on a correct answer but lose 600 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "gain": 600,
+      "loss": 600,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 600 additional points on a correct answer but lose 600 on an incorrect one."
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Superhump\" describes how certain binary star systems surge in brightness during outbursts, producing periodic brightenings slightly longer than the stars' orbital period due to a precessing accretion disk. The article also mentions a rarer counterpart phenomenon where the disk precesses in the opposite direction, producing a period slightly SHORTER than the orbital period instead. What is this counterpart phenomenon called?",
+      "choices": [
+        "Reverse superhump",
+        "Negative superhump",
+        "Subhump",
+        "Inverse hump"
+      ],
+      "hint": "It's not called 'Subhump' or 'Inverse hump' - the real term pairs an everyday word for 'opposite' with 'superhump'.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Superhump",
+        "url": "https://en.wikipedia.org/wiki/Superhump"
+      },
+      "explanation": "The article describes 'negative superhumps,' caused by retrograde (nodal) precession of a tilted accretion disk, which produce a photometric period slightly shorter than the binary's orbital period, in contrast to ordinary superhumps."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article 'Abercraf English' describes how an entirely new dialect took shape in the Welsh village of Abercraf after World War II, as an influx of outside workers mixed with the local Welsh-speaking community. Despite many parents in the village speaking Welsh as their first language, what happened to their children's own speech by the 1960s?",
+      "choices": [
+        "They grew up bilingual, speaking Welsh and English equally fluently",
+        "They grew up speaking only Welsh at home, rejecting English entirely",
+        "They grew up as monolingual English speakers despite their parents' Welsh",
+        "They were sent away to boarding schools in England to learn proper English"
+      ],
+      "hint": "It's not about boarding schools or growing up equally fluent in both languages - the real shift went in one specific direction for the kids' everyday speech.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Abercraf English",
+        "url": "https://en.wikipedia.org/wiki/Abercraf_English"
+      },
+      "explanation": "Even though many parents in Abercraf spoke Welsh as their first language, the post-war generation of children grew up speaking mainly English, contributing to the rapid emergence of this distinct new dialect."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Chocolate-coated marshmallow treats\" notes that this dessert has been given a striking variety of racially charged nicknames across different countries and languages. One traditional German name for the treat, now considered offensive, literally translates into English as what?",
+      "choices": [
+        "Moor's head",
+        "Black forest",
+        "Midnight kiss",
+        "Dark cloud"
+      ],
+      "hint": "It's not a dessert style or a weather phenomenon.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Chocolate-coated marshmallow treats",
+        "url": "https://en.wikipedia.org/wiki/Chocolate-coated_marshmallow_treats"
+      },
+      "explanation": "In Germany, the treat was historically called 'Mohrenkopf', which literally translates to 'Moor's head', a name now regarded as racist and largely phased out."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual monument, a massive legged structure built in a Central Asian capital by its eccentric former leader, that once featured a gold plated statue of him on top which slowly rotated to always face the sun?",
+      "choices": [
+        "Sovereignty Tower",
+        "Unity Monument",
+        "Neutrality Monument",
+        "Independence Arch"
+      ],
+      "answerIndex": 2,
+      "hint": "The correct answer is not named after a country's independence or its political unity, it celebrates a specific foreign policy stance instead.",
+      "article": {
+        "title": "Neutrality Monument",
+        "url": "https://en.wikipedia.org/wiki/Neutrality_Monument"
+      },
+      "explanation": "The Neutrality Monument is a large arch built in Ashgabat, Turkmenistan to commemorate the country's official neutrality, once topped by a rotating gold plated statue of former president Saparmurat Niyazov."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Human torpedo, the Wikipedia article covering secret naval weapons of World War II, notes that Italian crews found their manned underwater device so clumsy and hard to steer that they gave it a rather unflattering nickname. What animal did they name it after?",
+      "choices": [
+        "Mule",
+        "Pig",
+        "Ox",
+        "Donkey"
+      ],
+      "hint": "It's not the mule or the ox, the two choices usually associated with hard labor rather than awkwardness in Italian slang.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Human torpedo",
+        "url": "https://en.wikipedia.org/wiki/Human_torpedo"
+      },
+      "explanation": "The Italian manned torpedo was nicknamed 'Maiale' (Pig) by its operators because of how difficult it was to handle underwater."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Andalusian language movement\" describes activists who advocate for recognizing a southern Spanish dialect as its own separate language. One of the projects created by supporters to promote their cause involved adapting a wildly popular video game. Which video game did they adapt into this dialect?",
+      "choices": [
+        "Minecraft",
+        "Tetris",
+        "The Sims",
+        "Fortnite"
+      ],
+      "hint": "It's not the battle royale shooter or the classic puzzle game; it's a sandbox building game or a life simulation game.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Andalusian language movement",
+        "url": "https://en.wikipedia.org/wiki/Andalusian_language_movement"
+      },
+      "explanation": "Supporters of the Andalusian language movement created an Andalusian-language version of Minecraft to help promote and normalize the dialect as a distinct language."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a creeping plant that reacts quickly to touch, vibration, or warmth, folding its leaflets inward and lowering its branches within seconds, then slowly recovering over several minutes. This response is thought to help protect it from herbivores or rough weather, and the plant has been used in studies of plant behavior and responsiveness. It produces small, fluffy pink or purple flowers and has become invasive in a number of warm regions worldwide.",
+      "choices": [
+        "Mimosa pudica",
+        "Dionaea muscipula",
+        "Neptunia oleracea",
+        "Codariocalyx motorius"
+      ],
+      "hint": "The correct answer is not the plant famous for snapping shut on insects, nor the one known for its dancing or vibrating leaves in response to sound.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Mimosa pudica",
+        "url": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+      },
+      "explanation": "The article describes Mimosa pudica, commonly known as the 'sensitive plant' or 'touch-me-not,' famous for its rapid leaf-folding response to physical stimuli."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which of the following is a real article about a traditional joke format involving an exchange between two participants, often used as a playful test of wit?",
+      "choices": [
+        "Knock-knock joke",
+        "Elephant joke",
+        "\"Yo mama\" joke",
+        "Dad joke"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not the one built around a two-line question-and-answer riddle, and it's not the one about oversized animals in absurd scenarios.",
+      "article": {
+        "title": "\"Yo mama\" joke",
+        "url": "https://en.wikipedia.org/wiki/%22Yo_mama%22_joke"
+      },
+      "explanation": "The article explains the history and cultural significance of jokes that humorously insult the listener's mother, often exchanged competitively between participants."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers a popular belief, and later a subject of scientific and often humorous study, about why a certain dropped food item seems to land on a particular side more often than random chance would predict. The idea is frequently invoked in connection with Murphy's Law, and researchers have examined factors such as torque, the height of a typical table, and the item's shape and spin to explain the tendency.",
+      "choices": [
+        "The spilled coffee cup theory",
+        "The dropped sandwich effect",
+        "The buttered toast phenomenon",
+        "The tumbling cracker law"
+      ],
+      "hint": "The phenomenon does not involve a spilled liquid, and it does not involve a food item made of two separate layers enclosing a filling.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Buttered toast phenomenon",
+        "url": "https://en.wikipedia.org/wiki/Buttered_toast_phenomenon"
+      },
+      "explanation": "The buttered toast phenomenon refers to the popular belief, and later scientific investigation, that toast tends to land butter-side down when dropped. It has been studied using physics (torque and table height) and is often linked to Murphy's Law."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article describes a visual experience reported by humans and animals when no light is entering the eye, such as in complete darkness or with the eyes closed. Rather than seeing pure black, observers typically report a muted, somewhat textured tone instead. The experience is attributed to ongoing background activity of neurons in the visual system, meaning the brain registers a baseline signal even without any external light input. The term used for this experience comes from a German compound word, and the concept has come up in discussions of art, photography, and the physiology of vision.",
+      "choices": [
+        "Phosphenes, light sensations caused by pressure on the eye",
+        "The grey tone perceived by the eye in the absence of any light",
+        "Visual snow, a persistent static-like disturbance in vision",
+        "Afterimages that linger following exposure to bright light"
+      ],
+      "hint": "The correct answer is not caused by physical pressure on the eye and does not require prior exposure to bright light.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Eigengrau",
+        "url": "https://en.wikipedia.org/wiki/Eigengrau"
+      },
+      "explanation": "Eigengrau (German for 'intrinsic grey') is the uniform dark grey shade reportedly seen by the eye in the absence of light, caused by spontaneous neural activity in the visual system."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
