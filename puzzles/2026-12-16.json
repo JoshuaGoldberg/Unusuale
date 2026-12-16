@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-16",
+  "title": "Puzzle No. 112",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.7,
+      "description": "Add a 1.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "gain": 350,
+      "loss": 300,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 350 additional points on a correct answer but lose 300 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis was an official kit released by a console manufacturer that let a popular home video game system function as a basic desktop computer running a Linux based operating system. The package bundled a hard disk drive, a keyboard and mouse, a network adapter, and a video adapter for connecting to a standard computer monitor, along with the software and documentation needed to get the system running. It was aimed at hobbyists and developers who wanted to experiment with programming on the console outside of its normal gaming use.",
+      "choices": [
+        "Xbox Linux Project",
+        "Linux for PlayStation 2",
+        "Net Yaroze Development Kit",
+        "Yellow Dog Linux for PlayStation 3"
+      ],
+      "hint": "It was not an unofficial hacker project built without manufacturer support, and it was not a kit designed for an earlier console generation that predated Linux support entirely.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Linux for PlayStation 2",
+        "url": "https://en.wikipedia.org/wiki/Linux_for_PlayStation_2"
+      },
+      "explanation": "The article describes Linux for PlayStation 2, an official Sony kit that included a hard drive, keyboard, mouse, network adapter, and VGA adapter, allowing the PS2 to run a Linux based operating system for development and hobbyist use."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Neutral Moresnet\" describes a tiny sliver of land, just a few square kilometers in size, that existed as a jointly governed neutral territory shared by two neighboring states for over a century. The arrangement arose from a border dispute involving a valuable zinc mine, and the territory developed its own flag, postage stamps, and even a brief movement advocating it become an independent micronation with its own constructed language. It was finally dissolved and absorbed into one of its governing states in the aftermath of a major global conflict. Where is the topic of this article located?",
+      "answer": "Europe",
+      "hint": "This territory was not located in Africa, Asia, or the Americas.",
+      "article": {
+        "title": "Neutral Moresnet",
+        "url": "https://en.wikipedia.org/wiki/Neutral_Moresnet"
+      },
+      "explanation": "Neutral Moresnet was a small condominium jointly administered by the Netherlands (later Belgium) and Prussia (later Germany) from 1816 to 1920, located in Europe near the current Belgian-German-Dutch border."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is the highest point within a remote island territory governed by a southern hemisphere nation. It sits atop a large volcanic massif on a glacier covered subantarctic island, far from that nation's mainland. The peak remains active and is rarely visited due to its isolation and harsh climate, with only a handful of recorded ascents to its summit.",
+      "choices": [
+        "Mount Kosciuszko",
+        "Pico de Orizaba",
+        "Mawson Peak",
+        "Mount Erebus"
+      ],
+      "hint": "The correct answer is not located in Antarctica, and it is not the highest point on mainland Australia.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Mawson Peak",
+        "url": "https://en.wikipedia.org/wiki/Mawson_Peak"
+      },
+      "explanation": "Mawson Peak, part of the Big Ben volcanic massif on Heard Island, is the highest point in Australian territory. It is an active volcano on a remote, ice covered subantarctic island and has only been climbed a few times."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article profiles a 19th century military adventurer who, after serving in various conflicts in South America, returned to Britain and invented an entirely fictional country in Central America complete with its own flag, currency, and government offices. He sold land certificates and government bonds for this nonexistent nation, recruited hundreds of settlers to emigrate there, and even published a detailed guidebook describing its fertile farmland and thriving towns. Many of the settlers who sailed to claim their new lives found only empty jungle, and numerous people died from disease and starvation before being rescued.",
+      "choices": [
+        "William Walker",
+        "Gregor MacGregor",
+        "Victor Lustig",
+        "Charles Ponzi"
+      ],
+      "hint": "The correct answer is not the man famous for selling the Eiffel Tower, nor the one whose name became synonymous with a type of pyramid investment fraud.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Gregor MacGregor",
+        "url": "https://en.wikipedia.org/wiki/Gregor_MacGregor"
+      },
+      "explanation": "The article describes Gregor MacGregor, a Scottish soldier who invented the fictional country of Poyais and defrauded investors and settlers through an elaborate scheme involving fake land sales, bonds, and a fabricated national identity."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Superlambanana, the quirky yellow statue in Liverpool that is half-lamb, half-banana, inspired a citywide public art trail in 2008 where miniature versions of the sculpture were scattered across the city and later auctioned for charity. How many of these smaller replicas were created for the event?",
+      "choices": [
+        "50",
+        "125",
+        "75",
+        "100"
+      ],
+      "hint": "It's not the smallest (50) or the largest round number (100) listed.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Superlambanana",
+        "url": "https://en.wikipedia.org/wiki/Superlambanana"
+      },
+      "explanation": "As part of Liverpool's 2008 European Capital of Culture celebrations, 125 smaller Superlambanana statues were placed around the city before being auctioned off for charity."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "What was this article about again… Wait, I think I am just about to remember… Which of the following is a real psychological phenomenon describing that frustrating feeling of almost recalling something?",
+      "choices": [
+        "Verge of recall",
+        "Lexical gap sensation",
+        "Tip of the tongue",
+        "Memory threshold effect"
+      ],
+      "answerIndex": 2,
+      "hint": "The real term isn't a technical-sounding science phrase about memory or language gaps, it's a common everyday idiom.",
+      "article": {
+        "title": "Tip of the tongue",
+        "url": "https://en.wikipedia.org/wiki/Tip_of_the_tongue"
+      },
+      "explanation": "The tip-of-the-tongue phenomenon is the experience of being unable to recall a word or name while feeling that its retrieval is imminent, often with partial recollection of related details."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Old person smell\" discusses a distinctive body odor theorized to have evolved so humans could steer clear of mates who were past reproductive age, and which is sometimes mixed up with the separate phenomenon of death odor. Which specific chemical compound does the article identify as the source of this smell?",
+      "choices": [
+        "Putrescine",
+        "Skatole",
+        "2-Nonenal",
+        "Indole"
+      ],
+      "hint": "It's not putrescine or skatole, those are linked to decay and fecal odors rather than aging skin.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Old person smell",
+        "url": "https://en.wikipedia.org/wiki/Old_person_smell"
+      },
+      "explanation": "The article attributes old person smell to the compound 2-nonenal, which forms as skin lipids break down with age."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Ghettopoly was an unauthorized spin on Monopoly that leaned hard into crude stereotypes about Black and other minority communities, drawing furious protests from the NAACP and other civil rights groups. Instead of the classic top hat and shoe, the game swapped in its own set of themed tokens for players to move around the board. Which of these was actually one of Ghettopoly's playing pieces?",
+      "choices": [
+        "A boombox",
+        "A gold chain",
+        "A marijuana leaf",
+        "A pair of sneakers"
+      ],
+      "hint": "It's not the boombox or the sneakers, those weren't part of the token set.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ghettopoly",
+        "url": "https://en.wikipedia.org/wiki/Ghettopoly"
+      },
+      "explanation": "Ghettopoly's playing pieces included items like a marijuana leaf, replacing the traditional Monopoly tokens with ones tied to crude urban stereotypes."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is one of the original thirteen British colonies that became a U.S. state. It contains the country's most populous city, though that city is not the state capital. It is also one of the few states that shares a border with both the Atlantic Ocean and at least one Great Lake.",
+      "choices": [
+        "Massachusetts",
+        "New York",
+        "Virginia",
+        "Pennsylvania"
+      ],
+      "hint": "The correct state's shoreline touches both Lake Erie and Lake Ontario; two of the incorrect choices do not border any Great Lake at all.",
+      "answerIndex": 1,
+      "article": {
+        "title": "New York (state)",
+        "url": "https://en.wikipedia.org/wiki/New_York_(state)"
+      },
+      "explanation": "New York was one of the original thirteen colonies, is home to New York City (the most populous city in the U.S., though Albany is the capital), and borders both the Atlantic Ocean and the Great Lakes Erie and Ontario."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers an American man who built a career running a series of confidence schemes that targeted everyday consumers through phone calls and mail solicitations. He was convicted of fraud on more than one occasion and served time in federal prison. After his releases, he reinvented himself as an author and media commentator, offering the public insight into how scams work and how to avoid falling victim to them.",
+      "choices": [
+        "Frank Abagnale",
+        "Christopher Rocancourt",
+        "Barry Minkow",
+        "Steve Comisar"
+      ],
+      "hint": "This person is not known for founding a Ponzi scheme built around a carpet-cleaning company, nor for posing as a wealthy foreign playboy to swindle the elite.",
+      "answerIndex": 3,
+      "article": {
+        "title": "Steve Comisar",
+        "url": "https://en.wikipedia.org/wiki/Steve_Comisar"
+      },
+      "explanation": "The article describes Steve Comisar, a con artist convicted of telemarketing and mail fraud who later became known for writing and speaking about scam prevention."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
