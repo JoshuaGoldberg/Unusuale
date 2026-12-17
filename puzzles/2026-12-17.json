@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-17",
+  "title": "Puzzle No. 113",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.4,
+      "description": "Skip the current question while still earning 0.4x the points"
+    },
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.4,
+      "description": "Skip the current question while still earning 0.4x the points"
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers a specific everyday sound that many people find intensely unpleasant or cringe-inducing. Researchers in the 1980s studied recordings of this sound, along with altered versions of it, to try to understand why human listeners react to it with such strong discomfort. Various theories have been proposed, including similarities to warning calls or trypophobia-like reactions, though no single explanation has been definitively confirmed.",
+      "choices": [
+        "The sound of a dentist's drill",
+        "The sound of scraping fingernails on a chalkboard",
+        "The sound of a dial-up modem connecting",
+        "The sound of a balloon squeaking"
+      ],
+      "hint": "The correct answer involves a classroom object and friction between a hard surface and another material, ruling out anything related to electronics or medical equipment.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Chalkboard scraping",
+        "url": "https://en.wikipedia.org/wiki/Chalkboard_scraping"
+      },
+      "explanation": "The article is about the sound of fingernails or other objects scraping against a chalkboard, a sound widely regarded as unpleasant. Scientific studies, including ones from the 1980s, have investigated the acoustic properties of this sound and why it provokes such a strong aversive reaction in most people."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nIn 1942, a city in North America staged an elaborate, government-sanctioned simulation in which armed men posed as an invading foreign military. Local citizens and officials played along as the 'occupiers' took over government buildings, arrested prominent figures, and imposed restrictive decrees on daily life. The event was carefully planned and widely publicized in advance, and its real purpose was to encourage public participation in a financial campaign by making the threat of invasion feel vivid and immediate.",
+      "choices": [
+        "A staged radio drama depicting an alien invasion to study public panic reactions",
+        "A mock disaster response exercise in which actors posed as emergency officials taking over a town",
+        "A staged mock invasion by actors used to boost government bond sales in a city",
+        "A reenacted historical battle staged on a lake to mark a public holiday"
+      ],
+      "hint": "The correct answer does not involve a radio broadcast or a staged battle on water; it involved people physically acting out roles on land in a real city.",
+      "answerIndex": 2,
+      "article": {
+        "title": "If Day",
+        "url": "https://en.wikipedia.org/wiki/If_Day"
+      },
+      "explanation": "If Day was a 1942 mock Nazi invasion staged in Winnipeg, Manitoba, Canada, designed to promote the sale of Victory Bonds during World War II."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Orgasm (Cromagnon album)\" describes how a group of psychedelic experimentalists in 1969 New York pulled random strangers off the street to contribute to their bizarre recording, unknowingly laying groundwork for industrial music, noise rock, and even black metal years before those genres existed. Because of its provocative title, the album was released under a different name in some markets. What was that alternate title?",
+      "choices": [
+        "Primal Scream",
+        "Stone Age Sounds",
+        "Cave Rock",
+        "Neanderthal Noise"
+      ],
+      "hint": "It's not 'Primal Scream' or 'Neanderthal Noise', both of which are generic-sounding titles not actually used for this release.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Orgasm (Cromagnon album)",
+        "url": "https://en.wikipedia.org/wiki/Orgasm_(Cromagnon_album)"
+      },
+      "explanation": "Due to its explicit original title, the album was released in some territories as 'Cave Rock' instead of 'Orgasm'."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a film producer best known for a long professional association with a prominent American director, having served as an executive at that director's independent production company. Over the course of a career in the film industry, this person worked on a number of notable feature films, helping shepherd projects from development through production in collaboration with a major Hollywood auteur.",
+      "choices": [
+        "Fred Roos",
+        "Fred Fuchs",
+        "Gray Frederickson",
+        "Doug Claybourne"
+      ],
+      "hint": "The correct answer is not the producer famously associated with casting work on 'The Godfather,' and it is not the producer who shared an Academy Award for 'The Godfather Part II.'",
+      "answerIndex": 1,
+      "article": {
+        "title": "Fred Fuchs",
+        "url": "https://en.wikipedia.org/wiki/Fred_Fuchs"
+      },
+      "explanation": "Fred Fuchs was an American film producer closely associated with Francis Ford Coppola, having worked as an executive at Coppola's American Zoetrope studio and produced several of his films."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "This early 20th-century American actress survived a famous maritime disaster and, within weeks of the event, starred in a silent film dramatizing it, reportedly wearing the very clothes she had on during the disaster. The film was a commercial success at the time but no copies of it are known to exist today. She later became entangled in European fascist politics and died in Paris in 1946 under circumstances that remain somewhat mysterious.",
+      "choices": [
+        "Florence Lawrence",
+        "Mary Pickford",
+        "Dorothy Gibson",
+        "Pearl White"
+      ],
+      "hint": "The actress was not known for performing her own dangerous stunts, and she did not go on to become a Hollywood studio founder or producer later in life.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Dorothy Gibson",
+        "url": "https://en.wikipedia.org/wiki/Dorothy_Gibson"
+      },
+      "explanation": "Dorothy Gibson was a silent film actress who survived the sinking of the Titanic and starred in 'Saved from the Titanic' (1912), a film based on her own experience, wearing the same clothes she had worn the night of the sinking. The film is now lost. She later became involved with Italian Fascism and died in Paris in 1946 under mysterious circumstances."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Spam filtering based on text strings can misfire in embarrassing ways: an automated system scanning for offensive substrings once ended up blocking perfectly innocent words, embarrassing an unsuspecting town in the process. This mishap gave its name to a term still used today. Which of the following is the real Wikipedia article describing this kind of filtering quirk?",
+      "choices": [
+        "Peoria filter",
+        "Yonkers clause",
+        "Scunthorpe problem",
+        "Oshkosh exception"
+      ],
+      "answerIndex": 2,
+      "hint": "Two of these choices describe legal or programming rules that have nothing to do with text or content filtering, so you can rule those out right away.",
+      "article": {
+        "title": "Scunthorpe problem",
+        "url": "https://en.wikipedia.org/wiki/Scunthorpe_problem"
+      },
+      "explanation": "The Scunthorpe problem describes how automated content filters can mistakenly block innocent words or names because they contain a substring that resembles an obscene term."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual video game that puts the player in the role of a gunman tasked with taking down a real world political figure, scoring higher the more precisely they recreate the actual historical event?",
+      "choices": [
+        "Lincoln's Legacy",
+        "Neo Dallas",
+        "JFK Reloaded",
+        "November Protocol"
+      ],
+      "answerIndex": 2,
+      "hint": "The real game recreates an actual event from 1963, so it is not the one set in the 19th century, nor the one built around a fictional futuristic city.",
+      "article": {
+        "title": "JFK Reloaded",
+        "url": "https://en.wikipedia.org/wiki/JFK_Reloaded"
+      },
+      "explanation": "JFK Reloaded is a first-person shooter in which players attempt to kill President John F. Kennedy and are rewarded for accurately recreating his real-life assassination."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Underarm bowling incident of 1981\" describes an infamous end to an international cricket match that critics said was arguably not cricket at all, when a team rolled the ball along the ground on the final delivery to stop any chance of a game-tying hit. Who actually bowled that controversial final delivery, acting on his own captain's instruction?",
+      "choices": [
+        "Dennis Lillee",
+        "Trevor Chappell",
+        "Rod Marsh",
+        "Ian Chappell"
+      ],
+      "hint": "It wasn't Dennis Lillee or Rod Marsh, who were teammates on the field but not involved in delivering the ball.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Underarm bowling incident of 1981",
+        "url": "https://en.wikipedia.org/wiki/Underarm_bowling_incident_of_1981"
+      },
+      "explanation": "Trevor Chappell bowled the underarm delivery on the instruction of his older brother and team captain, Greg Chappell, to prevent New Zealand's Brian McKechnie from hitting a six to tie the match."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "William Utermohlen, the subject of the Wikipedia article bearing his name, kept painting self-portraits after receiving an Alzheimer's diagnosis in 1995, using his art to chart his own decline. How many years did he continue producing these self-portraits before he stopped in 2001?",
+      "choices": [
+        "Three years",
+        "Ten years",
+        "Six years",
+        "One year"
+      ],
+      "hint": "It's not the shortest option, and it's not a full decade.",
+      "answerIndex": 2,
+      "article": {
+        "title": "William Utermohlen",
+        "url": "https://en.wikipedia.org/wiki/William_Utermohlen"
+      },
+      "explanation": "Utermohlen painted self-portraits documenting his cognitive decline from his 1995 Alzheimer's diagnosis until 2001, a span of six years."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Jean-Michel Basquiat (Warhol)\" discusses a portrait Andy Warhol made of Jean-Michel Basquiat using an unconventional technique associated with one of Warhol's experimental series from the early 1980s. Which process did Warhol use to create this artwork?",
+      "choices": [
+        "Oxidation using urine",
+        "Silkscreen printing with metallic ink",
+        "Photographic transfer onto canvas",
+        "Spray paint stenciling"
+      ],
+      "hint": "It's not photographic transfer or spray paint stenciling.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Jean-Michel Basquiat (Warhol)",
+        "url": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat_(Warhol)"
+      },
+      "explanation": "The painting was created using Warhol's 'oxidation' technique, in which urine was applied to copper-based paint, causing a chemical reaction that created unique patterns on the canvas."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
