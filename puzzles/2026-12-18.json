@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-18",
+  "title": "Puzzle No. 114",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.9,
+      "description": "Skip the current question while still earning 0.9x the points"
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.3,
+      "description": "Skip the current question while still earning 0.3x the points"
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Incidents of objects being thrown at politicians\" catalogs cases across the world where politicians have had everything from pies to grenades hurled at them. One lesser-known entry describes a 2009 university lecture in the UK that was interrupted when an audience member hurled a shoe at the speaker in protest. Which world leader was the target of that shoe-throwing incident at Cambridge University?",
+      "choices": [
+        "Vladimir Putin",
+        "Wen Jiabao",
+        "Nicolas Sarkozy",
+        "Hu Jintao"
+      ],
+      "hint": "The leader was from East Asia, not Europe, which rules out Putin and Sarkozy.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Incidents of objects being thrown at politicians",
+        "url": "https://en.wikipedia.org/wiki/Incidents_of_objects_being_thrown_at_politicians"
+      },
+      "explanation": "In February 2009, a protester threw a shoe at Chinese Premier Wen Jiabao during a speech he was giving at Cambridge University."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Libya–Switzerland relations\" describes a bitter diplomatic rupture between 2008 and 2011, during which Muammar Gaddafi publicly called for Switzerland to be erased from the map entirely. This extreme reaction was triggered by the arrest of one of his family members in Geneva over alleged mistreatment of domestic staff. Which family member's arrest set off this crisis?",
+      "choices": [
+        "Saif al-Islam Gaddafi",
+        "Aisha Gaddafi",
+        "Hannibal Gaddafi",
+        "Saadi Gaddafi"
+      ],
+      "hint": "The person arrested was male and was not the son often described as Gaddafi's designated political heir.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Libya–Switzerland relations",
+        "url": "https://en.wikipedia.org/wiki/Libya%E2%80%93Switzerland_relations"
+      },
+      "explanation": "The crisis began after Hannibal Gaddafi, one of Muammar Gaddafi's sons, was arrested in Geneva in 2008 for allegedly abusing two of his servants, sparking a years-long diplomatic conflict between Libya and Switzerland."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "It's not often you see a goalscoring goalkeeper in soccer, much less one with over 100 recorded goals. Which of these shot stoppers actually built that kind of scoring record?",
+      "choices": [
+        "José Luis Fontoura",
+        "Edilson Marques Silva",
+        "Rogério Ceni",
+        "Antonio Ribeiro Lima"
+      ],
+      "answerIndex": 2,
+      "hint": "The correct goalkeeper spent his entire professional career with a single Brazilian club, which rules out two of the other choices known for moving between European clubs.",
+      "article": {
+        "title": "Rogério Ceni",
+        "url": "https://en.wikipedia.org/wiki/Rog%C3%A9rio_Ceni"
+      },
+      "explanation": "Rogério Ceni was a Brazilian goalkeeper who spent his entire career with São Paulo FC and became famous for scoring over 100 goals, mostly from free kicks and penalties."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis Wikipedia article is a list of museums around the world dedicated to a single vegetable that has been a staple food in many cultures. The entries span several continents, including institutions in Europe, North America, and Asia, each highlighting the history, cultivation, and cultural significance of this crop.",
+      "choices": [
+        "List of pumpkin museums",
+        "List of potato museums",
+        "List of carrot museums",
+        "List of onion museums"
+      ],
+      "hint": "The vegetable in question is not orange and is not typically associated with Halloween decorations, and it is not known for making people cry when cut.",
+      "answerIndex": 1,
+      "article": {
+        "title": "List of potato museums",
+        "url": "https://en.wikipedia.org/wiki/List_of_potato_museums"
+      },
+      "explanation": "The article is a list of museums dedicated to the potato, featuring institutions in countries such as Belgium, Canada, the United States, and Peru that showcase the history and culture of the vegetable."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article is about an animal that became famous in the 1980s as the companion of a world famous entertainer. The animal lived alongside its owner at a private estate, often appearing with him in public and in media coverage, which helped make it one of the most recognized animal celebrities of its era. After the entertainer's circumstances changed, the animal was eventually moved to an animal sanctuary, where it has continued to live out its later years away from the public eye.",
+      "choices": [
+        "Bubbles the chimpanzee",
+        "Koko the gorilla",
+        "Clever Hans the horse",
+        "Jiggs the chimpanzee"
+      ],
+      "hint": "The correct answer is not a gorilla known for sign language communication, and it is not a horse famous for seemingly solving math problems.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Bubbles (chimpanzee)",
+        "url": "https://en.wikipedia.org/wiki/Bubbles_(chimpanzee)"
+      },
+      "explanation": "The article describes Bubbles, a chimpanzee who was owned by pop star Michael Jackson in the 1980s and lived with him at Neverland Ranch, later retiring to an animal sanctuary in Florida."
+    },
+    {
+      "id": "q6",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Nitt Witt Ridge\" describes a hand built home and garden constructed over several decades by a retired garbage collector who transformed his property using salvaged materials like beer cans, car parts, television sets, and shells. The quirky, terraced structure includes winding staircases and whimsical decorations made entirely from recycled junk. It has since been recognized as a historic landmark and offers tours to curious visitors.\n\nWhere is the topic of this unusual article located?",
+      "answer": "North America",
+      "hint": "The structure is not found in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "Nitt Witt Ridge",
+        "url": "https://en.wikipedia.org/wiki/Nitt_Witt_Ridge"
+      },
+      "explanation": "Nitt Witt Ridge is located in Cambria, California, in the United States, which is part of North America."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Elaine Davidson\" covers a Brazilian-born woman who holds a Guinness World Record for the most piercings on a human body, with thousands of rings and studs covering her face and body. Before she became famous for this extreme body modification, what profession had she trained for?",
+      "choices": [
+        "Teacher",
+        "Nurse",
+        "Lawyer",
+        "Chef"
+      ],
+      "hint": "It was not a role requiring extensive classroom instruction, nor one centered on legal arguments.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Elaine Davidson",
+        "url": "https://en.wikipedia.org/wiki/Elaine_Davidson"
+      },
+      "explanation": "Elaine Davidson originally trained and worked as a nurse before becoming renowned for holding the record for the most piercings on a human body."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Murder of Sonic the Hedgehog, a Sega visual novel released as an April Fools' joke in which players investigate who killed the famous blue hedgehog, turned out to be far more charming and well-made than its gag premise suggested. What happened to the game once April 1st had passed, defying the usual fate of one-day joke releases?",
+      "choices": [
+        "It was quietly deleted from Sega's servers",
+        "It remained permanently available as a free download",
+        "It was converted into a paid Steam DLC pack",
+        "It was pulled and reissued a year later as a full retail game"
+      ],
+      "hint": "It was neither deleted nor turned into something you had to pay for.",
+      "answerIndex": 1,
+      "article": {
+        "title": "The Murder of Sonic the Hedgehog",
+        "url": "https://en.wikipedia.org/wiki/The_Murder_of_Sonic_the_Hedgehog"
+      },
+      "explanation": "Despite being released as an April Fools' joke, the visual novel stayed up permanently as a free title on Steam due to its positive reception, rather than being taken down after the holiday passed."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which of the following is a real conspiracy theory article, said to involve fake photographs, slow-motion cameras, and secret filming studios allegedly directed by a legendary filmmaker?",
+      "choices": [
+        "Area 51 cover-up theories",
+        "Moon landing conspiracy theories",
+        "Flat Earth movement claims",
+        "Chemtrail conspiracy theories"
+      ],
+      "answerIndex": 1,
+      "hint": "This theory doesn't involve extraterrestrial cover-ups or atmospheric spraying, so you can rule out the Area 51 and Chemtrail options right away.",
+      "article": {
+        "title": "Moon landing conspiracy theories",
+        "url": "https://en.wikipedia.org/wiki/Moon_landing_conspiracy_theories"
+      },
+      "explanation": "This theory claims that NASA's Apollo Moon landings were faked or staged, despite extensive scientific evidence confirming they really happened."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nIn 1990, a sitting U.S. president publicly declared his dislike for a particular vegetable, banning it from being served to him aboard official transportation and at the executive residence. The offhand remark sparked a notable public reaction, including growers of the vegetable shipping large quantities of it to the president's residence in response. The comment and its aftermath became a small but memorable moment in presidential pop culture history, often referenced in later discussions about politicians and food preferences.",
+      "choices": [
+        "A president's remarks about disliking broccoli",
+        "A president's remarks about disliking spinach",
+        "A president's remarks about disliking liver",
+        "A president's remarks about disliking okra"
+      ],
+      "hint": "The vegetable in question is not a leafy green and is not typically associated with Southern cuisine, which rules out two of the choices.",
+      "answerIndex": 0,
+      "article": {
+        "title": "George H. W. Bush broccoli comments",
+        "url": "https://en.wikipedia.org/wiki/George_H._W._Bush_broccoli_comments"
+      },
+      "explanation": "The article describes President George H. W. Bush's 1990 comments stating his dislike of broccoli and banning it from Air Force One and the White House, which led broccoli growers to send truckloads of the vegetable to Washington in protest."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
