@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-19",
+  "title": "Puzzle No. 115",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.9,
+      "description": "Add a 1.9x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "This article discusses various documented instances where domestic animals, most notably cats and dogs, have been observed making regular trips through urban areas on their own, sometimes following set routines to reach specific destinations like parks or shops, without their owners accompanying them. These stories have drawn media attention and public fascination in several countries.",
+      "choices": [
+        "Animals taking public transportation",
+        "Animals performing household chores",
+        "Animals adopting human languages",
+        "Animals used in military uniforms"
+      ],
+      "hint": "The correct answer is not about animals doing housework or wearing uniforms.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Animals taking public transportation",
+        "url": "https://en.wikipedia.org/wiki/Animals_taking_public_transportation"
+      },
+      "explanation": "The Wikipedia article 'Animals taking public transportation' documents real cases of pets, especially cats and dogs, independently riding buses and trains, often becoming local celebrities in the process."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Charles the Bald notes an odd twist: surviving artwork consistently shows him with a full, thick head of hair. Given his nickname, what do historians commonly suggest is the real explanation for it?",
+      "choices": [
+        "It referred to his lack of land or inheritance in early life",
+        "It was a scribal error passed down through later chronicles",
+        "It described his shaved head as a sign of religious penance",
+        "It mocked his fondness for elaborate wigs at court"
+      ],
+      "hint": "It's not a wig-related joke, and it's not a simple copying error in old records.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Charles the Bald",
+        "url": "https://en.wikipedia.org/wiki/Charles_the_Bald"
+      },
+      "explanation": "Despite artwork showing him with a full head of hair, historians believe his nickname 'the Bald' was likely ironic, possibly referring to his initial lack of a kingdom or inheritance rather than actual baldness."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual medical condition once alleged to make patients compulsively fill page after page with the same simple mark?",
+      "choices": [
+        "Loop mania",
+        "Line fader",
+        "Zero stroke",
+        "Circle sickness"
+      ],
+      "answerIndex": 2,
+      "hint": "The two options whose names end in 'mania' or 'sickness' were never actual diagnoses found in historical medical records.",
+      "article": {
+        "title": "Zero stroke",
+        "url": "https://en.wikipedia.org/wiki/Zero_stroke"
+      },
+      "explanation": "Zero stroke was an alleged mental disorder claimed to cause patients to write endless rows of zeroes."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article discusses a congenital condition in which extra glandular tissue develops along a line that forms during early fetal growth. In most mammals this line normally produces multiple functional glands, but in humans it typically regresses except for one pair. When regression is incomplete, additional tissue can persist, most often appearing in the armpit area, and it may enlarge or become tender during hormonal changes such as pregnancy or menstruation.",
+      "choices": [
+        "Accessory spleen",
+        "Supernumerary nipple",
+        "Accessory breast",
+        "Polydactyly"
+      ],
+      "hint": "The condition is not about having extra fingers or toes, and it is not about an extra internal organ; it specifically involves glandular tissue tied to reproduction.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Accessory breast",
+        "url": "https://en.wikipedia.org/wiki/Accessory_breast"
+      },
+      "explanation": "The article describes 'accessory breast,' a condition where extra mammary tissue forms along the embryonic milk line, most commonly in the armpit, due to incomplete regression during fetal development."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"2010 Georgian news report hoax\" describes a fake news broadcast that mimicked real news coverage to announce a foreign invasion and the assassination of a national leader, airing in a country where such events seemed all too plausible given recent history. According to the article, what serious consequence did the panic from this broadcast reportedly cause among some viewers?",
+      "choices": [
+        "A stampede at the national parliament building",
+        "A nationwide shutdown of internet access",
+        "At least one person suffering a fatal heart attack",
+        "A temporary closure of the country's main airport"
+      ],
+      "hint": "The consequence was not related to transportation disruptions or communication network outages.",
+      "answerIndex": 2,
+      "article": {
+        "title": "2010 Georgian news report hoax",
+        "url": "https://en.wikipedia.org/wiki/2010_Georgian_news_report_hoax"
+      },
+      "explanation": "The article notes that the panic caused by the hoax broadcast reportedly led to at least one person suffering a fatal heart attack."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Kit Kats in Japan\" explains how the candy's Japanese name sounds like a phrase for exam success, which led Japan Post to introduce a special product tied to this superstition. What was this product?",
+      "choices": [
+        "A line of Kit Kat postage stamps",
+        "A specially designed, mailable Kit Kat postcard",
+        "A Kit Kat-branded post office storefront",
+        "A vending machine that dispensed Kit Kats"
+      ],
+      "hint": "It wasn't a stamp design, and it wasn't a physical storefront - think about something that was either dispensed or mailed directly.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Kit Kats in Japan",
+        "url": "https://en.wikipedia.org/wiki/Kit_Kats_in_Japan"
+      },
+      "explanation": "Because Kit Kat sounds like the Japanese phrase 'kitto katsu' (surely win), Japan Post created a special edition thin enough to be mailed as a postcard, allowing people to send it directly to students for good luck during exams."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis entry discusses a body of English folklore centered on the residents of a small village who were said to have acted foolishly on purpose. According to legend, the townsfolk deliberately behaved like fools when they learned that a monarch intended to pass through their village, since a royal visit would have obligated them to maintain the road at great expense. Tales describe them doing things such as trying to drown an eel in a pond, attempting to fence in a bird to keep a season from ending, and other absurd stunts. The stories were collected into early printed tales and nursery rhymes, and the village's name later inspired a nickname used for a famous fictional city.",
+      "choices": [
+        "Wise Men of Gotham",
+        "The Mad Hatter's Tea Party",
+        "Tales of the Three Blind Mice",
+        "The Fools of Chelm"
+      ],
+      "hint": "The correct answer is tied to a real English village whose name was later borrowed for a fictional American city; it is not a Jewish folklore tradition and not a scene from a children's novel.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Wise Men of Gotham",
+        "url": "https://en.wikipedia.org/wiki/Wise_Men_of_Gotham"
+      },
+      "explanation": "The article describes the Wise Men of Gotham, a legend about villagers from Gotham, Nottinghamshire, who feigned madness to avoid King John building a road through their town, giving rise to numerous folk tales of their foolish antics."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Pink Lake (Western Australia) describes a saline lake near Esperance famous for its vivid rosy hue. Remarkably, around 2010 the lake briefly stopped being pink altogether. What caused this sudden color change?",
+      "choices": [
+        "An invasive algae species took over the lake",
+        "Unusually heavy rainfall diluted the lake's salinity",
+        "A nearby mining operation polluted the water",
+        "A prolonged drought dried up the lake's water source"
+      ],
+      "hint": "It was a weather-related event, not pollution or an invasive species.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Pink Lake (Western Australia)",
+        "url": "https://en.wikipedia.org/wiki/Pink_Lake_(Western_Australia)"
+      },
+      "explanation": "Heavy rainfall reduced the lake's salinity, disrupting the salt-loving organisms responsible for its pink color and temporarily turning the lake blue."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "One actual Wikipedia list catalogs musical compositions that produce no sound when performed, including one of the most famous classical pieces of the 20th century. Which of the following is the genuine article?",
+      "choices": [
+        "List of blank musical scores",
+        "List of mute musical compositions",
+        "List of silent musical compositions",
+        "List of wordless classical compositions"
+      ],
+      "answerIndex": 2,
+      "hint": "The real list is not about scores lacking written notes, nor about pieces that simply have no lyrics, so you can rule those two out.",
+      "article": {
+        "title": "List of silent musical compositions",
+        "url": "https://en.wikipedia.org/wiki/List_of_silent_musical_compositions"
+      },
+      "explanation": "The article catalogs musical compositions that are intentionally silent, most notably John Cage's 4'33\"."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article describes a roadside folk art installation consisting of a mannequin figure standing in the median of a city street. For years, unidentified community members have anonymously dressed and redressed the figure in costumes reflecting holidays, seasons, and local events. The ever-changing outfits have turned the figure into a cherished neighborhood landmark, inspiring local news coverage and an online following that tracks each new look.",
+      "choices": [
+        "Blue Gentleman",
+        "Pink Lady",
+        "Grey Sentinel",
+        "Red Rider"
+      ],
+      "hint": "The nickname refers to a color traditionally associated with Valentine's Day and baby items, which rules out the options referencing blue and grey tones.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Pink Lady (art)",
+        "url": "https://en.wikipedia.org/wiki/Pink_Lady_(art)"
+      },
+      "explanation": "The 'Pink Lady' is a mannequin standing in a street median in Richmond, Virginia, that local residents anonymously dress in costumes reflecting holidays and current events, making it a beloved piece of community folk art."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
