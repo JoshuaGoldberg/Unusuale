@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-20",
+  "title": "Puzzle No. 116",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2.7,
+      "description": "Add a 2.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card3",
+      "gain": 100,
+      "loss": 150,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 100 additional points on a correct answer but lose 150 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article describes a small, affluent planned community made up almost entirely of privately owned roads, managed by a homeowners association that sets its own traffic rules and can restrict access for non-residents. The land was once a large private estate and working farm before being converted into a low-density residential development where herds of deer roam freely among the houses. It remains notable today for having virtually no public streets at all, a rarity that has occasionally led to disputes over mail delivery and voting logistics.",
+      "answer": "North America",
+      "hint": "The place being described is not in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "North Oaks, Minnesota",
+        "url": "https://en.wikipedia.org/wiki/North_Oaks,_Minnesota"
+      },
+      "explanation": "North Oaks, Minnesota is a city in the United States, located in North America."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Musical saw describes an unusual instrument played by drawing a bow across a bent, flexible saw blade to create an eerie, wavering tone. Despite its haunting charm, the article notes that one famous rock musician publicly named it as one of his least favourite instruments. Which musician was it?",
+      "choices": [
+        "Rod Stewart",
+        "Ronnie Wood",
+        "Eric Clapton",
+        "Mick Jagger"
+      ],
+      "hint": "It wasn't Rod Stewart or Mick Jagger, neither of whom is mentioned in the article in connection with disliking the saw.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Musical saw",
+        "url": "https://en.wikipedia.org/wiki/Musical_saw"
+      },
+      "explanation": "The article notes that Ronnie Wood, along with the Hollies and the Screaming Trees, named the musical saw as one of their least favourite instruments."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual village tradition: a chaotic, rule-free contest resembling rugby that has taken place every spring holiday since the 1700s in a small English town?",
+      "choices": [
+        "Keg-hurling",
+        "Bottle-kicking",
+        "Barrel-tossing",
+        "Jug-wrestling"
+      ],
+      "answerIndex": 1,
+      "hint": "The real event does not involve hurling a container through the air, and it has nothing to do with wrestling.",
+      "article": {
+        "title": "Bottle-kicking",
+        "url": "https://en.wikipedia.org/wiki/Bottle-kicking"
+      },
+      "explanation": "A ruleless drunken rugby-like sport played every Easter Monday since the 1700s in Hallaton, Leicestershire."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Demob suit\" covers the standard-issue civilian outfit given to British servicemen leaving the armed forces after World War II. The article explains that young men's dissatisfaction with this suit's dated, boxy, conformist cut is said to have helped spark the rise of a particular post-war youth subculture. Which subculture was it?",
+      "choices": [
+        "Mods",
+        "Teddy Boys",
+        "Rockers",
+        "Skinheads"
+      ],
+      "hint": "It was not the subculture known for scooters and parkas (Mods), nor the leather-jacket motorcycle crowd (Rockers).",
+      "answerIndex": 1,
+      "article": {
+        "title": "Demob suit",
+        "url": "https://en.wikipedia.org/wiki/Demob_suit"
+      },
+      "explanation": "The article notes that young men's rejection of the dowdy, ill-fitting demob suit contributed to the emergence of the Teddy Boy subculture, which favored sharp, Edwardian-style suits in deliberate contrast."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"La plume de ma tante (phrase)\" covers a French sentence meaning 'my aunt's pen,' long used as a stereotypical first-year French textbook example precisely because it's almost never useful in real conversation. Despite that, the phrase became famous as the title of a 1950s stage production that won a prestigious theater award. What award did it win?",
+      "choices": [
+        "Pulitzer Prize for Drama",
+        "Tony Award for Best Musical",
+        "Grammy Award for Best Musical Show Album",
+        "Laurence Olivier Award for Best New Musical"
+      ],
+      "hint": "It was an American honor, not a British or recording-industry one, so you can rule out the Olivier Award and the Grammy.",
+      "answerIndex": 1,
+      "article": {
+        "title": "La plume de ma tante (phrase)",
+        "url": "https://en.wikipedia.org/wiki/La_plume_de_ma_tante_(phrase)"
+      },
+      "explanation": "The phrase gave its name to 'La Plume de Ma Tante,' a French revue that opened on Broadway in 1958 and won the Tony Award for Best Musical in 1959."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Greetings from Jerusalem Avenue\" describes a towering artificial palm tree built in central Warsaw simply to remind people of the name of the street it stands on. The article notes that the palm has occasionally been given a temporary makeover to mark various causes and events. What color was it dyed during one such makeover tied to a health awareness campaign?",
+      "choices": [
+        "Blue",
+        "Green",
+        "Pink",
+        "Red"
+      ],
+      "hint": "It's not the color most associated with nature or with sadness.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Greetings from Jerusalem Avenue",
+        "url": "https://en.wikipedia.org/wiki/Greetings_from_Jerusalem_Avenue"
+      },
+      "explanation": "The artificial palm tree was dyed pink at one point to raise awareness for breast cancer, one of several temporary color changes it has undergone over the years."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following individuals is known for insisting throughout his life that he had been secretly fathered during World War One by a soldier who would later become one of history's most notorious dictators?",
+      "choices": [
+        "Henri Dubreuil",
+        "Jean-Marie Loret",
+        "Marcel Fontaine",
+        "Pierre Lambert"
+      ],
+      "answerIndex": 1,
+      "hint": "Eliminate any choice whose namesake is tied to a documented noble lineage or a royal family dispute rather than a wartime affair with a future dictator.",
+      "article": {
+        "title": "Jean-Marie Loret",
+        "url": "https://en.wikipedia.org/wiki/Jean-Marie_Loret"
+      },
+      "explanation": "Jean-Marie Loret was a Frenchman who, along with his children, claimed he was the illegitimate son of a pre-infamy Adolf Hitler from an affair during World War One."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "In a remote polar valley, a glacier occasionally releases a saline stream that emerges with a dramatic deep red tint caused by mineral oxidation. The outflow feeds into a nearby frozen lake and has drawn scientific attention for sustaining a hidden ecosystem of microbes that have survived for ages without sunlight beneath thick ice.",
+      "choices": [
+        "A geothermal brine vent beneath an Icelandic ice shelf, known for its sulfurous steam",
+        "A copper-toned mineral spring discovered in the Atacama Desert",
+        "A striking crimson glacial outflow found in Antarctica",
+        "A rust-colored sulfur lake located in a volcanic crater in Indonesia"
+      ],
+      "hint": "The correct answer is not located in South America or Southeast Asia.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Blood Falls",
+        "url": "https://en.wikipedia.org/wiki/Blood_Falls"
+      },
+      "explanation": "The article describes Blood Falls, an outflow of iron oxide-tainted saline water from the Taylor Glacier in Antarctica, which appears deep red and hosts ancient microbial life trapped beneath the ice for millions of years."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is about a provocative single released in the late 1980s by a European avant-garde band known for fusing martial, totalitarian aesthetics with pop and electronic music. The record's deliberately shocking title, paired with its militaristic sound and imagery, led to it being banned or restricted in several countries. It became a notable part of the band's reputation for blurring satire and genuine provocation regarding authoritarian regimes.",
+      "choices": [
+        "Kissing Hitler",
+        "Sex with Stalin",
+        "Dancing with Mussolini",
+        "Love Under Lenin"
+      ],
+      "hint": "The correct title does not reference an Italian fascist leader or a Soviet founder; it references a different, later Soviet dictator.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Sex with Stalin",
+        "url": "https://en.wikipedia.org/wiki/Sex_with_Stalin"
+      },
+      "explanation": "The article describes 'Sex with Stalin,' a 1987 single by the Slovenian avant-garde group Laibach, known for its provocative title and militaristic imagery, which caused controversy and led to bans in some countries."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a silicate mineral belonging to the amphibole group, composed primarily of iron and magnesium. It crystallizes in the monoclinic system and forms a solid solution series with a closely related mineral, sometimes causing confusion between the two. It was first described in the early 19th century and is notable for occurring in a fibrous, asbestos-like form in some deposits.",
+      "choices": [
+        "Riebeckite",
+        "Actinolite",
+        "Cummingtonite",
+        "Anthophyllite"
+      ],
+      "hint": "The correct mineral is not named after a 19th-century explorer (unlike one option), and it is not the amphibole classified as orthorhombic rather than monoclinic (unlike another option).",
+      "answerIndex": 2,
+      "article": {
+        "title": "Cummingtonite",
+        "url": "https://en.wikipedia.org/wiki/Cummingtonite"
+      },
+      "explanation": "The article describes cummingtonite, an iron-magnesium silicate mineral of the amphibole group, first identified near Cummington, Massachusetts, which forms a series with grunerite and can occur in asbestiform habits."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
