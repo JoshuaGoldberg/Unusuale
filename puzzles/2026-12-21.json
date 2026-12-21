@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-21",
+  "title": "Puzzle No. 117",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card1",
+      "gain": 250,
+      "loss": 1050,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 250 additional points on a correct answer but lose 1050 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "gain": 950,
+      "loss": 750,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 950 additional points on a correct answer but lose 750 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis refers to a convention in cartography that flips the typical layout of maps, placing a certain cardinal direction at the top instead of the usual one. While most commercially produced maps today follow one standard layout, this alternative has historical precedent in various cultures and has been used in modern times to challenge assumptions about geographic hierarchy, cultural bias, and the arbitrary nature of standard map conventions. Advocates argue that the traditional layout is not inherently correct but simply a convention that became dominant for historical reasons, and that flipping it can be used to make political or educational points about perspective.",
+      "choices": [
+        "West-up map orientation",
+        "South-up map orientation",
+        "Mirror-image map projection",
+        "Upside-down globe design"
+      ],
+      "hint": "The correct answer is not about reversing left and right, and it is not about globes, which are three-dimensional and don't have a single 'up' orientation in the same way.",
+      "answerIndex": 1,
+      "article": {
+        "title": "South-up map orientation",
+        "url": "https://en.wikipedia.org/wiki/South-up_map_orientation"
+      },
+      "explanation": "The article discusses south-up map orientation, a cartographic convention that places south at the top of the map instead of the traditional north-up layout, noting its historical use and modern symbolic applications."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Overwatch and pornography\" notes a cheeky community quip, \"Yes, many people would like to nerf this!\", playing on the gaming term for weakening an overpowered character. The joke arose after Blizzard altered a victory pose that fans felt was overly sexualized following complaints. Which Overwatch character had her pose changed in this real-life controversy?",
+      "choices": [
+        "Mercy",
+        "Widowmaker",
+        "Tracer",
+        "D.Va"
+      ],
+      "hint": "It's not Widowmaker or D.Va; the correct answer is one of Overwatch's original heroes announced at the game's 2016 launch.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Overwatch and pornography",
+        "url": "https://en.wikipedia.org/wiki/Overwatch_and_pornography"
+      },
+      "explanation": "The controversy, sometimes called 'Pose-gate,' involved Tracer's original victory pose, which Blizzard altered after criticism that it was overly sexualized, sparking jokes about 'nerfing' the pose."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a U.S. Supreme Court case from the 1870s in which the named defendant was not a person but a physical quantity of goods, seized by federal authorities for violating a law restricting the transport of alcohol into Native American territory. The case arose after liquor was brought onto land that had previously been ceded by treaty to non-Native settlers, raising the question of whether federal authority over Native affairs still applied there. The Court ultimately ruled in favor of upholding federal regulatory power under the Constitution's commerce provisions, even on land no longer formally part of a reservation.",
+      "choices": [
+        "United States v. Forty-Three Gallons of Whiskey",
+        "United States v. One Package of Japanese Pessaries",
+        "United States v. 12 200-ft. Reels of Super 8mm Film",
+        "United States v. One Solid Gold Statue"
+      ],
+      "hint": "The correct choice is not about contraceptive devices or obscene film reels.",
+      "answerIndex": 0,
+      "article": {
+        "title": "United States v. Forty-Three Gallons of Whiskey",
+        "url": "https://en.wikipedia.org/wiki/United_States_v._Forty-Three_Gallons_of_Whiskey"
+      },
+      "explanation": "The case, United States v. Forty-Three Gallons of Whiskey (1876), was an in rem action where the seized whiskey itself was the named defendant. The Supreme Court held that federal laws prohibiting the introduction of liquor into Indian country could still apply to land that had been ceded by treaty, affirming broad federal authority over Native American affairs."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nIn the early 1970s, a government embarked on an ambitious effort to use computer networks and real-time data to help manage its national economy. The system linked factories and distribution centers via telex machines to a central mainframe, allowing economic information to be monitored and analyzed quickly. Central to the project was a futuristic operations room, designed with reclining chairs, large screens, and control panels for decision makers. Although innovative for its time, the project was abandoned after political upheaval before it could be fully realized.",
+      "choices": [
+        "SAGE System",
+        "OGAS Project",
+        "Project Cybersyn",
+        "Project Camelot"
+      ],
+      "hint": "It was not the American air-defense network built to track incoming aircraft, and it was not the social-science research initiative aimed at studying insurgencies.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Project Cybersyn",
+        "url": "https://en.wikipedia.org/wiki/Project_Cybersyn"
+      },
+      "explanation": "The article describes Project Cybersyn, a Chilean initiative under Salvador Allende's government that used telex-linked computers and a striking operations room to manage the national economy in real time, before it was dismantled after the 1973 coup."
+    },
+    {
+      "id": "q5",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis article describes a planned industrial town built in the 1920s by an American automobile manufacturer seeking to secure its own source of raw rubber. The company attempted to recreate an idealized version of small-town American life for its workers, complete with imported customs and strict rules on behavior, diet, and recreation. The experiment collapsed within two decades due to disease, poor planning, and local resistance to the imposed lifestyle, leaving behind an eerie, largely abandoned settlement.",
+      "answer": "South America",
+      "hint": "The settlement was not built in Europe, Asia, or Oceania.",
+      "article": {
+        "title": "Fordlândia",
+        "url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia"
+      },
+      "explanation": "Fordlândia was a company town established by Henry Ford in the Brazilian Amazon, located in South America."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual British political party that started out as a hardline Marxist group, later swung toward right-libertarian ideas, dabbled in genocide denial, accused a news network of faking footage, and was ultimately sued into oblivion?",
+      "choices": [
+        "Workers Revolutionary Alliance (UK, 1983)",
+        "Communist Workers' League (UK, 1975)",
+        "Revolutionary Communist Party (UK, 1977)",
+        "Socialist Labour Front (UK, 1981)"
+      ],
+      "answerIndex": 2,
+      "hint": "The correct party was founded before 1980, which rules out the two options founded in the 1980s.",
+      "article": {
+        "title": "Revolutionary Communist Party (UK, 1977)",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(UK,_1977)"
+      },
+      "explanation": "A British Trotskyist cult party that went right-libertarian post-Cold War, discovered genocide denial, accused ITN of faking footage, and got sued out of existence."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real, unusual Japanese rock group: one that stayed active for roughly three decades yet released almost no official studio recordings, whose secretive founder avoided nearly all interviews, and which became hugely influential in the country's underground scene, a reputation possibly shadowed by a former member's alleged role in a notorious aircraft hijacking?",
+      "choices": [
+        "Les Chiens Perdus",
+        "Les Rallizes Dénudés",
+        "L'Orchestre Nocturne",
+        "Les Spectres Silencieux"
+      ],
+      "answerIndex": 1,
+      "hint": "The correct group's name is in French despite being formed entirely in Japan; 'L'Orchestre Nocturne' and 'Les Spectres Silencieux' were never real bands, just invented names that sound similar.",
+      "article": {
+        "title": "Les Rallizes Dénudés",
+        "url": "https://en.wikipedia.org/wiki/Les_Rallizes_D%C3%A9nud%C3%A9s"
+      },
+      "explanation": "Les Rallizes Dénudés was a pioneering but famously reclusive Japanese experimental rock band whose near-total avoidance of studio releases and media only deepened its cult legend, a mystique compounded by one member's link to a 1970 plane hijacking."
+    },
+    {
+      "id": "q8",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"San Serriffe\" describes a fictional nation invented by a British newspaper as an elaborate April Fools' Day hoax in 1977. The joke was built entirely around printing and typography puns, with landmasses and settlements named after punctuation marks and font terms, and it was so convincing that several companies ran advertisements congratulating the supposed country on its anniversary.",
+      "answer": "Africa",
+      "hint": "The hoax placed this invented nation nowhere near Europe, North America, or Antarctica.",
+      "article": {
+        "title": "San Serriffe",
+        "url": "https://en.wikipedia.org/wiki/San_Serriffe"
+      },
+      "explanation": "San Serriffe was described in the hoax as an archipelago located in the Indian Ocean, a region generally associated with Africa."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a legendary bird from British and Australian folklore, often described in a humorous or comic light. According to popular lore, it is said to fly backwards so it can see where it has been, and in some versions of the tale it becomes so confused or panicked that it vanishes by flying up into itself. The creature has appeared in satirical magazines, music hall jokes, and various whimsical stories over the years, though it has no basis in actual zoology.",
+      "choices": [
+        "Thunderbird",
+        "Roc",
+        "Oozlum bird",
+        "Dodo"
+      ],
+      "hint": "The correct answer is not a Native American legendary creature and not a real extinct bird species.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Oozlum bird",
+        "url": "https://en.wikipedia.org/wiki/Oozlum_bird"
+      },
+      "explanation": "The article describes the Oozlum bird, a fictional creature from British and Australian folklore known for its comic antics, including flying backwards and supposedly vanishing by flying up into itself."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is the national governing body for a martial art in one of the world's smallest sovereign states. Founded in the 2010s, it oversees training and competition for the state's athletes, some of whom are drawn from the ranks of the state's ceremonial guard corps. The body is recognized internationally, allowing the state to send representatives to global martial arts competitions even though the state has no Olympic team of its own.",
+      "choices": [
+        "Monaco Fencing Federation",
+        "Vatican Taekwondo",
+        "San Marino Judo Federation",
+        "Liechtenstein Karate Association"
+      ],
+      "hint": "The state in question is not headed by a hereditary monarch, unlike two of the other listed countries' home states.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Vatican Taekwondo",
+        "url": "https://en.wikipedia.org/wiki/Vatican_Taekwondo"
+      },
+      "explanation": "Vatican Taekwondo is the federation representing Vatican City in international taekwondo competitions, with some members drawn from the Swiss Guard, despite the Vatican lacking an Olympic team."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
