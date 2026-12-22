@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-22",
+  "title": "Puzzle No. 118",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.5,
+      "description": "Add a 1.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "gain": 200,
+      "loss": 1200,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 200 additional points on a correct answer but lose 1200 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "gain": 1050,
+      "loss": 150,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 1050 additional points on a correct answer but lose 150 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Père Fouettard\" explains that this companion of Santa Claus, associated with the Alsace-Lorraine region, whips misbehaving children, and recounts several bizarre origin legends. In one version, an excommunicated knight named Hans Trapp, who had turned to black magic, disguised himself as an object typically found in farm fields in order to lure a child he planned to kill and eat. What object did he disguise himself as?",
+      "choices": [
+        "A hay bale",
+        "A scarecrow",
+        "A wooden fence",
+        "A grain silo"
+      ],
+      "hint": "It's not a large, fixed farm structure — the fence and the silo can both be ruled out.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Père Fouettard",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A8re_Fouettard"
+      },
+      "explanation": "In one legend behind Père Fouettard, the exiled knight Hans Trapp disguised himself as a scarecrow to lure a young boy, whom he then killed and attempted to eat before being struck by lightning and repenting."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "This Wikipedia article describes a former fortified settlement that grew into one of the most densely populated urban areas ever recorded, with tens of thousands of residents packed into a maze of interconnected high-rise buildings covering only a few acres. Because of a historical jurisdictional dispute, no single government effectively policed the enclave for decades, allowing unlicensed clinics, small factories, and organized crime to flourish inside its narrow corridors. The structure was eventually demolished in the 1990s and replaced with a public park that preserves some of its original foundations.",
+      "answer": "Asia",
+      "hint": "This location is not in Africa, not in Europe, and not in the Americas.",
+      "article": {
+        "title": "Kowloon Walled City",
+        "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+      },
+      "explanation": "Kowloon Walled City was a densely populated, largely ungoverned settlement in Hong Kong, Asia, demolished in 1993-94 and now a park."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article profiles a marksman who served in a brief, bitterly cold conflict, fighting in all-white camouflage and using a basic bolt-action rifle with iron sights rather than a telescopic scope. He is credited with an extraordinarily high number of confirmed kills in just a few months of fighting. He was severely wounded late in the conflict by an enemy round to the face, but survived and lived for decades afterward, becoming a celebrated figure in his home country's military history.",
+      "choices": [
+        "Vasily Zaitsev",
+        "Lyudmila Pavlichenko",
+        "Chris Kyle",
+        "Simo Häyhä"
+      ],
+      "hint": "The correct answer was not a Soviet soldier fighting at Stalingrad, and he was not an American veteran of the Iraq War.",
+      "answerIndex": 3,
+      "article": {
+        "title": "Simo Häyhä",
+        "url": "https://en.wikipedia.org/wiki/Simo_H%C3%A4yh%C3%A4"
+      },
+      "explanation": "The article describes Simo Häyhä, a Finnish sniper nicknamed 'White Death' who killed over 500 men during the 1939-1940 Winter War using a Mosin-Nagant rifle without a scope, and survived being shot in the face near the end of the war."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis was a small, far-left political organization active in a Western European country during the late 20th century. It followed a revolutionary communist ideology inspired by international Marxist-Leninist movements of the era, published its own materials to spread its platform, and remained a fringe group throughout its existence, never gaining seats in national elections before eventually dissolving.",
+      "choices": [
+        "Workers Communist Party of Norway",
+        "Communist Party of Spain (Marxist-Leninist)",
+        "Marxist-Leninist Party of the Netherlands",
+        "Communist Party of Germany/Marxist-Leninists"
+      ],
+      "hint": "The country in question is not located in Scandinavia, and it is not on the Iberian Peninsula.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Marxist-Leninist Party of the Netherlands",
+        "url": "https://en.wikipedia.org/wiki/Marxist%E2%80%93Leninist_Party_of_the_Netherlands"
+      },
+      "explanation": "The article describes the Marxist-Leninist Party of the Netherlands, a small Dutch communist organization that never won parliamentary representation before it ceased to exist."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article surveys a recurring phenomenon in political institutions around the world, in which elected representatives have engaged in physical altercations, including fistfights, thrown objects, and occasionally weapons, during official proceedings. It documents numerous historical and modern examples from various countries' national assemblies, highlighting how policy disputes have sometimes escalated beyond verbal debate into physical confrontation on the floor of these chambers.",
+      "choices": [
+        "Election fraud",
+        "Legislative violence",
+        "Political corruption",
+        "Diplomatic immunity"
+      ],
+      "hint": "The correct answer is not about dishonest voting practices, and it is not about protections granted to foreign officials.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Legislative violence",
+        "url": "https://en.wikipedia.org/wiki/Legislative_violence"
+      },
+      "explanation": "The article 'Legislative violence' documents instances of physical fights and altercations breaking out among lawmakers in parliaments and legislative bodies across different countries."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Merkel-Raute\" notes that more than one German leader has been associated with a distinctive hand gesture formed by touching the fingertips together into a diamond shape. Which German politician, besides Angela Merkel, has also been photographed using this same gesture?",
+      "choices": [
+        "Olaf Scholz",
+        "Markus Söder",
+        "Friedrich Merz",
+        "Robert Habeck"
+      ],
+      "hint": "It's not the Green Party leader (Habeck) or the Bavarian minister-president (Söder).",
+      "answerIndex": 2,
+      "article": {
+        "title": "Merkel-Raute",
+        "url": "https://en.wikipedia.org/wiki/Merkel-Raute"
+      },
+      "explanation": "The article notes that Friedrich Merz has also been photographed using the same diamond-shaped hand gesture popularized by Angela Merkel."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Underarm bowling incident of 1981\" describes a controversial ending to an international cricket match that some fans said barely deserved to be called cricket at all. In the aftermath, New Zealand's Prime Minister made a biting public remark about the color of the Australian team's uniforms. Which color did he single out?",
+      "choices": [
+        "Green",
+        "Red",
+        "Yellow",
+        "Blue"
+      ],
+      "hint": "It's not Green or Red.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Underarm bowling incident of 1981",
+        "url": "https://en.wikipedia.org/wiki/Underarm_bowling_incident_of_1981"
+      },
+      "explanation": "New Zealand Prime Minister Robert Muldoon remarked that the Australian team's yellow uniforms were fitting, since yellow is associated with cowardice, after Trevor Chappell's underarm delivery denied New Zealand a chance to tie the match."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual newspaper headline that a victorious presidential candidate held up for photographers after winning an election most people expected him to lose?",
+      "choices": [
+        "Nixon Defeats Kennedy",
+        "Dewey Defeats Truman",
+        "Hughes Defeats Wilson",
+        "Landon Defeats Roosevelt"
+      ],
+      "answerIndex": 1,
+      "hint": "The election in question took place in 1948, so it was not the 1960 or 1936 contest.",
+      "article": {
+        "title": "Dewey Defeats Truman",
+        "url": "https://en.wikipedia.org/wiki/Dewey_Defeats_Truman"
+      },
+      "explanation": "A premature headline famously held up by Truman after he actually defeated Dewey in the 1948 presidential election."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Rednaxela Terrace\" describes a street whose odd name is widely believed to be the result of a clerical mix-up, a backwards rendering of a common Western first name. The error reportedly occurred when officials misread or mistranscribed the original signage, and rather than being corrected, the mistake was permanently adopted into the street's official name.",
+      "answer": "Asia",
+      "hint": "This place is not in Europe, North America, or South America.",
+      "article": {
+        "title": "Rednaxela Terrace",
+        "url": "https://en.wikipedia.org/wiki/Rednaxela_Terrace"
+      },
+      "explanation": "Rednaxela Terrace is a street in the Mid-Levels area, part of a city in Asia. Its name is simply 'Alexander' spelled backwards, a result of a transcription error by officials when the street was named."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"List of postal killings\" catalogs violent outbursts at U.S. postal facilities, the kind of incidents that gave rise to the phrase \"going postal.\" Among all the attackers named on this list, one who struck in Goleta, California in 2006 stands apart from every other person on it due to a single demographic trait. Who was this attacker, notable as the only one of their kind among all the perpetrators listed?",
+      "choices": [
+        "Patrick Sherrill",
+        "Mark Hilbun",
+        "Jennifer San Marco",
+        "Thomas McIlvane"
+      ],
+      "hint": "Two of the choices are men who committed shootings in Oklahoma and New York, so they can be ruled out.",
+      "answerIndex": 2,
+      "article": {
+        "title": "List of postal killings",
+        "url": "https://en.wikipedia.org/wiki/List_of_postal_killings"
+      },
+      "explanation": "Jennifer San Marco carried out the 2006 Goleta, California postal shooting, killing six people before taking her own life, making her the only female perpetrator among the incidents listed."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
