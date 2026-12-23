@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-23",
+  "title": "Puzzle No. 119",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.2,
+      "description": "Add a 3.2x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "gain": 600,
+      "loss": 1200,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 600 additional points on a correct answer but lose 1200 on an incorrect one."
+    },
+    {
+      "id": "card4",
+      "gain": 1000,
+      "loss": 450,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 1000 additional points on a correct answer but lose 450 on an incorrect one."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"The Mystery of Al Capone's Vaults\" covers a live 1986 television event in which cameras dramatically broke into a sealed underground vault beneath a former Chicago hotel linked to the gangster, a two-hour broadcast watched by about 30 million people despite revealing nothing but dirt and old bottles. Which television personality hosted this infamous live special?",
+      "choices": [
+        "Larry King",
+        "Mike Wallace",
+        "Geraldo Rivera",
+        "Dan Rather"
+      ],
+      "hint": "The host was not a nightly network news anchor and was not known primarily as a call-in radio/TV host, which rules out two of the choices.",
+      "answerIndex": 2,
+      "article": {
+        "title": "The Mystery of Al Capone's Vaults",
+        "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Al_Capone%27s_Vaults"
+      },
+      "explanation": "The special was hosted by Geraldo Rivera, and despite the anticlimactic discovery of an empty vault, it became a huge ratings success and a defining moment of his career."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Emilio Palma describes how, in 1978, Argentina sent his pregnant mother south as part of a deliberate effort to strengthen its territorial claims, resulting in his birth at a remote scientific outpost. What was the name of the base where he was born?",
+      "choices": [
+        "McMurdo Station",
+        "Esperanza Base",
+        "Vostok Station",
+        "Belgrano Base"
+      ],
+      "hint": "Eliminate McMurdo Station and Vostok Station, as these are not Argentine-operated bases.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Emilio Palma",
+        "url": "https://en.wikipedia.org/wiki/Emilio_Palma"
+      },
+      "explanation": "Emilio Palma was born at Argentina's Esperanza Base in Antarctica in 1978, as part of a government effort to bolster its sovereignty claim over the continent."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of the following is a real article about a Filipino Catholic archbishop known for his influence on national politics?",
+      "choices": [
+        "Ricardo Vidal",
+        "Gaudencio Rosales",
+        "Jaime Sin",
+        "Jose Advincula"
+      ],
+      "answerIndex": 2,
+      "hint": "The correct archbishop served during a turbulent period in the nation's politics, unlike Ricardo Vidal, who was mainly associated with Cebu, and Jose Advincula, who became prominent only in recent decades.",
+      "article": {
+        "title": "Jaime Sin",
+        "url": "https://en.wikipedia.org/wiki/Jaime_Sin"
+      },
+      "explanation": "Jaime Sin was a Catholic Archbishop of Manila who was instrumental in the People Power Revolution that peacefully overthrew the Marcos regime."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a traditional sport originating in a rural region of Europe, in which competitors sprint toward a long pole planted in a waterway, climb it as it tips forward, and attempt to land as far as possible on the opposite bank. The sport has its roots in a practical method once used by farmers to cross canals and ditches, and it later developed into an organized competitive activity with annual championships, specialized equipment, and recognized distance records.",
+      "choices": [
+        "Fierljeppen",
+        "Caber tossing",
+        "Cheese rolling",
+        "Bog snorkeling"
+      ],
+      "hint": "The answer is not the sport involving a heavy wooden log, and it is not the sport involving an underwater swimming race through mud.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Fierljeppen",
+        "url": "https://en.wikipedia.org/wiki/Fierljeppen"
+      },
+      "explanation": "The article describes Fierljeppen, a traditional Frisian and Dutch sport where athletes use a pole to vault across a canal, originally derived from farmers using poles to cross waterways."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "This article discusses a major fan backlash following the conclusion of a highly anticipated science fiction role-playing video game released in the early 2010s. Many players felt the final moments failed to reflect the choices and themes established earlier in the series, sparking widespread online campaigns and formal complaints to consumer protection authorities. The uproar was significant enough that the developer eventually released free additional content intended to clarify the story's ending.",
+      "choices": [
+        "Fallout 76 launch controversy",
+        "No Man's Sky release controversy",
+        "Mass Effect 3 ending controversy",
+        "Diablo III auction house controversy"
+      ],
+      "hint": "The controversy was not about missing content or features at launch, which rules out two of these options.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Mass Effect 3 ending controversy",
+        "url": "https://en.wikipedia.org/wiki/Mass_Effect_3_ending_controversy"
+      },
+      "explanation": "The article describes the backlash following the 2012 release of Mass Effect 3, where fans were upset that the game's ending failed to reflect player choices made throughout the trilogy. This led to organized protests, a complaint to the Federal Trade Commission, and charity fundraisers, prompting BioWare to release a free 'Extended Cut' DLC to address the criticism."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "This is a slow moving branch of a river in a major American city that became notorious in the late 19th and early 20th centuries for severe pollution caused by nearby meatpacking and industrial waste. Decomposing organic matter dumped into the water produced gases that rose to the surface, giving the waterway its nickname. It was referenced in a famous muckraking novel exposing the meatpacking industry, and efforts to clean it up have continued into modern times.",
+      "choices": [
+        "Bubbly Creek",
+        "Gowanus Canal",
+        "Newtown Creek",
+        "Tar Creek"
+      ],
+      "hint": "The correct answer is not located in New York City.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Bubbly Creek",
+        "url": "https://en.wikipedia.org/wiki/Bubbly_Creek"
+      },
+      "explanation": "Bubbly Creek is a branch of the Chicago River that was infamous for pollution from the nearby Union Stock Yards, with decomposing waste releasing gas bubbles to the surface. It was mentioned in Upton Sinclair's novel 'The Jungle'."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a character from a tactical shooter video game, introduced as a defensive specialist equipped with a stationary mounted weapon. Due to perceived weaknesses in the original design, the character became the subject of widespread jokes within the game's community, eventually earning an affectionate nickname among players. The developers later redesigned the character's abilities to address these criticisms.",
+      "choices": [
+        "Castle",
+        "Tachanka",
+        "Frost",
+        "Capitao"
+      ],
+      "hint": "This operator is not from South America and does not rely on traps for area denial.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Tachanka",
+        "url": "https://en.wikipedia.org/wiki/Tachanka"
+      },
+      "explanation": "Tachanka is a defender operator in Rainbow Six Siege, originally equipped with a stationary mounted machine gun that made him vulnerable and largely ineffective, leading to his reputation as one of the weakest characters and a beloved meme nicknamed 'The Lord.' He was later reworked to improve his gameplay viability."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis refers to a type of firearm design from the 19th century featuring a sliding, multi-chambered bar that moved horizontally through the mechanism to align each chamber with the barrel before firing. The sliding motion of the mechanism was said to resemble the way a certain small musical instrument is moved side to side against the mouth when played, giving this firearm design its nickname. Several variations of this design were produced as rifles and pistols by different gunmakers.",
+      "choices": [
+        "Harmonica gun",
+        "Pepperbox revolver",
+        "Volley gun",
+        "Needle gun"
+      ],
+      "hint": "It is not the revolver with multiple rotating barrels, and it is not the firearm named for firing several rounds simultaneously.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Harmonica gun",
+        "url": "https://en.wikipedia.org/wiki/Harmonica_gun"
+      },
+      "explanation": "The 'harmonica gun' was a 19th century firearm design using a sliding multi-chambered bar, resembling the motion of playing a harmonica, found in several rifle and pistol variants."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis entry covers a nonsensical phrase that became the punchline of a joke used as a social prank. The trick was to tell an elaborate, meandering story to a group, ending with the absurd phrase as if it were a punchline. The goal was to see who would laugh along anyway, pretending to understand a joke that actually made no logical sense. The prank became popular in the mid 20th century, especially among American college students and in military circles, as a way to test social conformity and the fear of appearing out of the loop.",
+      "choices": [
+        "No soap radio",
+        "Green hat parade",
+        "Purple monkey dishwasher",
+        "Silent typewriter club"
+      ],
+      "hint": "The correct answer is not 'Green hat parade' and not 'Silent typewriter club'.",
+      "answerIndex": 0,
+      "article": {
+        "title": "No soap radio",
+        "url": "https://en.wikipedia.org/wiki/No_soap_radio"
+      },
+      "explanation": "The article describes 'No soap, radio,' a nonsensical punchline used in a classic practical joke designed to expose people who laugh at jokes they don't actually understand, highlighting social conformity."
+    },
+    {
+      "id": "q10",
+      "type": "continent",
+      "prompt": "This Wikipedia article covers a provincial-level division that a government claims as part of its territory despite never having exercised actual control over the area since a civil conflict split the territory into two rival administrations in the mid-20th century. Remarkably, the claiming government even maintains a nominal provincial government for this territory, headquartered in a city that lies within territory it actually controls rather than on the disputed island itself. The arrangement has persisted for decades, with official maps and administrative lists continuing to include the province even though no real governance ever takes place there.",
+      "answer": "Asia",
+      "hint": "This continent is not in Europe, not in Africa, and not in Antarctica.",
+      "article": {
+        "title": "Taiwan (People's Republic of China province)",
+        "url": "https://en.wikipedia.org/wiki/Taiwan_(People%27s_Republic_of_China_province)"
+      },
+      "explanation": "The article describes how the People's Republic of China nominally claims Taiwan as one of its provinces, even though the island has been governed independently by the Republic of China since the Chinese Civil War ended in 1949. The PRC maintains a symbolic provincial government seated in Fuzhou, on the mainland, since it has no actual presence on Taiwan, which lies off the coast of East Asia."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
