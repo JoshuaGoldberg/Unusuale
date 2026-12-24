@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-24",
+  "title": "Puzzle No. 120",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.5,
+      "description": "Add a 1.5x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card4",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 4,
+      "description": "Add a 4x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card5",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.8,
+      "description": "Add a 1.8x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card2",
+      "gain": 900,
+      "loss": 1250,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 900 additional points on a correct answer but lose 1250 on an incorrect one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which of these is a real Wikipedia article about an alleged secret superweapon that became the centerpiece of countless stories claiming a 20th century regime secretly possessed almost magical technology during a major war?",
+      "choices": [
+        "Die Sonne (device)",
+        "Das Pendel (artifact)",
+        "Die Glocke (conspiracy theory)",
+        "Der Spiegel (secret weapon)"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not the one described as a solar-powered weapon, nor the one said to use mirrors to project a death ray.",
+      "article": {
+        "title": "Die Glocke (conspiracy theory)",
+        "url": "https://en.wikipedia.org/wiki/Die_Glocke_(conspiracy_theory)"
+      },
+      "explanation": "Die Glocke is an alleged bell-shaped device said to have been developed in secret, whose main legacy is fueling hundreds of stories claiming it gave a regime near-magical technology to win a major war."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Death in June\" describes a British music group whose members have long insisted they are not fascists, yet the band drenches itself in fascist-associated imagery, right down to its own name. Which historical event does the band's name reportedly reference?",
+      "choices": [
+        "The Reichstag fire",
+        "The Night of the Long Knives",
+        "Kristallnacht",
+        "The Beer Hall Putsch"
+      ],
+      "hint": "It's not the event involving a burned government building (Reichstag fire) or the attempted coup in a Munich beer hall (Beer Hall Putsch).",
+      "answerIndex": 1,
+      "article": {
+        "title": "Death in June",
+        "url": "https://en.wikipedia.org/wiki/Death_in_June"
+      },
+      "explanation": "The band's name is said to reference the Night of the Long Knives, the purge carried out by the Nazis in late June 1934."
+    },
+    {
+      "id": "q3",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article describes a sprawling network of underground cellars carved out of soft volcanic rock beneath a city district, stretching for tens of kilometers. Originally dug to store beer and grow mushrooms in cool, stable conditions, the tunnels were later repurposed as air raid shelters during wartime bombing. Today only a portion of the labyrinth is open to visitors, with much of it still unexplored or used for storage.",
+      "answer": "Europe",
+      "hint": "This network is not found in Africa, North America, or South America.",
+      "article": {
+        "title": "Kőbánya cellar system",
+        "url": "https://en.wikipedia.org/wiki/K%C5%91b%C3%A1nya_cellar_system"
+      },
+      "explanation": "The Kőbánya cellar system is a network of underground cellars and tunnels beneath Budapest, Hungary, in Europe."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "The Wikipedia article 'French national domain in the Holy Land' describes a cluster of properties in East Jerusalem that the French empire acquired or received over the 19th century. One of these, a church site, was gifted outright to Emperor Napoleon III by the Ottoman Sultan as a token of gratitude after France and the Ottoman Empire had fought together as allies in a conflict. Which conflict had just ended when this gift was made?",
+      "choices": [
+        "Franco-Prussian War",
+        "First Opium War",
+        "Crimean War",
+        "Greek War of Independence"
+      ],
+      "hint": "It was a mid-19th-century European conflict in which France and the Ottoman Empire were allies, not a war fought in East Asia and not one where the Ottomans weren't involved.",
+      "answerIndex": 2,
+      "article": {
+        "title": "French national domain in the Holy Land",
+        "url": "https://en.wikipedia.org/wiki/French_national_domain_in_the_Holy_Land"
+      },
+      "explanation": "The church site was given to Napoleon III by the Ottoman Sultan in 1856 as a gesture of thanks for France's support during the Crimean War, in which the two powers had been allies against Russia."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Bottle Rack\" describes a 1914 readymade sculpture created by Dada artist Marcel Duchamp from an ordinary bottle-drying rack. While Duchamp was away, a relative mistook the piece for ordinary household clutter and threw it out. Who was this relative?",
+      "choices": [
+        "His mother",
+        "His sister",
+        "His brother",
+        "His cousin"
+      ],
+      "hint": "It was not a male relative, and it was not his cousin.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Bottle Rack",
+        "url": "https://en.wikipedia.org/wiki/Bottle_Rack"
+      },
+      "explanation": "Duchamp's sister, Suzanne Duchamp, mistook the Bottle Rack for trash and discarded it while he was away in the United States."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual article about an infamous online order that went viral due to its oddly worded description?",
+      "choices": [
+        "Extra Cheese No Cheese Order",
+        "Large Small Soda Mishap",
+        "None Pizza with Left Beef",
+        "Double Single Patty Burger"
+      ],
+      "answerIndex": 2,
+      "hint": "The real order came from a pizza delivery app, so you can rule out the choices mentioning soda and burgers.",
+      "article": {
+        "title": "None Pizza with Left Beef",
+        "url": "https://en.wikipedia.org/wiki/None_Pizza_with_Left_Beef"
+      },
+      "explanation": "The phrase refers to a confusingly worded Domino's Pizza order summary that was shared online and became a popular internet meme."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real district known for being the largest and most recognized community of its kind in its country, despite having a resident population of only around 3,000 to 4,000 people?",
+      "choices": [
+        "Sapporo Chinatown",
+        "Yokohama Chinatown",
+        "Fukuoka Chinatown",
+        "Tokyo Chinatown"
+      ],
+      "answerIndex": 1,
+      "hint": "The district is located in a port city on the main island of Honshu, which rules out the choices tied to Hokkaido and Kyushu.",
+      "article": {
+        "title": "Yokohama Chinatown",
+        "url": "https://en.wikipedia.org/wiki/Yokohama_Chinatown"
+      },
+      "explanation": "Yokohama Chinatown, though home to only a few thousand residents, is the largest and most famous Chinatown in Japan."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Breast physics\" follows the bouncing motion of the chest during activities like running, tracking how it moves through space with scientific precision. Researchers using motion-capture markers discovered that this movement traces a surprisingly specific geometric path in the air. What shape does the breast trace while running?",
+      "choices": [
+        "A perfect circle",
+        "A zigzag path",
+        "A figure-eight pattern",
+        "A spiral loop"
+      ],
+      "hint": "It's not a perfect circle, and it's not a zigzag path.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Breast physics",
+        "url": "https://en.wikipedia.org/wiki/Breast_physics"
+      },
+      "explanation": "Motion-capture studies found that during running, the breast moves in a complex, multiplanar path that traces a figure-eight pattern rather than a simple up-and-down bounce."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis term refers to a specific phobia centered on an everyday small object commonly found on clothing. People affected by it may feel intense discomfort, anxiety, or disgust when seeing, touching, or even thinking about this object. Severity varies widely, with some individuals avoiding certain garments entirely, while others experience only mild unease. Notable public figures have spoken about struggling with this condition, which has helped raise awareness of it. Researchers who study phobias classify it alongside other specific phobias involving ordinary household or wearable items.",
+      "choices": [
+        "Fear of buttons",
+        "Fear of zippers",
+        "Fear of shoelaces",
+        "Fear of buckles"
+      ],
+      "hint": "The object in question is not a mechanism that closes using interlocking teeth, nor is it a cord used for tying shoes.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Koumpounophobia",
+        "url": "https://en.wikipedia.org/wiki/Koumpounophobia"
+      },
+      "explanation": "Koumpounophobia is the specific phobia of buttons, causing discomfort or anxiety in affected individuals, with severity ranging from mild unease to avoidance of button-covered clothing entirely."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This is a storytelling term for an object, goal, or event that motivates characters and drives the plot forward, even though the details of the thing itself end up being unimportant to the overall story. It is commonly associated with suspense and adventure films, and its popularization is often credited to a famous film director who used the concept repeatedly throughout his career. The term has since been applied broadly across film, literature, and other narrative media to describe this kind of device.",
+      "choices": [
+        "Chekhov's gun",
+        "Red herring",
+        "MacGuffin",
+        "Deus ex machina"
+      ],
+      "hint": "It's not the term for a clue that misleads, and it's not the term for an unlikely plot resolution introduced suddenly to solve a problem.",
+      "answerIndex": 2,
+      "article": {
+        "title": "MacGuffin",
+        "url": "https://en.wikipedia.org/wiki/MacGuffin"
+      },
+      "explanation": "The article describes the MacGuffin, a plot device (often an object or goal) that motivates characters but whose specific nature is ultimately unimportant to the story, a concept popularized by director Alfred Hitchcock."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
