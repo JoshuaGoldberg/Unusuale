@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-25",
+  "title": "Puzzle No. 121",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3,
+      "description": "Add a 3x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.3,
+      "description": "Add a 3.3x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "In the mid-1990s, researchers carried out a tissue engineering experiment in which living cells were grown on a biodegradable scaffold and implanted under the skin of a small laboratory animal. A photograph of the resulting growth on the animal's back circulated widely online and was often mistaken for evidence of genetic manipulation, although it actually illustrated techniques used in regenerative medicine.",
+      "choices": [
+        "A rabbit modified using fluorescent genes to glow under UV light",
+        "A sheep produced through cloning technology from an adult cell",
+        "A mouse used in an experiment to grow a cartilage structure shaped like a human ear",
+        "A pig genetically engineered to grow transplantable human organs"
+      ],
+      "hint": "The correct answer does not involve a glowing animal created through fluorescent genes, nor does it involve an entire organism copied through cloning.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Vacanti mouse",
+        "url": "https://en.wikipedia.org/wiki/Vacanti_mouse"
+      },
+      "explanation": "The Vacanti mouse was a laboratory mouse that had what looked like a human ear grown on its back, created by seeding cartilage cells onto an ear-shaped biodegradable scaffold implanted under its skin, as part of a tissue engineering experiment in the 1990s."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article '\"Yo mama\" joke' traces this comedic insult format back much further than modern playgrounds, all the way to an ancient civilization whose scribes apparently enjoyed the same kind of humor. According to the article, which ancient civilization is credited with the oldest known version of this type of joke?",
+      "choices": [
+        "Ancient Egypt",
+        "Ancient Greece",
+        "Babylon",
+        "Ancient China"
+      ],
+      "hint": "It wasn't Ancient Greece or Ancient China.",
+      "answerIndex": 2,
+      "article": {
+        "title": "\"Yo mama\" joke",
+        "url": "https://en.wikipedia.org/wiki/%22Yo_mama%22_joke"
+      },
+      "explanation": "The article notes that the oldest known version of a 'yo mama' style joke was found on a Babylonian clay tablet dating back roughly 3,500 years."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which of these real exoplanets has one of the widest known orbital separations ever measured from its host star?",
+      "choices": [
+        "WASP-121b",
+        "HD 131399Ab",
+        "COCONUTS-2b",
+        "TRAPPIST-1e"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not the scorching hot Jupiter known for extreme heat, nor one of the seven tightly packed worlds in a famous ultracool dwarf system.",
+      "article": {
+        "title": "COCONUTS-2b",
+        "url": "https://en.wikipedia.org/wiki/COCONUTS-2b"
+      },
+      "explanation": "COCONUTS-2b is a gas giant exoplanet notable for having one of the widest known orbital separations from its host star, roughly 6,500 astronomical units."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nA study examined decisions made by legal officials over the course of a workday and claimed that the likelihood of a favorable ruling was highest shortly after a food break, then steadily declined the longer it had been since that break, before jumping back up once the next break occurred. The finding became widely cited as evidence that a decision-maker's physical state could subtly shape professional judgment, though later researchers questioned the statistical methods and proposed alternative explanations for the pattern.",
+      "choices": [
+        "The Decline Effect",
+        "The Full Moon Effect",
+        "The Hungry Judge Effect",
+        "The Weekend Effect"
+      ],
+      "hint": "The phenomenon described has nothing to do with lunar cycles or the day of the week; it centers on timing relative to meals during a single workday.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Hungry judge effect",
+        "url": "https://en.wikipedia.org/wiki/Hungry_judge_effect"
+      },
+      "explanation": "The article describes the 'hungry judge effect,' based on a controversial 2011 study suggesting that parole board judges granted favorable rulings more often right after meal breaks, with rates declining over time until the next break. The study's methodology and conclusions have since been widely challenged."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"1872 United States presidential election\" describes what happened after one of the two major candidates died just weeks after the popular vote, before the Electoral College met. His electors were legally pledged to vote for him, but with him gone, what did most of them end up doing with their ballots?",
+      "choices": [
+        "They refused to vote at all, leaving their states unrepresented",
+        "They legally transferred their votes to the sitting president without objection",
+        "They cast their votes for several different candidates instead",
+        "They were required to abstain, so Congress declared those votes void automatically"
+      ],
+      "hint": "Two options can be ruled out: the electors did not simply abstain, and their votes were not automatically handed to the incumbent president.",
+      "answerIndex": 2,
+      "article": {
+        "title": "1872 United States presidential election",
+        "url": "https://en.wikipedia.org/wiki/1872_United_States_presidential_election"
+      },
+      "explanation": "Horace Greeley died on November 29, 1872, after the popular vote but before the Electoral College convened. Most of his 66 pledged electors scattered their votes among several other figures, including Thomas A. Hendricks, B. Gratz Brown, Charles J. Jenkins, and David Davis, while a few still voted for the deceased Greeley, though those votes went uncounted."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"English-language editions of The Hobbit\" explains that early printings have become prized collectors' items due to small production differences between copies. One especially famous slip in a first-edition printing left behind an earlier draft name for the main character instead of correcting it to 'Bilbo.' What was that leftover name?",
+      "choices": [
+        "Bingo",
+        "Dodo",
+        "Drogo",
+        "Frodo"
+      ],
+      "hint": "It isn't the name that Tolkien later gave to the character who became the ring-bearer in the sequel, and it isn't the name of that character's father in the Shire family tree.",
+      "answerIndex": 1,
+      "article": {
+        "title": "English-language editions of The Hobbit",
+        "url": "https://en.wikipedia.org/wiki/English-language_editions_of_The_Hobbit"
+      },
+      "explanation": "In some copies of the first edition, the text mistakenly retained 'Dodo' instead of 'Bilbo,' an earlier draft name, making those printings especially sought after by collectors."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis individual was born in Europe in the early 20th century but spent most of their adult life in East Asia, where they worked for decades as a journalist and writer producing material that promoted a particular political movement. They eventually became a naturalized citizen of the country they wrote about, joined its ruling political party, and were appointed to an official government advisory body, making them one of very few foreign-born people to achieve such status there.",
+      "choices": [
+        "Sidney Rittenberg",
+        "Israel Epstein",
+        "Anna Louise Strong",
+        "Rewi Alley"
+      ],
+      "hint": "This person was not born in North America, which rules out two of the choices.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Israel Epstein",
+        "url": "https://en.wikipedia.org/wiki/Israel_Epstein"
+      },
+      "explanation": "The article describes Israel Epstein, a Polish-born journalist who became a naturalized Chinese citizen, joined the Communist Party of China, and served on the Chinese People's Political Consultative Conference, making him one of the few foreign-born members of the party."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article in question describes a time-and-dimension-hopping hero whose quest to help recover a princess's scattered memories hides a shocking twist: partway through the story, it's revealed that the version followed throughout the adventure is actually a copy created from the hero's own body, while the true original remains dormant, untouched by the entire journey. Which character is this?",
+      "choices": [
+        "Edward Elric",
+        "Itachi Uchiha",
+        "Syaoran Li",
+        "Naruto Uzumaki"
+      ],
+      "hint": "The character is not the alchemist who seeks to restore his body, nor the ninja who stars in his own self-titled series.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Syaoran Li",
+        "url": "https://en.wikipedia.org/wiki/Syaoran_Li"
+      },
+      "explanation": "In Tsubasa: Reservoir Chronicle, it's revealed that the Syaoran traveling across worlds is actually a clone created by the villain Fei-Wang Reed from the real Syaoran's body, while the original remains in a deep, untouched sleep."
+    },
+    {
+      "id": "q9",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Li's field\" describes a small airstrip used to support scientific research operations. It was named after a researcher involved in establishing the site, and it remains a minor but practical piece of transport infrastructure in a remote area with very limited local population.",
+      "answer": "Antarctica",
+      "hint": "This location is not in Africa, not in South America, and not in Oceania.",
+      "article": {
+        "title": "Li's field",
+        "url": "https://en.wikipedia.org/wiki/Li%27s_field"
+      },
+      "explanation": "Li's field is an airstrip located in Antarctica, used to support scientific expeditions in the icy, largely uninhabited continent."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "In the 19th century, a group of emigrants from a nation within the United Kingdom sailed across the Atlantic to establish a new homeland in a remote, arid region of South America. They hoped to escape industrialization and anglicization back home and to preserve their language, religion, and way of life in isolation. Despite early hardships with the climate and local terrain, the community survived and grew, forming towns and irrigation systems. Remarkably, descendants in the region still celebrate their ancestral heritage today, and some continue to speak the original language alongside Spanish.",
+      "choices": [
+        "An Irish settlement in Uruguay",
+        "A Welsh settlement in Patagonia, Argentina",
+        "A Scottish settlement in the Falkland Islands",
+        "A Cornish settlement in southern Chile"
+      ],
+      "hint": "The settlement is not located on any islands, and the settlers did not come from Ireland.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Y Wladfa",
+        "url": "https://en.wikipedia.org/wiki/Y_Wladfa"
+      },
+      "explanation": "Y Wladfa refers to the Welsh settlement in Patagonia, Argentina, founded in 1865 by Welsh colonists seeking to preserve their language and culture. The region still has communities today where Welsh is spoken and traditions are maintained."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
