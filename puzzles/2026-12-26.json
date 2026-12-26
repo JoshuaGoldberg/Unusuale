@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-26",
+  "title": "Puzzle No. 122",
+  "cards": [
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.6,
+      "description": "Add a 3.6x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 1,
+      "description": "Skip the current question while still earning 1x the points"
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Vasily Arkhipov is best remembered for a tense standoff during the Cuban Missile Crisis, but years earlier he survived a separate shipboard disaster that quietly damaged his health for the rest of his life. While serving aboard a different vessel in 1961, what invisible hazard was he exposed to that is believed to have contributed to his death decades later?",
+      "choices": [
+        "Carbon monoxide poisoning",
+        "Mercury vapor exposure",
+        "Radiation exposure",
+        "Toxic chlorine gas"
+      ],
+      "hint": "It wasn't a heavy metal vapor, and it wasn't a corrosive gas leak.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Vasily Arkhipov",
+        "url": "https://en.wikipedia.org/wiki/Vasily_Arkhipov"
+      },
+      "explanation": "In 1961, Arkhipov was serving on the submarine K-19 when its nuclear reactor suffered a cooling system failure, exposing the crew to dangerous radiation. The resulting radiation sickness is believed to have contributed to his death in 1998."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Some of the internet's strangest corners cater to very specific, oddly niche fantasies. Which of these obscure websites is a real one, built around a peculiar scenario involving women and everyday mishaps?",
+      "choices": [
+        "Mudtrucksisters.com",
+        "Snowstuckwomen.net",
+        "Carstuckgirls.com",
+        "Beachstrandedgirls.org"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not the one about trucks stuck in mud, and it's not the one about people stranded on a beach.",
+      "article": {
+        "title": "Carstuckgirls.com",
+        "url": "https://en.wikipedia.org/wiki/Carstuckgirls.com"
+      },
+      "explanation": "Carstuckgirls.com is an erotic(?) website devoted to women trying to free their cars from various obstacles."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is an informal, parody holiday that began in the mid-1990s when two friends, during a racquetball game, jokingly agreed to designate a day each year for people to adopt a particular style of speech and persona for fun. The idea stayed mostly a private joke until a humorist later wrote about it in a widely syndicated newspaper column, which helped the concept spread nationally and eventually worldwide. It is now marked every September 19th, with participants using themed phrases, costumes, and online posts, and it has inspired various novelty items, media mentions, and charity tie-ins over the years.",
+      "choices": [
+        "World Backwards Day",
+        "International Talk Like a Pirate Day",
+        "National Dress Up Your Pet Day",
+        "World Yodeling Day"
+      ],
+      "hint": "The holiday has nothing to do with animals or singing styles.",
+      "answerIndex": 1,
+      "article": {
+        "title": "International Talk Like a Pirate Day",
+        "url": "https://en.wikipedia.org/wiki/International_Talk_Like_a_Pirate_Day"
+      },
+      "explanation": "The article describes International Talk Like a Pirate Day, created by John Baur and Mark Summers in 1995 and popularized by a Dave Barry column, celebrated annually on September 19."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Early text to video AI tools were often benchmarked using a strange, informal test that asked them to generate a clip of a celebrity eating a specific food, mainly to see just how convincing the resulting footage looked. Which of these is the real version of that test?",
+      "choices": [
+        "Tom Hanks Eating Pizza test",
+        "Oprah Winfrey Drinking Coffee test",
+        "Will Smith Eating Spaghetti test",
+        "Dwayne Johnson Eating Burger test"
+      ],
+      "answerIndex": 2,
+      "hint": "The real test involves a food eaten with a fork off a plate, so it is not the one involving a drink or the one involving a handheld sandwich.",
+      "article": {
+        "title": "Will Smith Eating Spaghetti test",
+        "url": "https://en.wikipedia.org/wiki/Will_Smith_Eating_Spaghetti_test"
+      },
+      "explanation": "The Will Smith Eating Spaghetti test is an informal benchmark used to track how realistic AI generated videos look over time, based on recreating a viral clip of an AI generated Will Smith eating spaghetti."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Octopus wrestling\" describes a bizarre mid-20th-century sport in which free divers would grapple North Pacific giant octopuses out of the water off the coast of Washington State, drawing crowds in the thousands. The annual world championship held in Tacoma was organized by a local scuba diving club. What was the name of that club?",
+      "choices": [
+        "Olympic Divers Society",
+        "Tacoma Frogmen Club",
+        "Puget Sound Mudsharks",
+        "Sound Divers Guild"
+      ],
+      "hint": "It wasn't named after Greek athletic games, and it wasn't simply called a 'guild' of divers.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Octopus wrestling",
+        "url": "https://en.wikipedia.org/wiki/Octopus_wrestling"
+      },
+      "explanation": "The event was organized by the Puget Sound Mudsharks, a Tacoma-based scuba diving club that held the World Octopus Wrestling Championship starting in the early 1960s."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Financial Modeling World Cup\" describes an esports competition in which contestants race to build spreadsheet models in Microsoft Excel, complete with live commentators calling the action like a traditional sporting event. Which major American sports television network aired this competition as a broadcast?",
+      "choices": [
+        "Fox Sports",
+        "ESPN",
+        "NBC Sports",
+        "CBS Sports"
+      ],
+      "hint": "It is not Fox Sports or CBS Sports.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Financial Modeling World Cup",
+        "url": "https://en.wikipedia.org/wiki/Financial_Modeling_World_Cup"
+      },
+      "explanation": "The Financial Modeling World Cup was notably broadcast on ESPN, bringing competitive spreadsheet-building to a mainstream sports audience."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Golden rivet\" describes a legend said to be hidden somewhere aboard every Navy ship. Sailors would send gullible new recruits on a wild hunt for it, sometimes as a sly prank with risque undertones. According to the article, the legend is also often attached to one specific famous ocean liner. Which ship is it?",
+      "choices": [
+        "RMS Lusitania",
+        "RMS Titanic",
+        "RMS Queen Mary",
+        "SS Britannic"
+      ],
+      "hint": "It's not the Lusitania or the Britannic.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Golden rivet",
+        "url": "https://en.wikipedia.org/wiki/Golden_rivet"
+      },
+      "explanation": "The article notes that the golden rivet legend is frequently associated with the RMS Queen Mary, where tour guides and sailors claimed a single rivet aboard was made of gold."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"United States v. 11 1/4 Dozen Packages of Articles Labeled in Part Mrs. Moffat's Shoo-Fly Powders for Drunkenness\" discusses a case in which the federal government sued a product directly instead of its manufacturer, as allowed under early food and drug law. The product was a powder marketed as a cure for alcoholism, intended to be used by someone close to the drinker rather than by the drinker directly. According to the court record, how was the powder actually meant to be administered?",
+      "choices": [
+        "Mixed into a drinker's beverage without their knowledge by a family member",
+        "Sprayed into the air of a room where drinking occurred",
+        "Taken openly by the drinker each morning as a tonic",
+        "Dissolved in bathwater as part of a detox ritual"
+      ],
+      "hint": "It was not something inhaled through the air of a room, and it was not something the drinker was expected to take knowingly each morning.",
+      "answerIndex": 0,
+      "article": {
+        "title": "United States v. 11 1/4 Dozen Packages of Articles Labeled in Part Mrs. Moffat's Shoo-Fly Powders for Drunkenness",
+        "url": "https://en.wikipedia.org/wiki/United_States_v._11_1/4_Dozen_Packages_of_Articles_Labeled_in_Part_Mrs._Moffat%27s_Shoo-Fly_Powders_for_Drunkenness"
+      },
+      "explanation": "The case centered on a powder marketed to be secretly slipped into an alcoholic's drink by a relative, without the drinker's knowledge, supposedly to cure their drinking habit."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which of the following is a real football club that has competed in both the Malaysian Super League and the Singapore Premier League?",
+      "choices": [
+        "Kuching City FC",
+        "DPMM FC",
+        "Pahang Warriors FC",
+        "Perlis United FC"
+      ],
+      "answerIndex": 1,
+      "hint": "One of the incorrect choices is a fictional club known for its choir-style fan culture, and another is a club based in Sarawak, Malaysia.",
+      "article": {
+        "title": "DPMM FC",
+        "url": "https://en.wikipedia.org/wiki/DPMM_FC"
+      },
+      "explanation": "DPMM FC is a Bruneian football club that has played in both the Malaysian Super League and the Singapore Premier League despite its home ground being over 1,000 kilometers from either country."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a long sandy coastline located near the northern tip of its country, where vehicles, buses, and even light aircraft are legally permitted to travel on the sand as part of the national highway network. It also holds deep spiritual significance for the indigenous people of the region, who consider it a path taken by spirits after death.",
+      "choices": [
+        "Daytona Beach, Florida, USA",
+        "Fraser Island, Queensland, Australia",
+        "Ninety Mile Beach, New Zealand",
+        "Pismo Beach, California, USA"
+      ],
+      "hint": "The correct location is not in the United States, which rules out two of the choices right away.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ninety Mile Beach, New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Ninety_Mile_Beach,_New_Zealand"
+      },
+      "explanation": "Ninety Mile Beach in New Zealand's Far North is actually only about 55 miles (88 km) long, not ninety. It is officially gazetted as a public highway and forms part of State Highway 1, allowing vehicles, buses, and even light aircraft to use the sand. In Maori tradition, the beach is believed to be the path taken by spirits of the dead on their journey to Cape Reinga before leaping into the afterlife."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
