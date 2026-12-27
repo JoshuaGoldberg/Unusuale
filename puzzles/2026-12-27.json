@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-27",
+  "title": "Puzzle No. 123",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 1.3,
+      "description": "Add a 1.3x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card2",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.7,
+      "description": "Add a 3.7x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2.2,
+      "description": "Add a 2.2x multiplier to the number of points earned for this question."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Pussy (energy drink)\" describes a provocatively named Dutch energy drink whose makers insisted the product itself was totally innocent and wholesome, despite the eyebrow-raising name causing retailers to refuse to stock it. According to the article, who or what did the company claim was actually 'the problem' behind the controversial reaction to the name?",
+      "choices": [
+        "The government's strict labeling laws",
+        "A rival energy drink company's smear campaign",
+        "The minds of the consumers themselves",
+        "A mistranslation from Dutch to English"
+      ],
+      "hint": "It has nothing to do with labeling laws or a rival company's actions.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Pussy (energy drink)",
+        "url": "https://en.wikipedia.org/wiki/Pussy_(energy_drink)"
+      },
+      "explanation": "The company behind the drink argued that the product was pure and innocent, and that any suggestive interpretation of the name said more about the consumer's own mind than about the drink itself."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a network of state-run eateries located in several countries outside its home nation, operated to generate foreign currency for that country's government. The staff, who are carefully selected and monitored, serve traditional cuisine while also performing live singing and dance shows for customers each night. The venues have occasionally made headlines due to staff defections and diplomatic tensions, and they are believed to operate under tight surveillance to prevent contact between employees and outsiders.",
+      "choices": [
+        "A chain of state-run restaurants operated abroad by North Korea",
+        "A network of Cuban government-run cultural cafes in Latin America",
+        "A chain of Soviet-era restaurants operated across Eastern Europe",
+        "A series of Chinese state-owned tea houses in Southeast Asia"
+      ],
+      "hint": "The correct answer involves a country whose citizens are rarely permitted to work abroad freely, and whose restaurant staff are specifically women trained in performance arts; this rules out the Soviet-era and Chinese tea house options.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Pyongyang (restaurant chain)",
+        "url": "https://en.wikipedia.org/wiki/Pyongyang_(restaurant_chain)"
+      },
+      "explanation": "The article describes the Pyongyang restaurant chain, a group of North Korean state-operated restaurants found in various countries, staffed by North Korean women who serve food and perform shows, generating foreign currency for the regime."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Baltic Sea anomaly\" describes a sonar-detected formation on the seabed that looked uncannily like a famous fictional spaceship resting underwater. When a diving team went down to investigate the object in person, what did they claim happened to their electronic equipment as they got close?",
+      "choices": [
+        "Their compasses began spinning wildly",
+        "Their batteries drained within seconds",
+        "Their cameras and phones stopped working",
+        "Their radios picked up only static"
+      ],
+      "hint": "It wasn't about navigation instruments misbehaving, and it wasn't about power draining away faster than normal.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Baltic Sea anomaly",
+        "url": "https://en.wikipedia.org/wiki/Baltic_Sea_anomaly"
+      },
+      "explanation": "Divers who explored the formation reported that their cameras and other electronic devices, including satellite phones, stopped functioning when within a certain range of the object, fueling speculation about its nature."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which of the following fictional island nations was invented by a major newspaper for an elaborate April Fools' Day prank, complete with a fake special supplement describing its geography and culture?",
+      "choices": [
+        "Port Caledon",
+        "San Serriffe",
+        "Isla Verano",
+        "Nova Scotia Minor"
+      ],
+      "answerIndex": 1,
+      "hint": "The fictional nation was said to lie in the Indian Ocean, which rules out two of the choices that were described as being in the Atlantic and Caribbean.",
+      "article": {
+        "title": "San Serriffe",
+        "url": "https://en.wikipedia.org/wiki/San_Serriffe"
+      },
+      "explanation": "San Serriffe was a fictional island nation invented by The Guardian for an elaborate April Fools' Day hoax published on April 1, 1977."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual event where children and teenagers held mass demonstrations to get a banned app unbanned in their country, and it actually worked?",
+      "choices": [
+        "Minecraft ban protests in Turkey",
+        "Fortnite ban protests in Belgium",
+        "Roblox ban protests in Russia",
+        "PUBG ban protests in India"
+      ],
+      "answerIndex": 2,
+      "hint": "The country in question is not in Western Europe or South Asia, so you can rule out the ones involving Belgium and India.",
+      "article": {
+        "title": "Roblox ban protests in Russia",
+        "url": "https://en.wikipedia.org/wiki/Roblox_ban_protests_in_Russia"
+      },
+      "explanation": "After Russian authorities banned the popular video game Roblox, large numbers of young players organized protests both online and in person until the ban was reversed."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a spirit figure from the traditional mythology of an Indigenous people of northeastern North America. The being is associated with laughter, humor, and bodily comedy, and is said to bring good fortune to those who amuse it. Stories about this spirit were traditionally used to explain certain natural sounds and to entertain listeners during storytelling gatherings.",
+      "choices": [
+        "A trickster spirit linked to humor and comic mischief",
+        "A guardian spirit of the hunt",
+        "A spirit of the northern lights",
+        "A spirit believed to control the winter winds"
+      ],
+      "hint": "The correct answer is not associated with hunting or the northern lights.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Matshishkapeu",
+        "url": "https://en.wikipedia.org/wiki/Matshishkapeu"
+      },
+      "explanation": "Matshishkapeu, meaning 'Fart Man,' is a trickster spirit in Innu mythology associated with laughter, flatulence, and good fortune for those who make him laugh."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Winnie the Pooh's Home Run Derby\" covers a 2023 video game featuring characters from the Hundred Acre Wood engaging in baseball-themed activities. According to the article, what genre is this game actually classified as?",
+      "choices": [
+        "Horror/slasher",
+        "Rhythm game",
+        "Puzzle game",
+        "Racing game"
+      ],
+      "hint": "It's not a game about matching patterns or racing to the finish line.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Winnie the Pooh's Home Run Derby",
+        "url": "https://en.wikipedia.org/wiki/Winnie_the_Pooh%27s_Home_Run_Derby"
+      },
+      "explanation": "Despite its innocent baseball-themed title, the game is actually a horror/slasher title capitalizing on Winnie the Pooh characters entering the public domain, twisting the beloved characters into something sinister."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Dead mall\" describes a shopping center that was once so busy that it was billed as the largest mall in the world when it opened in 1976, but decades later it was torn down after losing all of its customers. What was built on the site after the demolition?",
+      "choices": [
+        "A Walmart Supercenter",
+        "A solar energy farm",
+        "An Amazon fulfillment center",
+        "A public library and park"
+      ],
+      "hint": "It was not a retail store and not a green-energy project.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Dead mall",
+        "url": "https://en.wikipedia.org/wiki/Dead_mall"
+      },
+      "explanation": "Randall Park Mall in North Randall, Ohio, once the largest mall in the world, was demolished after becoming a dead mall, and an Amazon fulfillment center was later built on the site."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "This article covers an English-language slang expression that became popular in the United States during the 1990s, often accompanied by a physical gesture directed at the other person. It was used as a dismissive retort to signal that the speaker had no interest in hearing what the other person had to say. The phrase gained widespread popularity through television and stand-up comedy, became a notable piece of pop culture slang, and later came to be seen as a dated or cliche expression associated with that decade.",
+      "choices": [
+        "Talk to the hand",
+        "As if",
+        "Not!",
+        "Whatever"
+      ],
+      "hint": "The correct answer is longer than two of the other choices, which are just single words.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Talk to the hand",
+        "url": "https://en.wikipedia.org/wiki/Talk_to_the_hand"
+      },
+      "explanation": "The article describes 'Talk to the hand,' a 1990s American slang catchphrase used dismissively, typically paired with a raised palm gesture, which became a widely recognized piece of pop culture slang."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This refers to a short, comedic audio clip featuring repetitive, over-the-top dialogue that originated before the rise of the modern internet but gained a dramatic resurgence decades later as a viral meme. It became especially popular on platforms like 4chan and later TikTok, often used in trolling campaigns, parody edits, and as a background track in meme videos. Its absurd, looping nature made it a recognizable piece of internet culture, especially among younger online communities discovering it long after its original creation.",
+      "choices": [
+        "Caramelldansen",
+        "Ram Ranch",
+        "Moonman",
+        "Crazy Frog Audio"
+      ],
+      "hint": "The correct answer is not a dance-based meme and does not rely on text-to-speech voice synthesis.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Ram Ranch",
+        "url": "https://en.wikipedia.org/wiki/Ram_Ranch"
+      },
+      "explanation": "The article describes 'Ram Ranch,' a 1990s gay pornographic audio track that became a viral internet meme decades later due to its absurd, repetitive dialogue, especially popular on platforms like TikTok and 4chan."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
