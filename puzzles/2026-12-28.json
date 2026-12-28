@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-28",
+  "title": "Puzzle No. 124",
+  "cards": [
+    {
+      "id": "card4",
+      "gain": 600,
+      "loss": 300,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 600 additional points on a correct answer but lose 300 on an incorrect one."
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis plant species, found in tropical mountain rainforests, has evolved a surprising relationship with a small mammal. Rather than digesting the animal as prey, the plant offers it a sugary secretion as food, and in exchange receives the animal's droppings, which supply the plant with much-needed nutrients. Over time, the plant's trapping structures have become shaped to fit the visiting creature comfortably while it feeds, functioning more like a feeding perch and toilet than a predatory trap.",
+      "choices": [
+        "Sarracenia purpurea",
+        "Drosera regia",
+        "Nepenthes lowii",
+        "Nepenthes rajah"
+      ],
+      "hint": "The correct answer is not a North American pitcher plant, and it is not a sundew species.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Nepenthes lowii",
+        "url": "https://en.wikipedia.org/wiki/Nepenthes_lowii"
+      },
+      "explanation": "Nepenthes lowii, a pitcher plant native to Borneo, has upper pitchers adapted to attract mountain tree shrews, which feed on nectar secreted from the lid while defecating into the pitcher, providing the plant with nitrogen-rich waste as a nutrient source."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article describes a hypothetical rail line that was never actually built, but was instead used on paper by a national railway operator as a notional route for calculating freight and fare charges between two towns that lacked a direct rail connection. The concept allowed the operator to apply consistent distance-based pricing even though goods and passengers had to travel by alternate means between the two points. This kind of administrative fiction was fairly common in rail networks that had gaps due to difficult terrain.",
+      "answer": "Oceania",
+      "hint": "This place is not in Africa, not in South America, and not in Antarctica.",
+      "article": {
+        "title": "Nelson–Blenheim notional railway",
+        "url": "https://en.wikipedia.org/wiki/Nelson%E2%80%93Blenheim_notional_railway"
+      },
+      "explanation": "The Nelson-Blenheim notional railway refers to a hypothetical rail link in New Zealand, used by New Zealand Railways for fare and freight calculation purposes between Nelson and Blenheim, which were never actually connected by rail."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Crungus explains how this bizarre monster face began as a single AI-generated image before exploding into an internet meme, complete with fan art and jokes about its supposed folklore origins. Which AI tool was used to generate the original Crungus image?",
+      "choices": [
+        "DALL-E",
+        "Artbreeder",
+        "Midjourney",
+        "Stable Diffusion"
+      ],
+      "hint": "It was not Midjourney or Stable Diffusion, as neither existed publicly when Crungus first appeared in 2020.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Crungus",
+        "url": "https://en.wikipedia.org/wiki/Crungus"
+      },
+      "explanation": "Crungus was created using Artbreeder, an AI program that blends images together, and the resulting monstrous face went viral as an internet meme."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "A small studio once bought the rights to a dreamlike, surreal anime and spliced it into new live action footage to create an entirely different post-apocalyptic thriller. Which of these is the real resulting film?",
+      "choices": [
+        "Beyond the Ashes",
+        "In the Aftermath",
+        "After the Silence",
+        "When the Sky Fell"
+      ],
+      "answerIndex": 1,
+      "hint": "The real title is not 'Beyond the Ashes' or 'When the Sky Fell,' those are invented titles with no connection to any actual anime remix.",
+      "article": {
+        "title": "In the Aftermath",
+        "url": "https://en.wikipedia.org/wiki/In_the_Aftermath"
+      },
+      "explanation": "In the Aftermath is a 1988 film that combined new live-action scenes with footage from the surrealist anime Angel's Egg to create a post-apocalyptic story."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis entry concerns a messianic figure venerated by a religious movement on a South Pacific island. Followers believe this figure, sometimes described as a spirit or ancestral being associated with a nearby volcano, will one day return bringing great wealth and modern goods to his followers. The movement emerged in the mid 20th century after islanders observed foreign military forces arriving with abundant supplies, and it incorporates imagery such as flags, uniforms, and marching drills into its rituals. Annual celebrations are still held in his honor, and the movement remains an example of a broader category of belief systems that anticipate the delivery of material prosperity through supernatural or symbolic means.",
+      "choices": [
+        "Ned Ludd",
+        "John Frum",
+        "Prester John",
+        "Sabbatai Zevi"
+      ],
+      "hint": "The correct answer is not a figure from European folklore tied to machine-breaking, nor a 17th century Jewish mystic who claimed to be a messiah.",
+      "answerIndex": 1,
+      "article": {
+        "title": "John Frum",
+        "url": "https://en.wikipedia.org/wiki/John_Frum"
+      },
+      "explanation": "John Frum is the central figure of a cargo cult on the island of Tanna in Vanuatu, where followers believe he will return with cargo and prosperity. The movement arose after WWII when American troops brought large amounts of supplies to the region."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a 1993 essay by a prominent science fiction author, published in a technology and culture magazine, recounting his visit to a highly orderly, meticulously clean, and tightly regulated Southeast Asian city-state. The piece became widely cited for its vivid, memorable phrase capturing the mix of gleaming modernity and strict social control he observed there, and it has since been referenced in discussions about surveillance, urban planning, and authoritarian governance.",
+      "choices": [
+        "Utopia with a Curfew",
+        "Wonderland with a Whip",
+        "Disneyland with the Death Penalty",
+        "Paradise with an Iron Fist"
+      ],
+      "hint": "The actual phrase does not reference a curfew or a whip.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Disneyland with the Death Penalty",
+        "url": "https://en.wikipedia.org/wiki/Disneyland_with_the_Death_Penalty"
+      },
+      "explanation": "The article describes William Gibson's 1993 Wired essay about Singapore, titled 'Disneyland with the Death Penalty,' which depicted the country as sanitized, efficient, and authoritarian."
+    },
+    {
+      "id": "q7",
+      "type": "continent",
+      "prompt": "The Wikipedia article \"Cat Girl Manor\" describes a shared residence that became known after it was revealed several young women living there were secretly working as online livestream broadcasters, performing for paying viewers under cutesy on-screen personas. The story drew widespread media attention after neighbors and landlords discovered the true nature of the operation, exposing how many people were involved and how much money the venture generated. It became a notable example of the booming and controversial live-streaming industry in the region.",
+      "answer": "Asia",
+      "hint": "This location is not in Africa, not in Europe, and not in North America.",
+      "article": {
+        "title": "Cat Girl Manor",
+        "url": "https://en.wikipedia.org/wiki/Cat_Girl_Manor"
+      },
+      "explanation": "Cat Girl Manor refers to a residence in China that became infamous after it was revealed to be a hub for livestream broadcasters, placing it in Asia."
+    },
+    {
+      "id": "q8",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis geopark is famous for its dramatic rainbow-colored rock formations, where layers of red, orange, yellow and green sandstone were sculpted over millions of years by mineral deposits and erosion. The site has become a major tourist attraction, drawing visitors eager to photograph the strikingly banded cliffs and hills at sunrise and sunset. It was granted national geopark status to help protect and showcase its unique geological landscape.",
+      "answer": "Asia",
+      "hint": "This landform is not found in Africa, Europe, or North America.",
+      "article": {
+        "title": "Zhangye National Geopark",
+        "url": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark"
+      },
+      "explanation": "Zhangye National Geopark is located in Gansu Province, China, in Asia, and is renowned for its colorful Danxia landform rock formations."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article covers a brief historical conflict between two neighboring powers that broke out after a minor dispute escalated unexpectedly. The incident that sparked the fighting involved a dispute over livestock, which gave the conflict its memorable and somewhat comical name. Despite the trivial origin, the episode led to a short period of military mobilization and skirmishes before being resolved. The event is often cited as an example of how small, seemingly unimportant disputes can escalate into armed confrontations between states.",
+      "choices": [
+        "War of the Donkey",
+        "War of the Golden Stool",
+        "War of Jenkins' Ear",
+        "Pig War"
+      ],
+      "hint": "The answer is not the conflict involving a British sea captain's severed body part, nor the one tied to a ceremonial African throne.",
+      "answerIndex": 0,
+      "article": {
+        "title": "War of the Donkey",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Donkey"
+      },
+      "explanation": "The War of the Donkey was a brief conflict whose unusual name stemmed from a dispute over a donkey that escalated into armed confrontation between the parties involved."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Battle of Castle Itter\" describes an unusual WWII battle in which American and German soldiers teamed up to defend a medieval castle against SS forces. One of the high-profile French prisoners held there was a famous tennis champion who slipped out during the fighting and dashed through gunfire to find reinforcements. Who was this tennis star turned wartime messenger?",
+      "choices": [
+        "René Lacoste",
+        "Jean Borotra",
+        "Henri Cochet",
+        "Jacques Brugnon"
+      ],
+      "hint": "It was not Lacoste or Cochet, two of his famous rivals from French tennis's 'Four Musketeers' who were not imprisoned at the castle.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Battle of Castle Itter",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Castle_Itter"
+      },
+      "explanation": "Jean Borotra, a former Wimbledon champion and one of France's 'Four Musketeers' of tennis, was among the VIP prisoners at Castle Itter. During the battle, he climbed out and ran through enemy fire to help bring reinforcements."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
