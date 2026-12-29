@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-29",
+  "title": "Puzzle No. 125",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.4,
+      "description": "Skip the current question while still earning 0.4x the points"
+    },
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card2",
+      "gain": 850,
+      "loss": 800,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 850 additional points on a correct answer but lose 800 on an incorrect one."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    },
+    {
+      "id": "card5",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual place known for a former embankment that once housed sex workers, and where a local festival features a tailor walking across a river to test if it has frozen solid?",
+      "choices": [
+        "Flinkenberg",
+        "Punkendeich",
+        "Dorrensfeld",
+        "Wassingholt"
+      ],
+      "answerIndex": 1,
+      "hint": "The correct answer is not Flinkenberg or Dorrensfeld.",
+      "article": {
+        "title": "Punkendeich",
+        "url": "https://en.wikipedia.org/wiki/Punkendeich"
+      },
+      "explanation": "Punkendeich is a former dyke in Germany once associated with prostitution, now known for a festival where a tailor crosses the river to check if it is frozen."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"KRDK-TV mast\" covers a broadcast structure in North Dakota that soars to an immense height, ranking among the very tallest man-made structures on Earth. Around what overall global rank in height does this structure hold among all structures in the world?",
+      "choices": [
+        "Third",
+        "Fifth",
+        "Seventh",
+        "Twelfth"
+      ],
+      "hint": "It is neither the third-tallest nor the twelfth-tallest structure in the world.",
+      "answerIndex": 2,
+      "article": {
+        "title": "KRDK-TV mast",
+        "url": "https://en.wikipedia.org/wiki/KRDK-TV_mast"
+      },
+      "explanation": "The KRDK-TV mast stands at 2,060 ft (627.8 m), making it the seventh-tallest structure in the world."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a hypothetical celestial body that 19th-century astronomers proposed to explain small irregularities in the orbit of a planet close to the Sun. A respected scientist calculated that an unseen object orbiting even closer to the Sun could account for the discrepancy, and several observers reported sightings of it over the following decades. The idea was eventually abandoned after a new theory of gravity provided a full explanation for the orbital anomaly without requiring any additional body.",
+      "choices": [
+        "Tyche",
+        "Nibiru",
+        "Vulcan",
+        "Theia"
+      ],
+      "hint": "The correct answer is not the name associated with a modern dwarf-planet-hunting hypothesis, nor the body sometimes linked to ancient alien or doomsday claims.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Vulcan (hypothetical planet)",
+        "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+      },
+      "explanation": "The article describes Vulcan, a hypothetical planet once thought to orbit between Mercury and the Sun to explain anomalies in Mercury's perihelion precession. The idea was discarded after Einstein's general theory of relativity accounted for the discrepancy without needing an extra planet."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a self-titled studio album by a rock band, released years after the band had already built a career under other album titles. Although they had released several earlier records with different names, they chose to name this one after themselves, a decision usually associated with a debut release. The record marked a return to the band's earlier, more guitar-driven sound after a previous album had experimented with lush orchestral and electronic textures. It was produced by someone better known for his work in electronic and dance music, an unusual pairing given the band's typical style.",
+      "choices": [
+        "Metallica",
+        "Embrace",
+        "Weezer",
+        "Blur"
+      ],
+      "hint": "The band in question is British, not American, which rules out two of the choices.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Embrace (English band Embrace album)",
+        "url": "https://en.wikipedia.org/wiki/Embrace_(English_band_Embrace_album)"
+      },
+      "explanation": "The album is 'Embrace' (2014), the fifth studio album by the English band Embrace. Despite not being a debut release, it was self-titled and produced by Youth, known for electronic and ambient work, marking a shift back to a guitar-driven sound after the more orchestral 'Out of Nothing'."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Four Pests campaign\" covers a nationwide Chinese effort that targeted four specific creatures for extermination. After realizing one of the targeted species was ecologically vital and its removal was backfiring, officials swapped it out for a different pest in 1960. Which pest was brought in to replace it on the official list?",
+      "choices": [
+        "Cockroaches",
+        "Bed bugs",
+        "Locusts",
+        "Moths"
+      ],
+      "hint": "It's not locusts or moths, those were problems caused by the original campaign, not additions to it.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Four Pests campaign",
+        "url": "https://en.wikipedia.org/wiki/Four_Pests_campaign"
+      },
+      "explanation": "After the mass killing of sparrows led to crop-destroying insect outbreaks, officials replaced sparrows with bed bugs as the fourth targeted pest starting in 1960."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which of the following is a real unusual Wikipedia article about a strange blob-like creature that some in a certain country have nicknamed \"The One Who Waits\"?",
+      "choices": [
+        "Tenebris anguiforma",
+        "Homunculus loxodontus",
+        "Vermiculus obscurus",
+        "Lemurius paradoxus"
+      ],
+      "answerIndex": 1,
+      "hint": "The real article's name does not contain the roots 'angui-' (snake-like) or 'vermi-' (worm-like), since the creature is not described as snake or worm shaped.",
+      "article": {
+        "title": "Homunculus loxodontus",
+        "url": "https://en.wikipedia.org/wiki/Homunculus_loxodontus"
+      },
+      "explanation": "Homunculus loxodontus is a Wikipedia article describing a mysterious blob-like creature known in Russian folklore as 'The One Who Waits.'"
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "This entry describes a piece of Australian folklore about a dangerous, oversized version of a familiar native animal. According to the legend, this creature lurks in trees and pounces on unsuspecting people walking below. The tale is often told to tourists as a prank or warning, and has occasionally appeared in official materials, including tourism campaigns and some scientific publications, as an example of uniquely Australian humor.",
+      "choices": [
+        "Bunyip",
+        "Hoop Snake",
+        "Drop Bear",
+        "Yowie"
+      ],
+      "hint": "The creature in question is not described as living in water or swamps, and it is not a giant ape-like humanoid figure.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Drop bear",
+        "url": "https://en.wikipedia.org/wiki/Drop_bear"
+      },
+      "explanation": "The article describes the 'drop bear,' a fictional, carnivorous, oversized koala-like creature in Australian folklore said to attack by dropping from trees. It is commonly used to scare tourists and has become a popular piece of Australian cultural humor."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "This American man from the 20th century became known for keeping an extraordinarily detailed personal record of his daily life, logging his activities in five minute intervals for decades. The resulting body of writing grew to tens of millions of words and is considered among the longest of its kind ever produced by a single person. After his death, portions of this massive collection were donated to a university archive, though much of it remains unpublished due to its sheer volume.",
+      "choices": [
+        "Samuel Pepys",
+        "Robert Shields",
+        "Anaïs Nin",
+        "Andy Warhol"
+      ],
+      "hint": "The correct answer is not a famous 17th century naval administrator, nor a well known author celebrated for literary erotic journals.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Robert Shields (diarist)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Shields_(diarist)"
+      },
+      "explanation": "Robert Shields was an American teacher who kept a diary recording his life in five minute increments, producing an estimated 37.5 million words, making it one of the longest diaries ever written."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a French satirical newspaper with a very unusual publication schedule: it is printed only once every four years, tied to a rare calendar occurrence. Despite appearing so infrequently, each edition sells out quickly, and back issues have become sought-after collector's items. The publication has built a loyal following precisely because of its rarity, and its release is treated as something of a cultural event among fans.",
+      "choices": [
+        "Le Bulletin Occasionnel",
+        "La Bougie du Sapeur",
+        "La Revue du Quatrième An",
+        "Le Petit Almanach Rare"
+      ],
+      "hint": "The correct answer is not a general-interest 'bulletin' or an 'almanac'.",
+      "answerIndex": 1,
+      "article": {
+        "title": "La Bougie du Sapeur",
+        "url": "https://en.wikipedia.org/wiki/La_Bougie_du_Sapeur"
+      },
+      "explanation": "La Bougie du Sapeur is a French satirical newspaper published only on February 29, meaning it appears just once every four years during a leap year."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis Wikipedia article describes a food product concept centered on removing a key structural element from a common food item before it is sold or served, making it easier and safer to eat. The idea has been referenced in online discussions and humor about food preparation and marketing, with some comparing it to similar viral food-related jokes that spread across the internet.",
+      "choices": [
+        "Skinless chicken",
+        "Pitted olives",
+        "Boneless Fish",
+        "Seedless grapes"
+      ],
+      "hint": "The correct answer is not a fruit and does not involve removing skin from poultry.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Boneless Fish",
+        "url": "https://en.wikipedia.org/wiki/Boneless_Fish"
+      },
+      "explanation": "The article 'Boneless Fish' refers to the internet meme/joke concept of fish sold without bones, inspired by similar viral food jokes like 'boneless pizza,' highlighting internet humor about food branding and consumer convenience."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
