@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-30",
+  "title": "Puzzle No. 126",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 1,
+      "description": "Skip the current question while still earning 1x the points"
+    },
+    {
+      "id": "card2",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.4,
+      "description": "Skip the current question while still earning 0.4x the points"
+    },
+    {
+      "id": "card5",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card4",
+      "gain": 550,
+      "loss": 950,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 550 additional points on a correct answer but lose 950 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "This is a short propaganda film released in 1941, during a major wartime conflict. It was produced by a government information ministry using existing footage of a well-known dictator. The footage was manipulated for comic effect, aiming to mock the dictator's public image as part of a broader campaign to counter enemy propaganda with satire.",
+      "choices": [
+        "A film splicing footage of a dictator to make him appear to dance to a popular tune",
+        "A film overdubbing a dictator's speeches with comedic sound effects",
+        "A documentary analyzing the editing techniques used in enemy propaganda films",
+        "A satirical cartoon depicting a dictator as a clumsy circus performer"
+      ],
+      "hint": "The correct answer is not an analytical documentary, and it does not involve newly created animated artwork.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Schichlegruber Doing the Lambeth Walk",
+        "url": "https://en.wikipedia.org/wiki/Schichlegruber_Doing_the_Lambeth_Walk"
+      },
+      "explanation": "The article describes a 1941 British propaganda short film that re-edited footage of Adolf Hitler from Nazi documentaries, synchronizing his movements to the song 'The Lambeth Walk' to mock him as part of wartime satire."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a 1966 United States Supreme Court decision that addressed whether a work of literature could be banned as obscene. The case involved a novel originally published in the 18th century that had long been the subject of legal battles over its content. The Court's plurality opinion established a three part test requiring that, among other things, a work be utterly without redeeming social value before it could be suppressed. The ruling effectively made it more difficult for states to ban literary works going forward and is considered an important moment in the loosening of censorship standards in the United States.",
+      "choices": [
+        "Roth v. United States",
+        "Memoirs v. Massachusetts",
+        "Miller v. California",
+        "Ginzburg v. United States"
+      ],
+      "hint": "The correct case is not the one named after a magazine publisher, and it is not the 1973 decision that replaced the earlier test with a new standard for obscenity.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Memoirs v. Massachusetts",
+        "url": "https://en.wikipedia.org/wiki/Memoirs_v._Massachusetts"
+      },
+      "explanation": "The article describes Memoirs v. Massachusetts (1966), a Supreme Court case concerning the novel Fanny Hill (Memoirs of a Woman of Pleasure), which established a three-pronged test for obscenity and made it harder to ban literary works."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Poop emoji\" covers the cheerful cartoon pile of feces used worldwide in texts and social media. In 2016, one major tech company redesigned the symbol to look more like a smiling soft-serve ice cream swirl instead of the classic coiled shape, sparking such an uproar that the company reverted the design. Which company made this unpopular redesign?",
+      "choices": [
+        "Apple",
+        "Google",
+        "Samsung",
+        "Microsoft"
+      ],
+      "hint": "It wasn't the company known for the iPhone, and it wasn't Microsoft.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Poop emoji",
+        "url": "https://en.wikipedia.org/wiki/Poop_emoji"
+      },
+      "explanation": "Google's 2016 Android redesign depicted the poop emoji as a swirly, smiling soft-serve ice cream shape, which fans disliked, prompting Google to later revert to the traditional coiled design."
+    },
+    {
+      "id": "q4",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThe Wikipedia article \"Big Blue Bug\" describes a giant sculpture of an insect, measuring nearly 60 feet long, perched atop the roof of a pest control company's headquarters. It has become a beloved roadside landmark visible from a major highway, often dressed up in costumes for holidays and local sports celebrations.",
+      "answer": "North America",
+      "hint": "This landmark is not found in Africa, Asia, or Antarctica.",
+      "article": {
+        "title": "Big Blue Bug",
+        "url": "https://en.wikipedia.org/wiki/Big_Blue_Bug"
+      },
+      "explanation": "The Big Blue Bug is a giant termite sculpture located in Providence, Rhode Island, in the United States, which is in North America."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Ich bin ein Berliner\" explains that a popular legend claims President Kennedy embarrassed himself in front of a German crowd by comparing himself to a filled pastry instead of a city's resident. The article notes that this legend falls apart because in the very city where he gave the speech, that pastry is actually known by a completely different name. What is that name?",
+      "choices": [
+        "Krapfen",
+        "Pfannkuchen",
+        "Berliner",
+        "Kreppel"
+      ],
+      "hint": "It's not the word used for the pastry in Berlin's speech-related nickname, and it's not the word used in the Rhineland.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Ich bin ein Berliner",
+        "url": "https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner"
+      },
+      "explanation": "The article notes that while the jelly-filled pastry is called a 'Berliner' in many parts of Germany, in Berlin itself it is traditionally called a 'Pfannkuchen,' which undermines the popular myth that Kennedy's audience would have laughed at him calling himself a doughnut."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Ziona\" covers an Indian man from Mizoram who led a religious sect and fathered the world's largest living family, with dozens of wives and children all sharing one home. How many rooms did his enormous family house reportedly have?",
+      "choices": [
+        "120",
+        "50",
+        "100",
+        "75"
+      ],
+      "hint": "It's not the highest or the lowest number listed.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ziona",
+        "url": "https://en.wikipedia.org/wiki/Ziona"
+      },
+      "explanation": "Ziona Chana's family lived together in a massive four-story house with around 100 rooms in Baktawng village, Mizoram."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis concept refers to a brief, distinctive audio signal used to represent a specific object, action, or event, functioning as an auditory counterpart to a visual symbol. Such signals are commonly used in computing and interface design to alert users or convey information without requiring them to look at a screen, drawing on the idea that sound can carry meaning in the same way a small picture or symbol does.",
+      "choices": [
+        "Earcon",
+        "Ringtone",
+        "Jingle",
+        "Chiptune"
+      ],
+      "hint": "The correct answer is not a short musical phrase used in advertising, nor is it a style of music made using sound chips from old computers or game consoles.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Sound icon",
+        "url": "https://en.wikipedia.org/wiki/Sound_icon"
+      },
+      "explanation": "A sound icon, also called an earcon, is a short, distinctive sound used to represent an object, action, or event, especially in user interfaces, functioning like an auditory version of a visual icon."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "Jim Bakker, the televangelist who was later convicted of fraud, built a sprawling Christian-themed resort and amusement park in the 1970s and 80s that at its peak reportedly drew crowds rivaling those of Disneyland. What was this theme park called?",
+      "choices": [
+        "Holy Land Experience",
+        "Heritage USA",
+        "Faith Village",
+        "The Promised Land Park"
+      ],
+      "hint": "It was not 'Faith Village' or 'The Promised Land Park', those are made-up names, not the real one from the article.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Jim Bakker",
+        "url": "https://en.wikipedia.org/wiki/Jim_Bakker"
+      },
+      "explanation": "Jim Bakker founded Heritage USA, a Christian theme park and resort in South Carolina that became one of the most visited theme parks in the United States before his fraud conviction led to its closure."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "This article examines a popular but linguistically flawed claim about how a certain foreign-language term is constructed, suggesting it combines two contrasting concepts. The notion has been repeated by prominent public figures and is widely cited in business and motivational contexts, despite being considered a misconception by language experts, who say it relies on a misunderstanding of how meaning is built from parts of words in that language.",
+      "choices": [
+        "The etymology of the English word 'nice'",
+        "The supposed meaning of a Japanese term for 'leadership'",
+        "A popular misconception about a Chinese term for 'crisis'",
+        "A debated origin story for the French word 'entrepreneur'"
+      ],
+      "hint": "The term in question is not from a European language.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Chinese word for \"crisis\"",
+        "url": "https://en.wikipedia.org/wiki/Chinese_word_for_crisis"
+      },
+      "explanation": "The article discusses the widely circulated but false claim that the Chinese word for 'crisis' (weiji) is composed of characters meaning 'danger' and 'opportunity.' This folk etymology was popularized by John F. Kennedy and others, but linguists have debunked it as a misunderstanding of Chinese character composition."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "From the world's most artistically-tailed donkey to poetic titles about the sky and sea, Wikipedia hosts all sorts of unusual articles. Which of the following is a real one tied to a romantic tune?",
+      "choices": [
+        "Et le vent chanta sur les collines de Provence",
+        "Et la lune s'éveilla sur la Méditerranée",
+        "Et le soleil s'endormit sur l'Adriatique",
+        "Et les étoiles dansèrent sur la Seine"
+      ],
+      "answerIndex": 2,
+      "hint": "The real title refers to a sea, not a river or a range of hills, so you can rule out the ones mentioning the Seine and Provence's hills.",
+      "article": {
+        "title": "Et le soleil s'endormit sur l'Adriatique",
+        "url": "https://en.wikipedia.org/wiki/Et_le_soleil_s%27endormit_sur_l%27Adriatique"
+      },
+      "explanation": "It is a French song, recorded by singer Dalida, that paints a romantic image of the sun setting over the Adriatic Sea."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
