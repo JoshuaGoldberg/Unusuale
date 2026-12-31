@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-31",
+  "title": "Puzzle No. 127",
+  "cards": [
+    {
+      "id": "card1",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 3.8,
+      "description": "Add a 3.8x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card5",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card2",
+      "gain": 400,
+      "loss": 950,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 400 additional points on a correct answer but lose 950 on an incorrect one."
+    },
+    {
+      "id": "card3",
+      "gain": 500,
+      "loss": 1300,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 500 additional points on a correct answer but lose 1300 on an incorrect one."
+    },
+    {
+      "id": "card4",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "In 1969, a magazine published a satirical review describing a secret recording supposedly made by several famous rock musicians working together under a mysterious new group name. The review was intended as a joke poking fun at persistent rumors of supergroup collaborations at the time. However, many readers took it seriously and demanded to find the record in stores. In response, a different group of musicians recorded and released an actual album under the fictitious band's name, which went on to sell surprisingly well and even receive serious reviews, despite having started purely as a hoax.",
+      "choices": [
+        "Klaatu",
+        "Spinal Tap",
+        "The Masked Marauders",
+        "The Rutles"
+      ],
+      "hint": "The correct answer was not a band rumored to secretly be a reunited legendary group, and it was not invented for a theatrical mockumentary film.",
+      "answerIndex": 2,
+      "article": {
+        "title": "The Masked Marauders",
+        "url": "https://en.wikipedia.org/wiki/The_Masked_Marauders"
+      },
+      "explanation": "The article describes The Masked Marauders, a hoax rock supergroup invented by Rolling Stone critic Greil Marcus in 1969 as satire of supergroup rumors. The joke was taken seriously by readers, leading to an actual album being recorded and released under the fictitious name, which unexpectedly sold well."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "Which article does the following describe?\n\nThis entry catalogs a variety of unconventional formats and gimmicks used throughout the history of analog audio playback media. It covers oddities such as items shaped like unexpected objects, items cut with multiple interlocking grooves so that different listeners might hear different content depending on where the needle lands, flexible thin plastic items meant to be inexpensive or disposable, and items featuring printed images embedded directly into the playing surface.",
+      "choices": [
+        "Non-standard vinyl record formats",
+        "Novelty formats in sound recording history",
+        "Unusual types of gramophone records",
+        "Experimental audio disc technologies"
+      ],
+      "hint": "The real title avoids casual words like 'novelty' or 'experimental' it instead uses a more formal, old-fashioned term for the playback device itself along with the plural word for the discs it describes.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Unusual types of gramophone records",
+        "url": "https://en.wikipedia.org/wiki/Unusual_types_of_gramophone_records"
+      },
+      "explanation": "The article 'Unusual types of gramophone records' documents oddities in record production, including picture discs, flexi-discs, multi-groove records, oddly shaped discs, and other novelty formats that deviate from standard vinyl records."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Jamaican Maroon Creole is a secretive ritual language spoken by descendants of enslaved Africans who escaped plantations and formed independent communities in Jamaica's mountains. It is used by practitioners to summon and communicate with ancestral spirits during trance ceremonies. Most of this language's vocabulary traces back to which West African language?",
+      "choices": [
+        "Yoruba",
+        "Akan",
+        "Wolof",
+        "Fon"
+      ],
+      "hint": "It's not the language mainly spoken in Nigeria, and it's not the language primarily associated with Senegal.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Jamaican Maroon Creole",
+        "url": "https://en.wikipedia.org/wiki/Jamaican_Maroon_Creole"
+      },
+      "explanation": "The ritual language draws much of its vocabulary from Akan, a language from present-day Ghana, reflecting the heritage of many Jamaican Maroons' ancestors."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article discusses a category of positive integers defined by the smallest value that can be written as the sum of two positive cube numbers in a certain number of distinct ways. The concept is famously linked to an anecdote in which a mathematician visiting a sick colleague in a hospital remarked that the number of the vehicle he arrived in seemed rather dull, only for the ailing genius to reply that it was actually quite interesting mathematically. The article lists several of these special numbers and how they were calculated or confirmed, some using early computer searches.",
+      "choices": [
+        "Perfect numbers",
+        "Narcissistic numbers",
+        "Taxicab numbers",
+        "Happy numbers"
+      ],
+      "hint": "The correct answer is not about numbers equal to the sum of their own divisors, and it is not about numbers that eventually reduce to 1 through a specific digit-based process.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Taxicab number",
+        "url": "https://en.wikipedia.org/wiki/Taxicab_number"
+      },
+      "explanation": "The article describes taxicab numbers, the smallest numbers expressible as the sum of two positive cubes in n distinct ways, famously tied to the Hardy-Ramanujan anecdote about the number 1729."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis term refers to a blended form of speech that mixes vocabulary and grammar from two different languages. It is especially notable for being used informally by space crew members from two different nations working together aboard a shared space station, where they often switch between languages mid-sentence to communicate efficiently. The term is also applied more broadly to describe the speech patterns of bilingual immigrant communities who blend their native tongue with the language of their adopted country.",
+      "choices": [
+        "Franglais",
+        "Denglisch",
+        "Spanglish",
+        "Runglish"
+      ],
+      "hint": "The two languages involved are not French and English, and they are not German and English.",
+      "answerIndex": 3,
+      "article": {
+        "title": "Runglish",
+        "url": "https://en.wikipedia.org/wiki/Runglish"
+      },
+      "explanation": "The article describes Runglish, a blend of Russian and English used both aboard the International Space Station by Russian and American crew members and among bilingual Russian-English speaking communities."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis is a 2002 video game built from a modified version of an existing shooter engine. The player controls a militant character making their way through various city environments, including a transit system and a residential area, encountering different groups of people during the journey. The game culminates in a confrontation with a well-known political figure. It was widely condemned by watchdog groups and media outlets as an explicit piece of propaganda rather than conventional entertainment, remaining a notorious example of extremist material disguised as a game.",
+      "choices": [
+        "Postal 2",
+        "Hatred",
+        "Ethnic Cleansing",
+        "RapeLay"
+      ],
+      "hint": "The correct game was distributed by a music label tied to an extremist political movement, not an independent game studio. It is not the title focused on sexual content, and not the one that sparked mainstream backlash in the 2010s over graphic urban violence unrelated to race or religion.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ethnic Cleansing (video game)",
+        "url": "https://en.wikipedia.org/wiki/Ethnic_Cleansing_(video_game)"
+      },
+      "explanation": "The article describes 'Ethnic Cleansing', a 2002 first-person shooter released by Resistance Records, a label tied to the white nationalist group National Alliance. Players fight through a subway and ghetto killing racial and ethnic minorities, ending in a battle with a character resembling Ariel Sharon. It is widely regarded as a piece of neo-Nazi propaganda rather than a legitimate game."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "Which of the following is a real former enclave that became notorious for extreme overcrowding and lack of government oversight before being demolished and replaced by a public park?",
+      "choices": [
+        "The Pudong Shanty Blocks",
+        "Kowloon Walled City",
+        "The Manila Floating Quarter",
+        "The Shibuya Underground Market"
+      ],
+      "answerIndex": 1,
+      "hint": "The real place was not located in mainland China, and it was not primarily known as an underground market.",
+      "article": {
+        "title": "Kowloon Walled City",
+        "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+      },
+      "explanation": "Kowloon Walled City was a densely packed, largely self-governed settlement in Hong Kong that was torn down in the early 1990s and turned into a public park."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "This article discusses the presence of faith in an extremely remote and sparsely populated environment, with no permanent civilian residents, only rotating personnel such as scientists or support staff. Despite extreme isolation and a harsh climate, several research outposts have built small chapels and shrines representing different Christian denominations, and occasional religious services are held for the staff stationed there, especially around major holidays. The article also notes the challenges of maintaining regular worship due to the transient population and severe weather conditions.",
+      "choices": [
+        "Religion in the deep sea",
+        "Religion in Antarctica",
+        "Religion in the Sahara",
+        "Religion in the Arctic Circle"
+      ],
+      "hint": "The correct answer is not about an underwater environment or a hot desert region; it concerns one of Earth's coldest and most sparsely populated landmasses.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Religion in Antarctica",
+        "url": "https://en.wikipedia.org/wiki/Religion_in_Antarctica"
+      },
+      "explanation": "The article describes religious life in Antarctica, where small chapels built by various national research stations serve the scientists and support staff who temporarily live there, despite the continent having no permanent population."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "Worm charming, the Wikipedia article about a quirky countryside pastime, describes a clever trick for luring earthworms up from the soil without any digging. Charmers vibrate the ground by driving a fork or stick into it, a method thought to mimic the arrival of a particular underground predator. Which creature are the worms believed to be fleeing from when they rise to the surface?",
+      "choices": [
+        "Snakes",
+        "Moles",
+        "Badgers",
+        "Foxes"
+      ],
+      "hint": "It's not snakes or foxes, those don't dig underground tunnels the way the real answer does.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Worm charming",
+        "url": "https://en.wikipedia.org/wiki/Worm_charming"
+      },
+      "explanation": "The vibrations created during worm charming are thought to mimic the digging of moles, prompting earthworms to surface to escape what they perceive as an approaching predator."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "When mapmakers draw international boundaries, a straight line on paper does not always make sense on the ground. Which of the following is a real place created by exactly this kind of mapping quirk?",
+      "choices": [
+        "Boundary Creek, Montana",
+        "Point Roberts, Washington",
+        "North Point, Vermont",
+        "Angle Harbor, Minnesota"
+      ],
+      "answerIndex": 1,
+      "hint": "It is not in Montana or Vermont; those two names were invented for this quiz.",
+      "article": {
+        "title": "Point Roberts, Washington",
+        "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
+      },
+      "explanation": "Point Roberts is a small U.S. exclave on a peninsula south of the 49th parallel that can only be reached by land through Canada, the result of the straight boundary line drawn between the United States and British North America."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
