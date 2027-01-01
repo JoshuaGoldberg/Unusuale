@@ -1,0 +1,223 @@
+{
+  "date": "2027-01-01",
+  "title": "Puzzle No. 128",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "multiplier",
+      "name": "Featured Article",
+      "multiplier": 2.6,
+      "description": "Add a 2.6x multiplier to the number of points earned for this question."
+    },
+    {
+      "id": "card1",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.6,
+      "description": "Skip the current question while still earning 0.6x the points"
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card5",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card2",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "In the early 19th century, a disgruntled former employee broke into the burial vault of a deceased American statesman at a private estate, intending to steal a particular body part as a grim trophy or for potential ransom. However, due to the layout of the vault and the presence of multiple family members interred there, the intruder may have taken the wrong remains entirely. The perpetrator was eventually caught, and the incident sparked public outrage and led to increased security measures at the tomb.",
+      "choices": [
+        "Theft of Oliver Cromwell's skull",
+        "Attempted theft of Abraham Lincoln's corpse",
+        "Attempted theft of George Washington's skull",
+        "Grave robbery at Napoleon's tomb"
+      ],
+      "hint": "This incident occurred in the United States, not in Europe.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Attempted theft of George Washington's skull",
+        "url": "https://en.wikipedia.org/wiki/Attempted_theft_of_George_Washington%27s_skull"
+      },
+      "explanation": "The article describes a 19th-century incident at Mount Vernon in which a former estate worker broke into the Washington family tomb intending to steal George Washington's skull, but due to confusion over which remains were which, he may have instead taken a skull belonging to another family member. He was later apprehended and prosecuted."
+    },
+    {
+      "id": "q2",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis Wikipedia article covers a planned linear city that is designed to stretch about 170 kilometers in a straight line while being only 200 meters wide, with no cars, streets, or carbon emissions planned for its residents. Its mirrored exterior facade is meant to blend into the surrounding landscape, and the project has drawn both fascination and skepticism over its feasibility and enormous cost. Construction began in the 2020s as part of a larger futuristic development initiative.",
+      "answer": "Asia",
+      "hint": "The city is not planned in the Americas, Europe, or Oceania.",
+      "article": {
+        "title": "The Line, Saudi Arabia",
+        "url": "https://en.wikipedia.org/wiki/The_Line,_Saudi_Arabia"
+      },
+      "explanation": "The Line is a proposed linear smart city in Saudi Arabia, part of the NEOM megaproject, located in Asia."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Before December 2022, a surprisingly plain photograph held the record for the most-liked post on a major social media platform, beating out celebrities and influencers. What was the subject of that record-breaking photo?",
+      "choices": [
+        "A plain potato",
+        "A ketchup bottle",
+        "A single egg",
+        "A rubber duck"
+      ],
+      "answerIndex": 2,
+      "hint": "It's not something you'd dip fries in, and it's not a bath toy either.",
+      "article": {
+        "title": "Instagram egg",
+        "url": "https://en.wikipedia.org/wiki/Instagram_egg"
+      },
+      "explanation": "A simple photo of an egg unexpectedly became the most-liked post on Instagram, holding that record until December 2022."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "This is a directive issued by a U.S. president early in a term, establishing an official government policy that defines certain terms in a very specific way. It instructs federal agencies to apply this definition across documentation, facilities, and programs, and has been the subject of significant public debate and legal challenges regarding its effects on certain groups of citizens.",
+      "choices": [
+        "An executive order on federal recognition of biological sex",
+        "An executive order on immigration enforcement priorities",
+        "An executive order on federal workforce return-to-office policy",
+        "An executive order on energy independence and drilling permits"
+      ],
+      "hint": "The correct answer is not related to energy policy or immigration enforcement.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Executive Order 14168",
+        "url": "https://en.wikipedia.org/wiki/Executive_Order_14168"
+      },
+      "explanation": "Executive Order 14168, titled 'Defending Women from Gender Ideology Extremism and Restoring Biological Truth to the Federal Government,' was signed by President Trump in January 2025. It establishes federal policy recognizing only two sexes, male and female, defined in strictly biological terms, and directs agencies to apply this definition in official documents and policies."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which of these is a real politician whose unusual backstory includes impersonating someone else's identity, a stint performing in drag, and being removed from Congress without ever having a criminal record beforehand?",
+      "choices": [
+        "Marcus Whitfield",
+        "George Santos",
+        "Daniel Ferris",
+        "Victor Holloway"
+      ],
+      "answerIndex": 1,
+      "hint": "The real politician represented a district in New York, ruling out two of the other names here (Marcus Whitfield and Daniel Ferris) as the answer.",
+      "article": {
+        "title": "George Santos",
+        "url": "https://en.wikipedia.org/wiki/George_Santos"
+      },
+      "explanation": "George Santos was a New York Republican congressman known for fabricating much of his biography, who became the first member of Congress expelled without a prior criminal conviction or Confederate ties."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "Ravens of the Tower of London, the legendary birds whose presence is said to protect the Crown, are treated in one surprising way just like enlisted soldiers. According to the Wikipedia article, what can happen to a raven that misbehaves?",
+      "choices": [
+        "It can be court-martialed and confined to a cage for a week",
+        "It can be demoted in rank and denied special treats",
+        "It can be 'dismissed from service' and sent away from the Tower",
+        "It can be fined by having its food rations deducted"
+      ],
+      "hint": "The article does not mention any formal trial process or food-ration penalties for misbehaving ravens.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ravens of the Tower of London",
+        "url": "https://en.wikipedia.org/wiki/Ravens_of_the_Tower_of_London"
+      },
+      "explanation": "Ravens at the Tower are given military-style status, and a misbehaving raven can be formally 'dismissed from service,' as happened to a raven named George in 1986 after he attacked television aerials."
+    },
+    {
+      "id": "q7",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Lawsuits against supernatural beings\" notes that even when a plaintiff manages to file paperwork against a deity, that deity almost never appears in court to defend itself. One such case was filed not out of genuine grievance, but as a political protest against a proposed law that would have restricted frivolous lawsuits. Who filed this symbolic lawsuit against God?",
+      "choices": [
+        "Mircea Dumitru",
+        "Gerald Mayo",
+        "Ernie Chambers",
+        "Russell Tichenor"
+      ],
+      "hint": "It was not the Romanian prisoner who sued over unanswered prayers, nor the Pennsylvania man who blamed Satan for his misfortunes.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Lawsuits against supernatural beings",
+        "url": "https://en.wikipedia.org/wiki/Lawsuits_against_supernatural_beings"
+      },
+      "explanation": "Nebraska state senator Ernie Chambers filed a lawsuit against God in 2007 as a protest against frivolous lawsuit restrictions, arguing that if such suits were allowed against anyone, they should be allowed against God too. The case was dismissed, partly because God could not be properly served due to lacking a known address."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Andrew Johnson's drunken vice-presidential inaugural address\" describes the chaotic scene at the March 1865 inauguration, where the incoming vice president rambled on for far longer than planned after fortifying himself with whiskey. According to the article, who sat nearby and tried to get him to stop talking by tugging on his coattail?",
+      "choices": [
+        "Charles Sumner",
+        "Salmon Chase",
+        "Hannibal Hamlin",
+        "Abraham Lincoln"
+      ],
+      "hint": "It was not the sitting president, who was seated elsewhere, and not the chief justice, who was administering the oath at the time.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Andrew Johnson's drunken vice-presidential inaugural address",
+        "url": "https://en.wikipedia.org/wiki/Andrew_Johnson%27s_drunken_vice-presidential_inaugural_address"
+      },
+      "explanation": "Outgoing Vice President Hannibal Hamlin, seated next to Johnson on the podium, tugged at his coattail in an attempt to get him to stop his rambling speech."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "The Wikipedia article \"Lily Flagg\" describes a champion Jersey cow in Huntsville, Alabama whose extraordinary dairy output was so impressive that a whole neighborhood was later named after her. According to the article, roughly how many pounds of butter did she produce in a single year to set her record?",
+      "choices": [
+        "500 pounds",
+        "1,047 pounds",
+        "750 pounds",
+        "1,500 pounds"
+      ],
+      "hint": "It's not the smallest amount listed, and it's also not the largest amount listed.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Lily Flagg",
+        "url": "https://en.wikipedia.org/wiki/Lily_Flagg"
+      },
+      "explanation": "Lily Flagg, a Jersey cow owned in Huntsville, Alabama, set a record by producing 1,047 pounds of butter in one year, a feat celebrated so widely that a Huntsville neighborhood was later named Lily Flagg in her honor."
+    },
+    {
+      "id": "q10",
+      "type": "multiple",
+      "prompt": "This is a small island community that became internationally known after photos and videos of it spread online. The island has a tiny, aging human population, with only a handful of permanent residents remaining. It is far better known for another resident population that was originally brought to the island by its inhabitants and has since grown to vastly outnumber the humans living there. The island now draws visitors specifically hoping to catch a glimpse of this phenomenon.",
+      "choices": [
+        "A small Mediterranean island known for a large population of stray dogs that outnumber its residents",
+        "A remote Japanese island dominated by a large population of cats",
+        "A tiny Scottish isle famous for an overwhelming population of wild goats that outnumber residents",
+        "An Icelandic fishing settlement overrun by seabird colonies far outnumbering its few residents"
+      ],
+      "hint": "The correct answer is not the Mediterranean island known for stray dogs, nor the Icelandic settlement overrun by seabirds.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Aoshima, Ehime",
+        "url": "https://en.wikipedia.org/wiki/Aoshima,_Ehime"
+      },
+      "explanation": "The article describes Aoshima, a small island in Ehime Prefecture, Japan, famous as a 'cat island' where the feline population far outnumbers the few remaining elderly human residents, drawing tourists from around the world."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
