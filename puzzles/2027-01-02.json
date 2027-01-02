@@ -1,0 +1,211 @@
+{
+  "date": "2027-01-02",
+  "title": "Puzzle No. 129",
+  "cards": [
+    {
+      "id": "card3",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.5,
+      "description": "Skip the current question while still earning 0.5x the points"
+    },
+    {
+      "id": "card4",
+      "type": "skip",
+      "name": "Citation Needed",
+      "multiplier": 0.8,
+      "description": "Skip the current question while still earning 0.8x the points"
+    },
+    {
+      "id": "card2",
+      "gain": 500,
+      "loss": 550,
+      "type": "wager",
+      "name": "Good Article",
+      "description": "Earn 500 additional points on a correct answer but lose 550 on an incorrect one."
+    },
+    {
+      "id": "card1",
+      "type": "hint",
+      "name": "Fact Check",
+      "description": "Reveal the hint to the current question without any penalty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Ebenezer Place, Wick describes a tiny street in Scotland that holds a famous record for brevity, consisting of just one building frontage with a single address. In what year did Guinness World Records officially certify it as holding this record?",
+      "choices": [
+        "1985",
+        "1998",
+        "2006",
+        "2011"
+      ],
+      "hint": "It was not in the 1980s or the first decade after 2000's midpoint passed the 2010 mark; narrow it to the mid-2000s.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Ebenezer Place, Wick",
+        "url": "https://en.wikipedia.org/wiki/Ebenezer_Place,_Wick"
+      },
+      "explanation": "Guinness World Records officially recognized Ebenezer Place as the world's shortest street in 2006, measuring just 2.06 metres (6 ft 9 in)."
+    },
+    {
+      "id": "q2",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on Emojli describes a now-defunct social network where messages could be sent using only emoji, no text allowed, originally created as a joke riffing on the ultra-minimal messaging app Yo. When the founders finally pulled the plug on the service, what did they do with its underlying code?",
+      "choices": [
+        "Sold it to a rival messaging startup",
+        "Released it as open source on GitHub",
+        "Wiped it entirely from their servers",
+        "Donated it to a digital history museum"
+      ],
+      "hint": "It wasn't sold to a competitor, and it wasn't destroyed or handed over to a museum.",
+      "answerIndex": 1,
+      "article": {
+        "title": "Emojli",
+        "url": "https://en.wikipedia.org/wiki/Emojli"
+      },
+      "explanation": "When Emojli shut down due to running out of funding, its creators released the app's source code as open source rather than selling or destroying it."
+    },
+    {
+      "id": "q3",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis remote island, administered as an external territory of a much larger nation, sits isolated in the middle of an ocean far from its governing mainland. It is famous worldwide for an annual natural spectacle in which tens of millions of small land-dwelling crustaceans migrate across the island to reach the sea to spawn. The island's economy historically relied heavily on mining a mineral resource used in fertilizers, and in more recent history it has also become known for housing a controversial facility used to detain asylum seekers who arrive by boat.",
+      "choices": [
+        "Norfolk Island",
+        "Cocos (Keeling) Islands",
+        "Christmas Island",
+        "Easter Island"
+      ],
+      "hint": "The correct answer is not the island famous for giant stone statues, and it is not the one primarily known for a historical penal colony.",
+      "answerIndex": 2,
+      "article": {
+        "title": "Christmas Island",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+      },
+      "explanation": "The article describes Christmas Island, an Australian external territory in the Indian Ocean famous for its annual red crab migration, its history of phosphate mining, and its immigration detention centre."
+    },
+    {
+      "id": "q4",
+      "type": "multiple",
+      "prompt": "Maijishan Grottoes, the vast network of caves, stairways, and thousands of Buddhist sculptures carved into a cliff face in China starting in the 4th century, gets its name from the distinctive shape of the mountain itself. The name compares the peak to a common farm object. What does 'Maijishan' translate to in English?",
+      "choices": [
+        "Corn Husk",
+        "Wheat Stack",
+        "Rice Paddy",
+        "Cotton Bale"
+      ],
+      "hint": "It's not a flat field-like object (Rice Paddy) and not something wrapped in fiber (Cotton Bale).",
+      "answerIndex": 1,
+      "article": {
+        "title": "Maijishan Grottoes",
+        "url": "https://en.wikipedia.org/wiki/Maijishan_Grottoes"
+      },
+      "explanation": "Maijishan translates to 'Wheat Stack Mountain,' named for the mountain's resemblance to a stack of wheat."
+    },
+    {
+      "id": "q5",
+      "type": "multiple",
+      "prompt": "Which unusual article does the following describe?\n\nThis article is about a famous animal that was sent as a token of goodwill to a prominent figure in early 16th century Europe. It quickly became a celebrated presence at the court, inspiring poems, drawings, and satirical writings of the time. Its death just a few years after arriving was widely mourned, and a renowned painter was commissioned to create a memorial artwork in its honor.",
+      "choices": [
+        "A diplomatic gift elephant given to a Renaissance pope",
+        "A ceremonial lion kept in a medieval royal menagerie",
+        "A trained falcon presented to an Ottoman sultan",
+        "A performing bear exhibited in a European royal court"
+      ],
+      "hint": "The animal in question was neither a bird of prey nor a big cat known for hunting or ceremonial guarding duties.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Hanno (elephant)",
+        "url": "https://en.wikipedia.org/wiki/Hanno_(elephant)"
+      },
+      "explanation": "The article describes Hanno, a white elephant given by King Manuel I of Portugal to Pope Leo X in 1514. Hanno became a celebrated figure in Rome, inspiring artwork and satire, and his death in 1516 was commemorated with a fresco by Raphael."
+    },
+    {
+      "id": "q6",
+      "type": "multiple",
+      "prompt": "This Wikipedia article discusses garments worn across various cultures and eras that allow onlookers to glimpse what is normally hidden beneath clothing. It explores shifting social attitudes toward wearing such garments in public, as well as legal and decency controversies that have arisen as a result.",
+      "choices": [
+        "Toplessness",
+        "Pasties",
+        "See-through clothing",
+        "Wet T-shirt contest"
+      ],
+      "hint": "The correct answer is not about a specific type of small adhesive covering (pasties) or a competitive event involving water (wet T-shirt contest); it is about a broader category of clothing material.",
+      "answerIndex": 2,
+      "article": {
+        "title": "See-through clothing",
+        "url": "https://en.wikipedia.org/wiki/See-through_clothing"
+      },
+      "explanation": "The article describes see-through clothing, garments made from sheer or thin fabric that reveal the body or underwear beneath, along with its cultural history and legal implications."
+    },
+    {
+      "id": "q7",
+      "type": "continent",
+      "prompt": "The Diomede Islands are two small islands situated less than three miles apart within a narrow strait, yet they are divided by both an international boundary and the International Date Line, so that standing on one island and looking across to the other means looking into the following calendar day. The islands have no permanent bridge or ferry connecting them, and in the coldest months the strait between them can sometimes freeze solid enough to walk across.\n\nWhere is the topic of this unusual article located?",
+      "answer": "North America",
+      "hint": "This location is not in Africa, Europe, or South America.",
+      "article": {
+        "title": "Diomede Islands",
+        "url": "https://en.wikipedia.org/wiki/Diomede_Islands"
+      },
+      "explanation": "The Diomede Islands consist of Big Diomede, part of Russia (Asia), and Little Diomede, part of the United States (Alaska, North America), separated by the Bering Strait and the International Date Line."
+    },
+    {
+      "id": "q8",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on YouTube Rewind describes how the 2019 edition, titled 'For the Record,' broke from the series' usual celebrity-packed mashup style after the previous year's video drew massive backlash. What unusual format did YouTube use instead for this edition?",
+      "choices": [
+        "An animated cartoon following fictional characters",
+        "A slideshow-style presentation of statistics and data about the year",
+        "A live-action comedy skit filmed in a studio",
+        "An interactive choose-your-own-adventure video"
+      ],
+      "hint": "It was neither animated nor interactive.",
+      "answerIndex": 1,
+      "article": {
+        "title": "YouTube Rewind",
+        "url": "https://en.wikipedia.org/wiki/YouTube_Rewind"
+      },
+      "explanation": "After the severe criticism of the 2018 Rewind, YouTube's 2019 edition, 'For the Record,' abandoned celebrity cameos and instead presented a straightforward rundown of statistics and trends from the year."
+    },
+    {
+      "id": "q9",
+      "type": "multiple",
+      "prompt": "The Wikipedia article on the Church of the SubGenius describes a satirical prophecy central to the group's lore: on a specific date, flying saucers piloted by alien sex goddesses were supposed to arrive and whisk away true believers while destroying everyone else on Earth. What date was this apocalyptic event, known as 'X-Day,' originally prophesied to occur?",
+      "choices": [
+        "July 5, 1998",
+        "December 21, 2000",
+        "January 1, 1984",
+        "October 31, 1999"
+      ],
+      "hint": "It was not the famous Y2K date nor Halloween; it fell in the summer, not winter or fall.",
+      "answerIndex": 0,
+      "article": {
+        "title": "Church of the SubGenius",
+        "url": "https://en.wikipedia.org/wiki/Church_of_the_SubGenius"
+      },
+      "explanation": "The Church of the SubGenius prophesied that 'X-Day' would occur on July 5, 1998, when aliens would arrive to save members and destroy everyone else."
+    },
+    {
+      "id": "q10",
+      "type": "continent",
+      "prompt": "Where is the topic of this unusual article located?\n\nThis beach is famous for being considerably shorter than its name suggests, stretching roughly 55 miles rather than ninety. Despite this discrepancy, it is legally classified as a highway and is regularly used by vehicles, including as an emergency airstrip for small aircraft. The beach also features in local folklore as the path taken by spirits of the dead on their journey to the afterlife.",
+      "answer": "Oceania",
+      "hint": "This landmass is not found in Africa, Europe, or South America.",
+      "article": {
+        "title": "Ninety Mile Beach, New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Ninety_Mile_Beach,_New_Zealand"
+      },
+      "explanation": "Ninety Mile Beach is located in New Zealand, which is part of Oceania."
+    }
+  ],
+  "_debug": {
+    "totalInputItems": 10,
+    "successfullyParsed": 10,
+    "failedCount": 0,
+    "fallbackCount": 0,
+    "fallbackIds": []
+  }
+}
